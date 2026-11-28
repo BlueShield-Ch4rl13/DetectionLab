@@ -1,4 +1,7 @@
 cve,vendor,product,name,date_added,ransomware
+CVE-2026-120705,OSGeo,GeoServer,OSGeo GeoServer XML Injection Vulnerability,2026-11-27,Unknown
+CVE-2026-129243,OSGeo,GeoServer,OSGeo GeoServer Incorrect Authorization Vulnerability,2026-11-27,Unknown
+CVE-2026-136716,Drupal,Core,Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability,2026-11-27,Unknown
 CVE-2026-103406,Hewlett Packard Enterprise (HPE),Juniper Session Smart Conductor and Session Smart Router,Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability,2026-11-25,Unknown
 CVE-2026-133469,Vates,Xen Orchestra,Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability,2026-11-25,Unknown
 CVE-2025-41450,Danfoss,AK-SM 800A Series,Danfoss AK-SM 800A Series Improper Authentication Vulnerability,2026-11-25,Unknown
@@ -23,5 +26,3 @@ CVE-2026-40217,BerriAI,LiteLLM,BerriAI LiteLLM Unprotected Alternate Channel Vul
 CVE-2026-90817,Vanderbilt University,Research Electronic Data Capture (REDCap),Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability,2026-11-18,Unknown
 CVE-2026-90436,Apache,Axis,Apache Axis Unsafe Reflection Vulnerability,2026-11-18,Unknown
 CVE-2026-115731,Perforce,Puppet Enterprise,Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability,2026-11-17,Unknown
-CVE-2026-114713,UnrealIRCd,UnrealIRCd,UnrealIRCd Improper Neutralization of Delimiters Vulnerability,2026-11-13,Unknown
-CVE-2026-123039,Check Point,Multiple Products,Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability,2026-11-13,Unknown
