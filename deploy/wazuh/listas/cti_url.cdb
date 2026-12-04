@@ -1,368 +1,442 @@
-"https://trail-99.com/curl/e72xdbpwhbd/init.sh":AMOS|media
-"https://trail-99.com/f/765jefvnrbjgvwnpdrkwdg/g4p2ym3t":AMOS|media
-"http://45.15.178.57:53817/i.sh":Unknown malware|media
-"http://45.15.178.57:53817/b/d100daf40773030e648e67975ea543ef9a970ec8/arm5?k=d100daf40773030e648e67975ea543ef9a970ec8":Unknown malware|media
-"http://45.15.178.57:53817/b/d100daf40773030e648e67975ea543ef9a970ec8/arm6?k=d100daf40773030e648e67975ea543ef9a970ec8":Unknown malware|media
-"http://45.15.178.57:53817/b/d100daf40773030e648e67975ea543ef9a970ec8/arm64?k=d100daf40773030e648e67975ea543ef9a970ec8":Unknown malware|media
-"http://45.15.178.57:53817/b/d100daf40773030e648e67975ea543ef9a970ec8/arm7?k=d100daf40773030e648e67975ea543ef9a970ec8":Unknown malware|media
-"http://45.15.178.57:53817/b/d100daf40773030e648e67975ea543ef9a970ec8/i686?k=d100daf40773030e648e67975ea543ef9a970ec8":Unknown malware|media
-"http://45.15.178.57:53817/b/d100daf40773030e648e67975ea543ef9a970ec8/mips64?k=d100daf40773030e648e67975ea543ef9a970ec8":Unknown malware|media
-"http://45.15.178.57:53817/b/d100daf40773030e648e67975ea543ef9a970ec8/mips64el?k=d100daf40773030e648e67975ea543ef9a970ec8":Unknown malware|media
-"http://45.15.178.57:53817/b/d100daf40773030e648e67975ea543ef9a970ec8/mipsel?k=d100daf40773030e648e67975ea543ef9a970ec8":Unknown malware|media
-"http://45.15.178.57:53817/b/d100daf40773030e648e67975ea543ef9a970ec8/mips?k=d100daf40773030e648e67975ea543ef9a970ec8":Unknown malware|media
-"http://45.15.178.57:53817/b/d100daf40773030e648e67975ea543ef9a970ec8/ppc?k=d100daf40773030e648e67975ea543ef9a970ec8":Unknown malware|media
-"http://45.15.178.57:53817/b/d100daf40773030e648e67975ea543ef9a970ec8/sh4?k=d100daf40773030e648e67975ea543ef9a970ec8":Unknown malware|media
-"http://45.15.178.57:53817/b/d100daf40773030e648e67975ea543ef9a970ec8/x86_64?k=d100daf40773030e648e67975ea543ef9a970ec8":Unknown malware|media
-"https://r-apireq.vercel.app/api/settings/mac":ContagiousDrop|media
-"https://r-apireq.vercel.app/api/settings/linux":ContagiousDrop|media
-"https://r-apireq.vercel.app/api/settings/windows":ContagiousDrop|media
-"http://51.178.11.189:1224/api/checkStatus":ContagiousDrop|media
-"http://167.114.215.76:1224/api/checkStatus":ContagiousDrop|media
-"http://173.234.14.172/yaarsa/private/yarsap_80541.php":BTMOB RAT|media
-"http://84.200.87.103:5001/prepare":Unknown malware|media
-"http://182.16.98.87:8081/?h=182.16.98.87&p=8081&t=ws&a=a32&stage=true":VShell|media
-"http://8.219.154.237:44321/?h=8.219.154.237&p=44321&t=tcp&a=l32&stage=true":SNOWLIGHT|media
-"http://18.139.222.223:443/?h=18.139.222.223&p=443&t=ws&a=l32&stage=true":SNOWLIGHT|media
-"http://18.139.222.223:443/?h=18.139.222.223&p=443&t=tcp&a=l64&stage=true":SNOWLIGHT|media
-"http://18.139.222.223:443/?h=18.139.222.223&p=443&t=tcp&a=w64&stage=true":VShell|media
-"http://18.139.222.223:443/?h=18.139.222.223&p=443&t=ws&a=w64&stage=true":VShell|media
-"http://18.139.222.223:443/?h=18.139.222.223&p=443&t=ws&a=w32&stage=true":VShell|media
-"http://119.42.148.189:8081/?h=119.42.148.189&p=8081&t=ws&a=a32&stage=true":VShell|media
-"http://18.139.222.223:443/?h=18.139.222.223&p=443&t=tcp&a=w32&stage=true":VShell|media
-"http://120.24.31.212:443/?h=120.24.31.212&p=443&t=tcp&a=w32&stage=true":VShell|media
-"http://110.173.53.99/?h=110.173.53.99&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://110.173.53.101/?h=110.173.53.101&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://120.24.31.212:443/?h=120.24.31.212&p=443&t=ws&a=w32&stage=true":VShell|media
-"http://124.222.104.163:8084/?h=124.222.104.163&p=8084&t=ws&a=l64&stage=true":VShell|media
-"http://8.135.46.127:443/?h=8.135.46.127&p=443&t=ws&a=w64&stage=true":VShell|media
-"http://8.210.131.228:443/?h=8.210.131.228&p=443&t=tcp&a=w64&stage=true":VShell|media
-"http://8.135.46.127:443/?h=8.135.46.127&p=443&t=tcp&a=w32&stage=true":VShell|media
-"http://47.103.75.235:443/?h=47.103.75.235&p=443&t=tcp&a=w64&stage=true":VShell|media
-"http://47.103.75.235:443/?h=47.103.75.235&p=443&t=tcp&a=w32&stage=true":VShell|media
-"http://47.103.75.235:443/?h=47.103.75.235&p=443&t=ws&a=w32&stage=true":VShell|media
-"http://8.135.46.127:443/?h=8.135.46.127&p=443&t=ws&a=w32&stage=true":VShell|media
-"http://47.103.75.235:443/?h=47.103.75.235&p=443&t=ws&a=w64&stage=true":VShell|media
-"http://120.26.236.53:443/?h=120.26.236.53&p=443&t=tcp&a=w32&stage=true":VShell|media
-"http://120.26.236.53:443/?h=120.26.236.53&p=443&t=tcp&a=w64&stage=true":VShell|media
-"http://163.7.0.131:8084/?h=163.7.0.131&p=8084&t=tcp&a=w64&stage=true":VShell|media
-"http://13.207.76.82:443/?h=13.207.76.82&p=443&t=ws&a=w64&stage=true":VShell|media
-"http://110.40.157.86:8088/?h=110.40.157.86&p=8088&t=ws&a=a32&stage=true":VShell|media
-"http://43.138.224.194:9999/?h=43.138.224.194&p=9999&t=tcp&a=w64&stage=true":VShell|media
-"http://13.207.76.82:443/?h=13.207.76.82&p=443&t=ws&a=w32&stage=true":VShell|media
-"http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=tcp&a=w32&stage=true":VShell|media
-"http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=tcp&a=w32&stage=true":VShell|media
-"http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=ws&a=w32&stage=true":VShell|media
-"http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=tcp&a=w64&stage=true":VShell|media
-"http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=tcp&a=w64&stage=true":VShell|media
-"http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=ws&a=w64&stage=true":VShell|media
-"http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=ws&a=w32&stage=true":VShell|media
-"http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=ws&a=w64&stage=true":VShell|media
-"http://91.210.146.45":Stealc|media
-"http://195.3.222.3":Stealc|media
-"http://45.151.100.187":Stealc|media
-"http://193.178.159.68":Stealc|media
-"http://84.200.91.53":Stealc|media
-"http://85.193.69.192":Stealc|media
-"http://185.7.214.176":Stealc|media
-"http://111.90.145.233":Stealc|media
-"http://44.213.229.18":Stealc|media
-"http://91.202.233.55":Stealc|media
-"http://2.27.160.89":Stealc|media
-"http://217.69.174.99":Stealc|media
-"http://195.242.119.35":Stealc|media
-"http://193.178.158.17":Stealc|media
-"http://141.98.10.187/d296909294db60bd/i686":Mirai|media
-"http://141.98.10.187/d296909294db60bd/armv7":Mirai|media
-"http://genddos.st:48180/spider.i586":Bashlite|media
-"https://dhl-paketstatus.de/api/u/09788242efe64dee":Unknown Stealer|media
-"https://dhl-paketstatus.de/api/p/09788242efe64dee":Unknown Stealer|media
-"https://sspanelload.com/eg/SecurityService.enc":Unknown Stealer|media
-"https://suplol.my/.key":Unknown Stealer|media
-"https://sspanelload.com/.key":Unknown Stealer|media
-"https://subload.my/.key":Unknown Stealer|media
-"https://ssload.cc/.key":Unknown Stealer|media
-"https://subload.cc/eg/.key":Unknown Stealer|media
-"https://sspanelload.com/eg/.key":Unknown Stealer|media
-"https://suplol.my/SecurityService.enc":Unknown Stealer|media
-"https://subload.cc/SecurityService.enc":Unknown Stealer|media
-"https://sspanelload.com/SecurityService.enc":Unknown Stealer|media
-"https://subload.my/SecurityService.enc":Unknown Stealer|media
-"https://ssload.cc/SecurityService.enc":Unknown Stealer|media
-"https://subload.cc/eg/SecurityService.enc":Unknown Stealer|media
-"https://subload.cc/.key":Unknown Stealer|media
-"https://148.135.10.46/pay-slip.pdf":Unknown Stealer|media
-"https://148.135.10.46/payment_sli":Unknown Stealer|media
-"http://204.44.93.69/httpswww.mckinsey.comcapabilitiesstrategy-and-corporate-financeour-insightsfive-forces-reshaping-the-global-economy-mckinsey-global-survey-r":Remcos|media
-"https://lbhmazombique.com/evo-tsk/secure_loader.ps1":Remcos|media
-"http://104.168.115.68/httpswww.mckinsey.comcapabilitiesstrategy-and-corporate-financeour-insightsfive-forces-reshaping-the-global-economy-mckinsey-global-survey":Remcos|media
-"http://204.44.93.81/httpswww.mckinsey.comcapabilitiesstrategy-and-corporate-financeour-insightsfive-forces-reshaping-the-global-economy-mckinsey-global-survey-r":Remcos|media
-"http://vip.niupilao.vip/manifest.json":Quasar RAT|media
-"http://144.225.109.87/manifest.json":Quasar RAT|media
-"http://vip.niupilao.vip/payload-tls.bin":Quasar RAT|media
-"http://144.225.109.87/payload-tls.bin":Quasar RAT|media
-"http://176.46.152.62:5858/dadaasads_new.ps1":Rhadamanthys|media
-"http://176.46.152.62:5858/1319b3326c0848af967bbe7a51cf8c9a_crypted_build.exe":Rhadamanthys|media
-"http://216.108.234.74/ps3":AsyncRAT|media
-"http://216.108.234.74/ps2":AsyncRAT|media
-"http://216.108.234.74/ps1":AsyncRAT|media
-"http://91.124.130.216/v3/fmmebkd.txt":XWorm|media
-"http://143.246.203.235:8086/deliver.vbs":Remcos|media
-"http://143.246.203.235:8080/rdp/shell_remcos.bin":Remcos|media
-"https://adcentral.com.mx/beneficios/MSI_MPG_with_markers.jpg":XWorm|media
-"http://87.106.45.44/37/verygoodthings.vbE":Remcos|media
-"http://87.106.45.44/33/cbilscore.vbe":Remcos|media
-"http://204.44.93.71/23/secured_stub.ps1":Remcos|media
-"http://192.236.217.82/98/secured_stub.ps1":Remcos|media
-"http://192.236.217.82/27/secured_stub.ps1":Remcos|media
-"http://copperlark.cyou/download/hvnc-hq.exe?s=2560e8219851aadbdd52c3d2bd307aca&aid=c08a4920&v=dn3ho4kheq40":Unknown Stealer|media
-"https://files.kaiten.ru/cfb9e7bf-99fd-429c-bc1f-ad1451e1fad1.apk?name=h.apk&referrer=appmetrica_tracking_id%3D245849054955719847%26ym_tracking_id%3D9920991344663442884":Unknown Stealer|media
-"https://github.com/tvcine-boxx/cinemtvbr/releases/download/V1/CineTv.24.apk":BTMOB RAT|media
-"https://github.com/tvcine-boxx/cinemtvbr/releases/download/V1/CineTv.23.apk":BTMOB RAT|media
-"https://github.com/tvcine-boxx/cinemtvbr/releases/download/V1/CineTv.18.apk":BTMOB RAT|media
-"https://github.com/tvcine-boxx/cinemtvbr/releases/download/V1/CineTv.17.apk":BTMOB RAT|media
-"https://github.com/memerhekjej/apk2/releases/download/apk/Mparivahan.apk":Unknown Stealer|media
-"https://github.com/parkerhereji/apk/releases/download/apk/Mparivahan.apk":Unknown Stealer|media
-"http://114.132.227.144:8084/?a=m64&h=114.132.227.144&t=ws_&p=8084":Unknown RAT|media
-"https://verse-38.com/api/metrics/run?event=pasted":AMOS|media
-"https://verse-38.com/api/metrics/run?event=stager":AMOS|media
-"https://trekkernel4.com/api/metrics/run?event=pasted":AMOS|media
-"https://trekkernel4.com/api/metrics/run?event=stager":AMOS|media
-"https://stratos30.com/api/metrics/run?event=pasted":AMOS|media
-"https://stratos30.com/api/metrics/run?event=stager":AMOS|media
-"https://shelter51.com/api/metrics/run?event=pasted":AMOS|media
-"https://shelter51.com/api/metrics/run?event=stager":AMOS|media
-"https://nimbus-58.com/api/metrics/run?event=pasted":AMOS|media
-"https://nimbus-58.com/api/metrics/run?event=stager":AMOS|media
-"https://maplemesh9.com/api/metrics/run?event=pasted":AMOS|media
-"https://maplemesh9.com/api/metrics/run?event=stager":AMOS|media
-"https://lift50.com/api/metrics/run?event=pasted":AMOS|media
-"https://lift50.com/api/metrics/run?event=stager":AMOS|media
-"https://leap19.com/api/metrics/run?event=pasted":AMOS|media
-"https://leap19.com/api/metrics/run?event=stager":AMOS|media
-"https://bridgecedar10.com/api/metrics/run?event=pasted":AMOS|media
-"https://bridgecedar10.com/api/metrics/run?event=stager":AMOS|media
-"https://base-render.com/api/metrics/run?event=pasted":AMOS|media
-"https://base-render.com/api/metrics/run?event=stager":AMOS|media
-"https://flint18.com/api/metrics/run?event=pasted":AMOS|media
-"https://flint18.com/api/metrics/run?event=stager":AMOS|media
-"https://amberstem7.com/api/metrics/run?event=pasted":AMOS|media
-"https://amberstem7.com/api/metrics/run?event=stager":AMOS|media
-"https://balladquartz.com/f/rjcf4ggdrb1wp5syzplnda/5r7r2qc0":AMOS|media
-"http://192.162.199.249/d1dxajouzpz3eomc":AMOS|media
-"http://192.162.199.249/e0stmozypv2fv7xs":AMOS|media
-"http://192.162.199.249/npdobmmptp4f1a27":AMOS|media
-"http://192.162.199.249/gfirnuju57umlktk":AMOS|media
-"http://192.162.199.249/1j3jpnm5ra15zcj9":AMOS|media
-"http://192.162.199.249/awb30oi7mjqvo527":AMOS|media
-"http://192.162.199.249/p149p25ooz990yjg":AMOS|media
-"http://192.162.199.249/ijuvs9nylphftchu":AMOS|media
-"http://192.162.199.249/tbk9qri4221jpkk2":AMOS|media
-"http://192.162.199.249/puzxu93mqryua0y5":AMOS|media
-"http://192.162.199.249/dwjuojdy0agrowq6":AMOS|media
-"http://192.162.199.249/pt9r45821agpefrp":AMOS|media
-"http://103.116.52.140/m68k":Mirai|media
-"http://103.116.52.140/ppc":Mirai|media
-"http://103.116.52.140/sh4":Mirai|media
-"http://172.104.251.76/atomic.aarch64":Mirai|media
-"http://172.104.251.76/atomic.arm7":Mirai|media
-"http://172.104.251.76/atomic.arm5":Mirai|media
-"http://172.104.251.76/atomic.mips":Mirai|media
-"http://116.140.12.235:56289/ri/la.bot.armv7l":Mirai|media
-"https://kishuu.pages.dev/SystemUpdate.apk":Unknown Stealer|media
-"http://216.108.234.74/tuongvi.exe":Quasar RAT|media
-"http://216.108.234.74/siquan.exe":AsyncRAT|media
-"http://216.108.234.74/mips.exe":AsyncRAT|media
-"http://216.108.234.74/gaylocheo.exe":AsyncRAT|media
-"http://165.232.60.112:1975/chromelevator.exe":Unknown Stealer|media
-"https://dhl-paketstatus.de/api/p/":Unknown Stealer|media
-"https://dhl-paketstatus.de/api/u/":Unknown Stealer|media
-"https://dhl-paketstatus.de/e/09788242efe64dee":Unknown Stealer|media
-"https://nfc-files.pages.dev/emitter-alt.apk":Unknown Stealer|media
-"https://nfc-files.pages.dev/emitter-nl.apk":Unknown Stealer|media
-"https://nfc-files.pages.dev/reader-nl.apk":Unknown Stealer|media
-"https://test-demo-red.vercel.app/api":BeaverTail|media
-"https://nine-demo-nu.vercel.app/api/settings/windows":ContagiousDrop|media
-"https://nine-demo-nu.vercel.app/api/settings/mac":ContagiousDrop|media
-"https://nine-demo-nu.vercel.app/api/settings/linux":ContagiousDrop|media
-"https://mythical-checking.vercel.app/api/settings/mac":ContagiousDrop|media
-"https://mythical-checking.vercel.app/api/settings/linux":ContagiousDrop|media
-"https://mythical-checking.vercel.app/api/settings/windows":ContagiousDrop|media
-"https://rareevo-mvp-core.vercel.app/api/settings/mac":ContagiousDrop|media
-"https://rareevo-mvp-core.vercel.app/api/settings/linux":ContagiousDrop|media
-"https://rareevo-mvp-core.vercel.app/api/settings/windows":ContagiousDrop|media
-"https://spherity-platform-11.vercel.app/api/settings/mac":ContagiousDrop|media
-"https://spherity-platform-11.vercel.app/api/settings/linux":ContagiousDrop|media
-"https://spherity-platform-11.vercel.app/api/settings/windows":ContagiousDrop|media
-"https://xorvanta-mvp.vercel.app/api/settings/linux":ContagiousDrop|media
-"https://xorvanta-mvp.vercel.app/api/settings/mac":ContagiousDrop|media
-"https://xorvanta-mvp.vercel.app/api/settings/windows":ContagiousDrop|media
-"https://present.s.gy/demo1":ContagiousDrop|media
-"https://present.s.gy/demo2":ContagiousDrop|media
-"https://present.s.gy/demo3":ContagiousDrop|media
-"https://hgtrdssw.top/f88.svg":FAKEUPDATES|media
-"https://c2.007770.com/":Unknown malware|media
-"http://120.157.59.180:47760/Mozi.m":Mozi|media
-"http://223.123.41.69:53311/Mozi.m":Mozi|media
-"http://124.29.194.115:49957/Mozi.m":Mozi|media
-"http://119.73.19.25:43717/Mozi.m":Mozi|media
-"http://115.55.53.120:34851/Mozi.m":Mozi|media
-"http://115.61.112.146:37958/i":Mozi|media
-"http://119.152.236.90:39272/i":Mirai|media
-"http://182.123.210.123:51137/i":Mozi|media
-"http://101.21.11.177:60723/i":Mirai|media
-"http://175.148.157.14:53064/i":Mirai|media
-"http://222.127.73.23:46922/i":Mirai|media
-"http://61.52.32.203:46669/i":Mirai|media
-"https://caxerobiniti.website/":WARDENStealer|media
-"http://103.31.93.239:36594/Mozi.m":Mozi|media
-"http://163.142.84.195:43172/i":Mirai|media
-"http://223.123.34.2:50534/Mozi.m":Mozi|media
-"http://112.243.192.43:55251/i":Mirai|media
-"http://36.255.33.4:54532/Mozi.m":Mozi|media
-"http://27.194.175.162:38589/i":Mirai|media
-"https://giz.tohir77.org":Vidar|media
+"http://42.230.225.17:33050/i":Mozi|media
+"http://119.42.148.186:80/?h=119.42.148.186&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.91:80/?h=182.16.98.91&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://119.42.148.187:80/?h=119.42.148.187&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=tcp&a=l64&stage=true":VShell|media
+"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.88:80/?h=182.16.98.88&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://38.190.224.22:8084/?h=38.190.224.22&p=8084&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.90:8080/?h=182.16.98.90&p=8080&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.89:80/?h=182.16.98.89&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://202.79.169.158:8084/?h=202.79.169.158&p=8084&t=tcp&a=l64&stage=true":VShell|media
+"http://118.193.68.161:8080/?h=118.193.68.161&p=8080&t=tcp&a=l64&stage=true":VShell|media
+"http://119.42.148.190:80/?h=119.42.148.190&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://119.42.148.189:8080/?h=119.42.148.189&p=8080&t=tcp&a=l64&stage=true":VShell|media
+"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=tcp&a=l64&stage=true":VShell|media
+"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=tcp&a=l64&stage=true":VShell|media
+"http://47.119.113.5:10002/?h=47.119.113.5&p=10002&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=tcp&a=l64&stage=true":VShell|media
+"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=tcp&a=l64&stage=true":VShell|media
+"http://119.42.148.189:80/?h=119.42.148.189&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.94:8080/?h=182.16.98.94&p=8080&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.94:80/?h=182.16.98.94&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://192.236.172.35:8880/?h=192.236.172.35&p=8880&t=tcp&a=l64&stage=true":VShell|media
+"http://118.196.123.204:8092/?h=118.196.123.204&p=8092&t=tcp&a=l64&stage=true":VShell|media
+"http://106.14.90.51:4444/?h=106.14.90.51&p=4444&t=tcp&a=l64&stage=true":VShell|media
+"http://38.46.15.205:5454/?h=38.46.15.205&p=5454&t=tcp&a=l64&stage=true":VShell|media
+"http://103.12.148.18:80/?h=103.12.148.18&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://38.46.15.202:5454/?h=38.46.15.202&p=5454&t=tcp&a=l64&stage=true":VShell|media
+"http://154.8.235.121:8084/?h=154.8.235.121&p=8084&t=tcp&a=l64&stage=true":VShell|media
+"http://49.232.141.174:12345/?h=49.232.141.174&p=12345&t=tcp&a=l64&stage=true":VShell|media
+"http://142.4.38.191:80/?h=142.4.38.191&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://8.159.140.23:8084/?h=8.159.140.23&p=8084&t=tcp&a=l64&stage=true":VShell|media
+"http://39.97.243.176:8090/?h=39.97.243.176&p=8090&t=tcp&a=l64&stage=true":VShell|media
+"http://118.107.19.46:80/?h=118.107.19.46&p=80&t=tcp&a=l64&stage=true":VShell|media
+"http://122.51.134.200:8081/?h=122.51.134.200&p=8081&t=tcp&a=l64&stage=true":VShell|media
+"http://39.96.74.139:8084/?h=39.96.74.139&p=8084&t=tcp&a=l64&stage=true":VShell|media
+"http://39.97.243.176:8091/?h=39.97.243.176&p=8091&t=tcp&a=l64&stage=true":VShell|media
+"http://150.241.247.242:18084/?h=150.241.247.242&p=18084&t=tcp&a=l64&stage=true":VShell|media
+"http://139.159.217.241:20085/?h=139.159.217.241&p=20085&t=tcp&a=l64&stage=true":VShell|media
+"http://38.46.15.203:5454/?h=38.46.15.203&p=5454&t=tcp&a=l64&stage=true":VShell|media
+"http://121.37.45.124:8443/?h=121.37.45.124&p=8443&t=tcp&a=l64&stage=true":VShell|media
+"http://122.51.87.74:8088/?h=122.51.87.74&p=8088&t=tcp&a=l64&stage=true":VShell|media
+"http://139.224.72.151:8080/?h=139.224.72.151&p=8080&t=tcp&a=l64&stage=true":VShell|media
+"http://36.138.222.181:33389/?h=36.138.222.181&p=33389&t=tcp&a=l64&stage=true":VShell|media
+"http://38.46.15.204:5454/?h=38.46.15.204&p=5454&t=tcp&a=l64&stage=true":VShell|media
+"http://120.24.23.212:8888/?h=120.24.23.212&p=8888&t=ws&a=d64&stage=true":VShell|media
+"http://182.16.98.88:2333/?h=182.16.98.88&p=2333&t=ws&a=m64&stage=true":VShell|media
+"http://122.51.31.224:8084/?h=122.51.31.224&p=8084&t=tcp&a=w64&stage=true":VShell|media
+"https://raw.githubusercontent.com/lindneutral977/lindneutral977.github.io/refs/heads/main/scripts/2.7.zip":SmartLoader|media
+"https://raw.githubusercontent.com/Nicandre3/Nicandre3.github.io/refs/heads/main/assets/1.5.zip":SmartLoader|media
+"https://raw.githubusercontent.com/NOUMANHASSAN1/NOUMANHASSAN1.github.io/refs/heads/main/assets/App_v1.8-alpha.1.zip":SmartLoader|media
+"https://raw.githubusercontent.com/tumblerclasspinopsida594/tumblerclasspinopsida594.github.io/refs/heads/main/.github/workflows/Dist-3.2-beta.1.zip":SmartLoader|media
+"https://raw.githubusercontent.com/green8171/green8171.github.io/refs/heads/main/img/Release-2.7.zip":SmartLoader|media
+"https://raw.githubusercontent.com/Methat210747/Methat210747.github.io/refs/heads/main/typhlon/Latest_1.3.zip":SmartLoader|media
+"https://raw.githubusercontent.com/Statesrightswildcatter3108/Statesrightswildcatter3108.github.io/refs/heads/main/app/%28user%29/tutors/%5Bid%5D/2.5.zip":SmartLoader|media
+"https://raw.githubusercontent.com/INDUWARA-P-JAYASINGHE/INDUWARA-P-JAYASINGHE.github.io/refs/heads/main/interregna/v2.4.zip":SmartLoader|media
+"https://raw.githubusercontent.com/robenaliberian183/robenaliberian183.github.io/refs/heads/main/semispiritous/Application_1.2-beta.5.zip":SmartLoader|media
+"https://ipv6.lishu.lol:1984":Unknown Stealer|media
+"http://sandiegopartybusrentals.com/gate":MacSync|media
+"http://117.72.112.223:8084/?a=m64&h=117.72.112.223&t=ws_&p=8084":Unknown RAT|media
+"http://182.16.98.88:2333/?a=d64&h=182.16.98.88&t=ws_&p=2333":Unknown RAT|media
+"http://182.16.98.88:2333/?a=m64&h=182.16.98.88&t=ws_&p=2333":Unknown RAT|media
+"http://45.135.118.214:2095/?a=d64&h=45.135.118.214&t=ws_&p=2095":Unknown RAT|media
+"http://45.135.118.214:2095/?a=m64&h=45.135.118.214&t=ws_&p=2095":Unknown RAT|media
+"http://60.205.138.103:9001/?a=d64&h=60.205.138.103&t=tcp_&p=9001":Unknown RAT|media
+"http://60.205.138.103:9001/?a=m64&h=60.205.138.103&t=tcp_&p=9001":Unknown RAT|media
+"http://129.204.57.13:8443/?a=d64&h=129.204.57.13&t=tcp_&p=8443":Unknown RAT|media
+"http://129.204.57.13:8443/?a=m64&h=129.204.57.13&t=tcp_&p=8443":Unknown RAT|media
+"http://119.42.148.189:8081/?a=d64&h=119.42.148.189&t=ws_&p=8081":Unknown RAT|media
+"http://119.42.148.189:8081/?a=m64&h=119.42.148.189&t=ws_&p=8081":Unknown RAT|media
+"http://119.42.148.186:8081/?a=d64&h=119.42.148.186&t=ws_&p=8081":Unknown RAT|media
+"http://119.42.148.186:8081/?a=m64&h=119.42.148.186&t=ws_&p=8081":Unknown RAT|media
+"http://182.16.98.88:8081/?a=d64&h=182.16.98.88&t=ws_&p=8081":Unknown RAT|media
+"http://182.16.98.88:8081/?a=m64&h=182.16.98.88&t=ws_&p=8081":Unknown RAT|media
+"http://119.42.148.187:8081/?a=d64&h=119.42.148.187&t=ws_&p=8081":Unknown RAT|media
+"http://119.42.148.187:8081/?a=m64&h=119.42.148.187&t=ws_&p=8081":Unknown RAT|media
+"http://103.75.190.47:7788/?a=d64&h=103.75.190.47&t=tcp_&p=7788":Unknown RAT|media
+"http://103.75.190.47:7788/?a=m64&h=103.75.190.47&t=tcp_&p=7788":Unknown RAT|media
+"http://103.75.190.47:49152/?a=d64&h=103.75.190.47&t=tcp_&p=49152":Unknown RAT|media
+"http://103.75.190.47:49152/?a=m64&h=103.75.190.47&t=tcp_&p=49152":Unknown RAT|media
+"http://182.16.98.83:8081/?a=d64&h=182.16.98.83&t=tcp_&p=8081":Unknown RAT|media
+"http://182.16.98.83:8081/?a=m64&h=182.16.98.83&t=tcp_&p=8081":Unknown RAT|media
+"http://182.16.98.82:8081/?a=d64&h=182.16.98.82&t=tcp_&p=8081":Unknown RAT|media
+"http://182.16.98.82:8081/?a=m64&h=182.16.98.82&t=tcp_&p=8081":Unknown RAT|media
+"http://182.16.98.82:2333/?a=d64&h=182.16.98.82&t=ws_&p=2333":Unknown RAT|media
+"http://182.16.98.82:2333/?a=m64&h=182.16.98.82&t=ws_&p=2333":Unknown RAT|media
+"http://1.14.181.139:8084/?a=d64&h=1.14.181.139&t=ws_&p=8084":Unknown RAT|media
+"http://1.14.181.139:8084/?a=m64&h=1.14.181.139&t=ws_&p=8084":Unknown RAT|media
+"http://182.16.98.84:8081/?a=d64&h=182.16.98.84&t=ws_&p=8081":Unknown RAT|media
+"http://182.16.98.84:8081/?a=m64&h=182.16.98.84&t=ws_&p=8081":Unknown RAT|media
+"http://182.16.98.84:2333/?a=d64&h=182.16.98.84&t=tcp_&p=2333":Unknown RAT|media
+"http://182.16.98.84:2333/?a=m64&h=182.16.98.84&t=tcp_&p=2333":Unknown RAT|media
+"http://182.16.98.91:2333/?a=d64&h=182.16.98.91&t=ws_&p=2333":Unknown RAT|media
+"http://182.16.98.91:2333/?a=m64&h=182.16.98.91&t=ws_&p=2333":Unknown RAT|media
+"http://182.16.98.91:8081/?a=d64&h=182.16.98.91&t=tcp_&p=8081":Unknown RAT|media
+"http://182.16.98.91:8081/?a=m64&h=182.16.98.91&t=tcp_&p=8081":Unknown RAT|media
+"http://182.16.98.94:2333/?a=d64&h=182.16.98.94&t=ws_&p=2333":Unknown RAT|media
+"http://182.16.98.94:2333/?a=m64&h=182.16.98.94&t=ws_&p=2333":Unknown RAT|media
+"http://117.72.112.223:8084/?a=d64&h=117.72.112.223&t=ws_&p=8084":Unknown RAT|media
+"http://61.184.10.103/amd":Mirai|media
+"https://pub-9156483da38d45109355f96a7ae12cc1.r2.dev/bootstrap.txt":Unknown Loader|media
+"http://103.164.200.170:7080/x.sh":Mirai|media
+"http://elwqelwqele.duckdns.org/mipsel":Mirai|media
+"http://elwqelwqele.duckdns.org/aarch64":Mirai|media
+"http://elwqelwqele.duckdns.org/x86_64":Mirai|media
+"http://43.254.30.204/k.php?a=x86_64,2063V033FUUI49KLH":Mirai|media
+"http://45.198.224.130/syn/f5_mipsel":Mirai|media
+"http://217.145.72.116:80/main_mips":Mirai|media
+"http://217.145.72.116:80/main_arm7":Mirai|media
+"http://217.145.72.116:80/main_x86_64":Mirai|media
+"https://raw.githubusercontent.com/luiobhdffse/luiobhdffse.github.io/refs/heads/main/tests/Latest_1.5.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/botmandi/botmandi.github.io/refs/heads/main/arrhythmia/Application_v1.7.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Akash-Sharma-9804/akash-sharma-9804.github.io/refs/heads/main/assets/Dist_1.3-alpha.4.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/hamzasiddiqui20/HiFi/refs/heads/main/STACK/SAFETY_WOME_v1.1.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/2023gabitajava1828/2023gabitajava1828.github.io/refs/heads/main/src/offline/2.8.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Kurvaan/kurvaan.github.io/refs/heads/main/tests/Latest_1.5.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/ApoloLiv/apololiv.github.io/refs/heads/main/icons/Dist_v2.6.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Maliks001/maliks001.github.io/refs/heads/main/assets/ui/App-v2.6.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Faria-Mehzabin/faria-mehzabin.github.io/refs/heads/main/hemipterous/Application-1.0-beta.2.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/fernandojvmarques/house-control/refs/heads/main/styles/Software_leucoid.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/algobytesolutions/SiteFend/refs/heads/main/analyzer/migrations/Channels_Crypto_Telegram_Best_v2.7.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Mazzolone/mazzolone.github.io/refs/heads/main/Lakota/v2.3-alpha.1.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Eighteenthpodocarpaceae846/eighteenthpodocarpaceae846.github.io/refs/heads/main/nonconcern/v3.1.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Clayuremir/clayuremir.github.io/refs/heads/main/src/lib/validation/Latest_v2.0.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Khush153/khush153.github.io/refs/heads/main/Thiobacillus/Dist_3.3-alpha.2.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Kamal266me/kamal266me.github.io/refs/heads/main/public/v1.6.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/abdulkader-dev/abdulkader-dev.github.io/refs/heads/main/cosustain/Release_3.2.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Mazzolone/html-disasm/refs/heads/master/backend/alerts/migrations/fullstack_prueba_tecnica_octapus_1.5.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/meetpandav2006/meetpandav2006.github.io/refs/heads/main/docs/2.6.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Decathlongongorist126/decathlongongorist126.github.io/refs/heads/main/assets/3.3.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Bokismoki123/bokismoki123.github.io/refs/heads/main/assets/v2.8.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/sanadalbadry/sanadalbadry.github.io/refs/heads/main/hyperacidaminuria/2.0.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/nirjalneupane762/nirjalneupane762.github.io/refs/heads/main/docs/app/Release-3.5.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/HypeNature/hypenature.github.io/refs/heads/main/tint/v3.0-beta.2.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/EVILSON19/weisgnosis-agents/refs/heads/main/tests/chat-recovery-cursor-v2.6-alpha.3.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/nnaulia/condor/refs/heads/main/meconophagist/portal_governance_dao_Effie.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Sabariranil/sabariranil.github.io/refs/heads/main/src/types/camarilla.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/memecrypto/memecrypto.github.io/refs/heads/main/undercovering/1.8.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/king1720/king1720.github.io/refs/heads/main/assets/v3.7-alpha.3.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Cholki2025/castlevania-belmonts-curse-steam-deck-portable-display-helper/refs/heads/master/projects/ngxsmk-skeleton-loader/src/lib/skeleton/skeleton-loader-ngxsmk-2.6.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/vbaha9706/vbaha9706.github.io/refs/heads/main/assets/v1.9.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/henry336627/henry336627.github.io/refs/heads/main/public/assets/v2.4-alpha.3.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Czechoslovakanger677/czechoslovakanger677.github.io/refs/heads/main/_includes/Release-v1.9-alpha.2.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/arfendy/arfendy.github.io/refs/heads/main/src/styles/Release_1.7.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/vaclavgreatbellied909/vaclavgreatbellied909.github.io/refs/heads/main/calcaneum/v1.1.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/polygram3/polygram3.github.io/refs/heads/main/Suluan/2.8.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Kabeero8853/kabeero8853.github.io/refs/heads/main/assets/v1.1.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/Sabrinaar6980/sabrinaar6980.github.io/refs/heads/main/frontend/build/Dist-1.8.zip":Unknown Loader|media
+"https://raw.githubusercontent.com/maviclaroa-design/maviclaroa-design.github.io/refs/heads/main/src/components/Latest_v3.4.zip":Unknown Loader|media
+"http://104.168.229.210/newsestttttmanagerx/jkubjyfvguhbijnlkjybrfguhjkbljhgfghvjhdfvhgdsf.ps1":Agent Tesla|media
+"https://hhautoinvestment.co.tz/hand.ps1":Formbook|media
+"https://kizavum.shop/scss/bootstrap/vendor/loader.ps1":Formbook|media
+"https://opportunitybymf.com/riwpkpyoprc2er/c/doorreport":Unknown Stealer|media
+"https://lishu.lol/app.html":Unknown Stealer|media
+"https://unostroagesdeel.cc/files/oleg.exe":Unknown RAT|media
+"https://unostroagesdeel.cc/files/antwan.exe":Unknown RAT|media
+"https://unostroagesdeel.cc/files/babon.exe":Unknown RAT|media
+"https://hollingsworthkelley.com/payload.exe":Unknown Loader|media
+"https://kanzleikotz.de/payload.exe":Unknown Loader|media
+"https://muniebiz.com/payload.exe":Unknown Loader|media
+"https://jasminetumulus.net/settings/proxy-view.js":SmartApeSG|media
+"https://gardeniatell.net/oauth/settings-server.js":SmartApeSG|media
+"http://zsdrt67ki834567.mypressonline.com/setting.php":Kimsuky|media
+"http://45.194.92.59:48180/spider.aarch64":Mirai|media
+"http://45.194.92.59:48180/spider.armv6l":Mirai|media
+"http://45.194.92.59:48180/spider.armv7l":Mirai|media
+"http://45.194.92.59:48180/spider.mips":Mirai|media
+"http://45.194.92.59:48180/spider.mipsel":Mirai|media
+"http://45.194.92.59:48180/spider.powerpc":Mirai|media
+"http://45.194.92.59:48180/spider.x86":Mirai|media
+"http://45.194.92.59:48180/spider.x86_64":Mirai|media
+"http://182.16.98.87:21/?h=182.16.98.87&p=21&t=ws&a=m64&stage=true":VShell|media
+"http://182.16.98.87:21/?h=182.16.98.87&p=21&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.87:8081/?h=182.16.98.87&p=8081&t=tcp&a=a32&stage=true":VShell|media
+"http://119.42.148.189:8081/?h=119.42.148.189&p=8081&t=ws&a=d64&stage=true":VShell|media
+"http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=tcp&a=l32&stage=true":SNOWLIGHT|media
+"http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=tcp&a=a64&stage=true":VShell|media
+"http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=ws&a=d64&stage=true":VShell|media
+"http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=tcp&a=m64&stage=true":VShell|media
+"http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=tcp&a=a32&stage=true":VShell|media
+"http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=tcp&a=l64&stage=true":VShell|media
+"http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=tcp&a=a64&stage=true":VShell|media
+"http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=tcp&a=d64&stage=true":VShell|media
+"http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=tcp&a=l32&stage=true":VShell|media
+"http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=tcp&a=d64&stage=true":VShell|media
+"http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=ws&a=l32&stage=true":VShell|media
+"http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=ws&a=l64&stage=true":VShell|media
+"http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=tcp&a=a32&stage=true":VShell|media
+"http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=ws&a=a64&stage=true":VShell|media
+"http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=ws&a=l32&stage=true":VShell|media
+"http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=ws&a=l64&stage=true":VShell|media
+"http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=ws&a=a64&stage=true":VShell|media
+"http://103.75.190.47:49152/?h=103.75.190.47&p=49152&t=tcp&a=l64&stage=true":VShell|media
+"http://103.75.190.47:7788/?h=103.75.190.47&p=7788&t=tcp&a=m64&stage=true":VShell|media
+"http://119.42.148.189:8081/?h=119.42.148.189&p=8081&t=tcp&a=l32&stage=true":VShell|media
+"http://182.16.98.92:21/?h=182.16.98.92&p=21&t=tcp&a=m64&stage=true":VShell|media
+"http://119.42.148.189:2333/?h=119.42.148.189&p=2333&t=tcp&a=l32&stage=true":SNOWLIGHT|media
+"http://119.42.148.189:8081/?h=119.42.148.189&p=8081&t=tcp&a=a32&stage=true":VShell|media
+"http://119.42.148.189:8081/?h=119.42.148.189&p=8081&t=tcp&a=a64&stage=true":VShell|media
+"http://182.16.98.87:21/?h=182.16.98.87&p=21&t=tcp&a=a32&stage=true":VShell|media
+"http://182.16.98.87:8081/?h=182.16.98.87&p=8081&t=tcp&a=l32&stage=true":VShell|media
+"http://182.16.98.87:8081/?h=182.16.98.87&p=8081&t=tcp&a=l64&stage=true":VShell|media
+"http://119.42.148.189:8081/?h=119.42.148.189&p=8081&t=ws&a=m64&stage=true":VShell|media
+"http://182.16.98.94:2333/?h=182.16.98.94&p=2333&t=ws&a=m64&stage=true":VShell|media
+"https://sail71.com/curl/p8asv9amei/bootstrap.sh":AMOS|media
+"https://sail71.com/f/765jefvnrbjgvwnpdrkwdg/g4p2ym3t":AMOS|media
+"https://nissanhochiminh.com/":Unknown malware|media
+"http://217.145.72.116/qtm.x86_32":Mirai|media
+"http://217.145.72.116/qtm.ppc":Mirai|media
+"http://217.145.72.116/qtm.x86":Mirai|media
+"http://217.145.72.116/main_arm6":Mirai|media
+"http://217.145.72.116/main_arm":Mirai|media
+"http://217.145.72.116/main_sh4":Mirai|media
+"http://217.145.72.116/qtm.arm":Mirai|media
+"http://217.145.72.116/main_ppc":Mirai|media
+"http://217.145.72.116/main_arm5":Mirai|media
+"http://217.145.72.116/qtm.sh4":Mirai|media
+"http://217.145.72.116/main_x86":Mirai|media
+"http://217.145.72.116/qtm.arm5":Mirai|media
+"http://217.145.72.116/qtm.arm6":Mirai|media
+"http://217.145.72.116/qtm.arm4":Mirai|media
+"https://cartastrap-api.lexigloraimnz.workers.dev":Unknown Stealer|media
+"http://175.100.42.26:8080/dist/myc2-agent-linux-sh4":Unknown RAT|media
+"https://www.gglchrome.com.cn/ChromeSetup-bz64.32.zip":Unknown Stealer|media
+"https://chromesex64.oss-cn-hongkong.aliyuncs.com/ChromeSetup-cn64.32.zip":Unknown Stealer|media
+"https://v2rabhrpc.oss-ap-southeast-1.aliyuncs.com/ChromeSetup-zz64.32.zip":Unknown Stealer|media
+"https://ffs-downloads.pages.dev/RegistryWindow.exe":Unknown Stealer|media
+"https://ffs-downloads.pages.dev/Explorer.exe":xmrig|media
+"https://ffs-downloads.pages.dev/cartastrap.exe":Unknown Stealer|media
+"https://ffs-downloads.pages.dev/cartastrap2.exe":Unknown Stealer|media
+"https://gitlab.com/milkywayss/fivem-external-cheat-61696/-/raw/main/Loader.exe":Lumma Stealer|media
+"http://109.238.86.134/1.exe":HijackLoader|media
+"http://62.60.226.140/files/omega/file.exe":Vidar|media
+"http://62.60.226.140/files/gold/file.exe":Vidar|media
+"https://github.com/Helios228/g/releases/download/s/s.exe":RedLine Stealer|media
+"https://raw.githubusercontent.com/Helios228/54-/main/5639600014.exe":RedLine Stealer|media
+"https://github.com/halilgok200-web/Injector-Bypass/releases/download/builded/Extreme.Injector.v5.exe":Venom RAT|media
+"https://github.com/misnopini1987/GTA-5-Trainer-Menu-Base/releases/download/v1.0.0/build_2026-11-13.zip":Stealc|media
+"https://au-cdn.action1.com/builtin/00000000-0000-0000-0000-000000000000_0000000000000_builtin/file.dat":Amadey|media
+"https://eu-cdn.action1.com/builtin/00000000-0000-0000-0000-000000000000_0000000000000_builtin/file.dat":Amadey|media
+"https://us-cdn.action1.com/builtin/00000000-0000-0000-0000-000000000000_0000000000000_builtin/file.dat":Amadey|media
+"http://102.220.160.22/MSI_MPG_with_markers.jpg":Remcos|media
+"http://94.156.152.236/issfolder/iisru23.jpg":XWorm|media
+"https://royal-wood-3c0d.julianosilvasantospiresrosa.workers.dev/jfbyn":XWorm|media
+"https://hgftuhfugefrkypkpadj.supabase.co/storage/v1/object/public/two/2/general-XWormRawFile.exe":XWorm|media
+"https://www.viabogados.com/contenido/27MSI_MPG_with_markers.jpg":XWorm|media
+"https://hgftuhfugefrkypkpadj.supabase.co/storage/v1/object/public/two/2/Output-gen.exe":XWorm|media
+"https://www.bagsrad.com/contentcgbnv/utyhrgtbdfcontrnvectrnmyjupilehgibvrthddbrun/contentual.exe":AsyncRAT|media
+"https://pixeldrain.com/api/filesystem/HBwLcveq":AsyncRAT|media
+"https://googleapk-16.wwwcnc.workers.dev/d/4fd014649b7727b1e29dea3ca808f66b/download":Unknown Stealer|media
+"https://apkstore-67.wwwcnc.workers.dev/d/8362bf510f9aa896c8b9376622e0a1dd/download":Unknown Stealer|media
+"https://nextgenmparivahaninf.co/d/5f47aad910cef5238670ea55e9c9baa2/download":Unknown Stealer|media
+"https://nextgenmparivahaninf.co/d/5150c796aab89cf79fe1b8e699c614d1/download":Unknown Stealer|media
+"https://nextgenmparivahaninf.co/d/00cb4aaa465ced7a90fd42f328797b60/download":Unknown Stealer|media
+"https://mparivahaanchallan02.duckdns.org/do/NextGen_mParivahan.apk":Unknown Stealer|media
+"https://mparivahaann08.duckdns.org/do/NextGen_mParivahan.apk":Unknown Stealer|media
+"https://mpariseva-govt.duckdns.org/ad/NextGen_mParivahan.apk":Unknown Stealer|media
+"https://mmpariivhan-m.duckdns.org/do/NextGen_mParivahan.apk":Unknown Stealer|media
+"http://maha-parivahan.duckdns.org/latest.apk":Unknown Stealer|media
+"https://googleinv.pages.dev/":Unknown Stealer|media
+"https://pixeldrain.com/api/file/qMpHrjdq?download":Unknown Stealer|media
+"https://winbitbrowser.com/telegram_mess.apk":Unknown Loader|media
+"https://download.tg1101.com/254453963678683136/processed/app.apk":Unknown Loader|media
+"https://handypay.app/api/252/tap":Unknown Stealer|media
+"https://handypay.app/api/252/taps":Unknown Stealer|media
+"https://handypay.app/api/252/ping":Unknown Stealer|media
+"https://handypay.app/api/252/stat":Unknown Stealer|media
+"https://handypay.app/api/252/stop":Unknown Stealer|media
+"https://leadersnetwork.mk/":Unknown malware|media
+"https://www.tecmes.com.br/":Unknown malware|media
+"https://tools.bombay.st/gta6virtual":Unknown malware|media
+"https://www.aikenspremiumblackcarservice.com/":Unknown malware|media
+"http://bbos.1337.cx:8080/bin/x86_64":Unknown malware|media
+"https://github.com/goats6767/promin4/raw/refs/heads/main/WinsEscape.exe":Unknown Stealer|media
+"http://138.124.102.163:2083/collect":Unknown Stealer|media
+"https://goscobyss.com/":WARDENStealer|media
+"https://chanterellesync.com/":WARDENStealer|media
+"http://36.255.33.224:36946/Mozi.m":Mozi|media
+"http://196.190.11.194:56942/i":Mirai|media
+"http://223.123.73.240:43182/Mozi.m":Mozi|media
+"http://124.131.136.206:51728/i":Mozi|media
+"http://176.74.83.132:52071/i":Mirai|media
+"http://115.49.201.206:52164/i":Mozi|media
+"http://112.109.204.122:54567/i":Mirai|media
+"http://39.79.139.243:52936/i":Mozi|media
+"http://172.245.209.249/httpswww.shuili.ac.ukcoursesbusiness-and-managementmsc-international-business-managementfull-time2090":Remcos|media
+"http://209.54.101.167/httpswww.shuioi.ac.ukcoursesbusiness-and-managementmsc-international-business-managementfull-time2029":Remcos|media
+"https://whispragency.com/cnokulg/nlcayps/knarics/SNAKEKMK.ps1":VIP Keylogger|media
+"http://27.44.146.107:41114/i":Mirai|media
+"http://103.99.197.172:37145/Mozi.m":Mozi|media
+"http://112.237.140.19:47151/i":Mirai|media
+"http://124.114.79.51:34734/Mozi.m":Mozi|media
+"http://176.211.194.114:59962/Mozi.m":Mozi|media
+"http://220.198.115.97:46106/i":Mirai|media
+"http://87.68.236.27:53673/i":Mozi|media
+"http://equigfy.biz:9932/accounts":Remus|media
+"http://glotech.art:9932/tokens":Remus|media
+"http://smatart.my:8531/workspaces":Remus|media
+"https://corvelia.website/":WARDENStealer|media
+"http://209.99.184.242:8080":Unidentified 022 (Ransom)|media
+"http://125.41.0.210:54365/Mozi.m":Mozi|media
+"http://42.224.27.74:38379/i":Mirai|media
+"http://125.41.0.25:35322/i":Mozi|media
+"http://171.213.136.165:46273/i":Mirai|media
+"http://175.107.233.196:50474/Mozi.m":Mozi|media
+"http://196.188.141.17:51882/i":Mirai|media
+"https://domainranddiee.com/":WARDENStealer|media
+"http://effitechltd.com:6589":Remus|media
+"http://42.228.38.230:34250/bin.sh":Mozi|media
+"http://95.137.249.196:56049/bin.sh":Mozi|media
+"http://139.135.41.36:56651/Mozi.m":Mozi|media
+"http://176.74.88.161:47573/i":Mozi|media
+"http://115.49.30.124:36084/i":Mozi|media
+"http://42.226.194.186:57080/Mozi.m":Mozi|media
+"http://182.121.57.244:34389/bin.sh":Mozi|media
+"http://153.117.40.64:36663/Mozi.a":Mozi|media
+"http://210.208.111.74:51346/i":Mirai|media
+"http://42.228.38.230:34250/i":Mozi|media
+"http://36.251.32.186:42895/i":Mirai|media
+"http://95.137.249.196:56049/i":Mozi|media
+"http://182.121.57.244:34389/i":Mozi|media
 "http://72.255.18.95:53470/Mozi.m":Mozi|media
-"https://pastebin.com/raw/kuACuuDX":Unknown malware|media
-"https://t.me/unkppapeppappe":TangleBot|media
-"https://client4.c-firebase-google.co:6970/urscsfzsvwgqbgkmwypzwgcbjtibumggqg?deviceid=53dacdb7ea04e086&subdomain=client4":Unknown malware|media
-"https://aureliasystems.website/":WARDENStealer|media
-"http://183.7.151.184:51955/Mozi.a":Mozi|media
-"https://pastebin.com/raw/ES6rPRLy":Unknown malware|media
-"http://223.123.34.166:34209/Mozi.m":Mozi|media
-"http://192.176.50.190:59653/bin.sh":Mozi|media
-"http://220.245.186.23:35403/i":Mirai|media
-"http://192.176.50.190:59653/i":Mozi|media
-"http://27.203.114.100:33857/i":Mirai|media
-"https://almeronix.website/":WARDENStealer|media
-"https://26.dirtyshield-posting-airbeacon.space/":Unknown malware|media
-"https://voovvv.cc/":WARDENStealer|media
-"https://nyxbyte.website/":WARDENStealer|media
-"https://leviathannetwork.website/":WARDENStealer|media
-"https://22abraxasnetwork.website/":WARDENStealer|media
-"https://edcham.homes/":WARDENStealer|media
-"https://yodprokl0112.com/":WARDENStealer|media
-"https://0112yodprokl.com/":WARDENStealer|media
-"https://lfdhwrogwegsdfwd.cc/":WARDENStealer|media
-"http://125.40.78.208:38023/bin.sh":Mozi|media
-"http://200.81.161.26:49974/i":Mirai|media
-"http://219.155.232.124:33050/i":Mozi|media
-"http://125.40.78.208:38023/i":Mozi|media
-"http://42.224.172.163:58817/bin.sh":Mozi|media
-"http://113.230.92.254:33570/i":Mirai|media
-"http://110.186.230.238:42394/i":Mirai|media
-"http://112.252.254.6:38261/bin.sh":Mozi|media
-"http://112.252.254.6:38261/i":Mozi|media
-"http://42.224.172.163:58817/i":Mozi|media
-"http://221.15.20.107:41515/i":Mozi|media
-"http://182.119.66.89:33045/i":Mirai|media
-"https://api.purplepink.app/ping-response":Unknown malware|media
-"http://114.159.242.115:46662/Mozi.m":Mozi|media
-"https://jsiuer.com/":WARDENStealer|media
-"https://dhjkfhjkdfg-host.com/":WARDENStealer|media
-"https://mantislab.website/":WARDENStealer|media
-"https://cybervantorium.website/":WARDENStealer|media
-"https://vinip-xup.mom/":WARDENStealer|media
+"http://5.175.221.19:9982/smhfatty.sh":Unknown malware|media
+"http://5.175.221.19:9982/wajio291/deathstarx86_64":Unknown malware|media
+"http://5.175.221.19:9982/wajio291/deathstarmips":Unknown malware|media
+"http://5.175.221.19:9982/wajio291/deathstarmipsel":Unknown malware|media
+"http://5.175.221.19:9982/wajio291/deathstararmv4l":Unknown malware|media
+"http://122.10.110.121:8888/supershell/login":Unknown malware|media
 "https://xskx.artemida.live/CFxAZ32heBwUL3G4":Unknown malware|media
 "https://cold-kiwi.com/strong/api/api.php":Unknown malware|media
-"https://vpnlocal.app/apk":TrickMo|media
-"https://icq.im/AoLH58xYS0_leBOpXFI":TangleBot|media
-"http://115.197.203.98:58475/i":malware_download|media
-"https://raw.githubusercontent.com/huseyinck/huseyinck.github.io/refs/heads/main/icons/2.0.zip":malware_download|media
-"http://125.40.72.56:44861/bin.sh":malware_download|media
-"https://raw.githubusercontent.com/hrushirajg23/bach_k/refs/heads/main/kernel/idt/pic/public/fonts/fa-solid-700.ttf":malware_download|media
-"http://105.158.79.136:51769/bin.sh":malware_download|media
-"http://222.137.141.108:60917/bin.sh":malware_download|media
-"https://github.com/ArcGrackleRemedy81/minecraft-chunk-border-visualizer-windows/releases/download/Release/MinecraftChunkBorderVisualizerWindows.zip":malware_download|media
-"http://115.55.217.26:33647/i":malware_download|media
-"http://95.137.187.16:49048/i":malware_download|media
-"https://github.com/PaladinForce/minecraft-enchantment-planner-windows/releases/download/Release/MinecraftEnchantmentPlannerWindows.zip":malware_download|media
-"http://103.19.49.134:55381/bin.sh":malware_download|media
-"http://95.137.205.241:37695/i":malware_download|media
-"http://154.242.11.146:54954/.i":malware_download|media
-"http://42.224.97.98:59060/.i":malware_download|media
-"http://112.255.221.118:41501/.i":malware_download|media
-"http://151.235.227.81:3653/i":malware_download|media
-"http://41.248.54.65:32261/i":malware_download|media
-"http://165.90.35.54:18088/i":malware_download|media
-"http://109.238.185.233:41420/i":malware_download|media
-"http://196.189.101.82:42424/.i":malware_download|media
-"http://45.172.218.85:40307/.i":malware_download|media
-"https://github.com/BannyTD/Anime-Crusaders-INF-Traits/releases/download/v1/CrusadersTraitDupe.zip":malware_download|media
-"https://raw.githubusercontent.com/humanhady/humanhady.github.io/refs/heads/main/platinize/Diomedeidae.zip":malware_download|media
-"https://github.com/BannyTD/CAPY-MACRO-anime-adventures/releases/download/v6/CapyMacroAA.zip":malware_download|media
-"https://raw.githubusercontent.com/Gasometerfeud483/gasometerfeud483.github.io/refs/heads/main/heavens/App_v1.8.zip":malware_download|media
-"https://github.com/BannyTD/MACROBLOX/releases/download/v1/BloxMacro.zip":malware_download|media
-"http://101.3.133.78:20866/.i":malware_download|media
-"http://103.208.181.162:3085/.i":malware_download|media
-"http://14.43.135.208:36392/.i":malware_download|media
-"http://178.173.188.207:50820/.i":malware_download|media
-"http://188.30.51.56:28059/.i":malware_download|media
-"http://178.242.223.229:43013/.i":malware_download|media
-"http://119.236.126.44:24728/.i":malware_download|media
-"http://121.181.38.96:35174/.i":malware_download|media
-"http://161.142.242.60:22857/.i":malware_download|media
-"http://175.173.113.208:47734/.i":malware_download|media
-"http://113.211.52.248:23363/.i":malware_download|media
-"http://175.173.190.54:12967/.i":malware_download|media
-"http://178.168.202.44:62499/.i":malware_download|media
-"http://119.236.3.3:25072/.i":malware_download|media
-"http://152.0.47.251:24029/.i":malware_download|media
-"http://113.237.105.122:65339/.i":malware_download|media
-"http://177.75.49.11:53427/.i":malware_download|media
-"http://115.55.217.26:33647/bin.sh":malware_download|media
-"http://103.146.11.58:28222/.i":malware_download|media
-"http://95.137.187.16:49048/bin.sh":malware_download|media
-"https://raw.githubusercontent.com/humanhady/skipwatch/refs/heads/main/benchmarks/test_pdfs/Mine_Doc_1.2.zip":malware_download|media
-"https://raw.githubusercontent.com/humanhady/skipwatch/refs/heads/main/benchmarks/Doc_Mine_2.0-beta.3.zip":malware_download|media
-"http://42.227.133.76:57426/i":malware_download|media
-"http://42.180.223.11:60799/i":malware_download|media
-"https://raw.githubusercontent.com/Evanlum2011/evanlum2011.github.io/refs/heads/main/fonts/v2.1.zip":malware_download|media
-"http://5.79.213.227:61565/.i":malware_download|media
-"http://183.188.106.31:58289/i":malware_download|media
-"https://raw.githubusercontent.com/nishantagarwall/nishantagarwall.github.io/main/docs/fa/v2.5.zip":malware_download|media
-"http://112.255.221.118:41501/i":malware_download|media
-"http://81.16.113.253:21179/.i":malware_download|media
-"http://78.39.95.111:14668/.i":malware_download|media
-"http://66.212.186.197:17795/.i":malware_download|media
-"http://78.188.28.178:16406/.i":malware_download|media
-"http://79.23.111.101:3060/.i":malware_download|media
-"http://80.11.205.254:33487/.i":malware_download|media
-"http://77.229.135.0:4018/.i":malware_download|media
-"http://42.227.133.76:57426/bin.sh":malware_download|media
-"http://196.189.101.82:42424/i":malware_download|media
-"http://78.25.126.68:33795/bin.sh":malware_download|media
-"http://222.141.73.10:57265/.i":malware_download|media
-"http://115.57.183.7:56061/.i":malware_download|media
-"http://42.176.125.207:33793/.i":malware_download|media
-"http://151.235.220.223:12987/i":malware_download|media
-"http://177.36.250.30:17007/i":malware_download|media
-"http://125.25.184.233:45759/i":malware_download|media
-"http://176.101.43.195:39957/i":malware_download|media
-"http://113.165.45.203:26794/i":malware_download|media
-"http://173.175.93.47:48858/i":malware_download|media
-"http://121.101.129.212:25036/i":malware_download|media
-"http://103.10.228.28:50153/i":malware_download|media
-"https://raw.githubusercontent.com/fahad009/ptest/refs/heads/master/web/images/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/fahad009/StreaminAudioDemo/refs/heads/master/html/img/public/fonts/fa-solid-700.ttf":malware_download|media
-"http://41.248.54.65:32261/.i":malware_download|media
-"http://109.238.185.233:41420/.i":malware_download|media
-"http://46.197.172.33:52752/.i":malware_download|media
-"http://46.100.5.27:5004/.i":malware_download|media
-"http://45.128.188.204:25845/.i":malware_download|media
-"https://raw.githubusercontent.com/fahad009/php_v3/refs/heads/master/web/Page1List_2/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/fahad009/NodeJsSample/refs/heads/master/views/pages/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/usmanManzoor-Dev/Student-Management-System/refs/heads/main/Practice-Project/css/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/fahad009/phppro/refs/heads/master/web/Page1List_2/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/fahad009/phpv4/refs/heads/master/web/Page1List_2/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/SulemanFaheem/Bmi-Calculator/refs/heads/main/android/app/src/main/kotlin/com/example/flutter_application_11/public/fonts/fa-solid-700.ttf":malware_download|media
-"http://115.63.135.33:35123/i":malware_download|media
-"http://123.148.142.100:52469/bin.sh":malware_download|media
-"https://raw.githubusercontent.com/Czechoslovakanger677/czechoslovakanger677.github.io/refs/heads/main/_includes/Release-v1.9-alpha.2.zip":malware_download|media
-"https://raw.githubusercontent.com/Damadamachequebook6546/damadamachequebook6546.github.io/refs/heads/main/assets/css/App_v2.9.zip":malware_download|media
-"http://154.242.11.146:54954/i":malware_download|media
-"http://151.235.227.81:3653/.i":malware_download|media
-"http://14.43.213.194:57926/.i":malware_download|media
-"http://165.90.35.54:18088/.i":malware_download|media
-"https://github.com/RobRunCheatHacks/RobRun-Hack/releases/download/1.0.0/RobRun-Hack.zip":malware_download|media
-"https://github.com/RobRunCheatHacks/ROB-RUN-HACK-CHEATS/releases/download/1.0.0/Rob-Run-Hack-cheats.zip":malware_download|media
-"http://42.176.125.207:33793/bin.sh":malware_download|media
+"http://123.10.6.116:58708/i":malware_download|media
+"http://117.190.134.253:38523/i":malware_download|media
+"http://196.188.75.58:54539/i":malware_download|media
+"http://130.12.209.132:36012/i":malware_download|media
+"https://raw.githubusercontent.com/difamiliar5739/difamiliar5739.github.io/refs/heads/main/src/content/3.7.zip":malware_download|media
+"https://raw.githubusercontent.com/difamiliar5739/windows-fps-boost-utility/refs/heads/main/bin/boost-fps-utility-windows-2.4.zip":malware_download|media
+"http://125.43.248.171:47378/i":malware_download|media
+"http://117.190.134.253:38523/bin.sh":malware_download|media
+"http://115.62.146.0:50915/i":malware_download|media
+"http://27.215.178.124:40937/.i":malware_download|media
+"http://115.62.146.0:50915/.i":malware_download|media
+"http://27.215.178.124:40937/i":malware_download|media
+"http://123.14.239.44:46150/.i":malware_download|media
+"http://115.62.34.115:40923/.i":malware_download|media
+"http://123.8.208.145:44464/i":malware_download|media
+"http://223.221.64.35:35137/.i":malware_download|media
+"http://219.157.235.251:44022/i":malware_download|media
+"http://130.12.209.132:36012/bin.sh":malware_download|media
+"https://raw.githubusercontent.com/Pratheesha100/Seamless-mobile-application/refs/heads/main/app/src/androidTest/java/com/example/myapplication/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://github.com/tonegrousebreed/drink-the-ocean-script-gui-x64/releases/download/latest/Installer-x64-v1.2.9.zip":malware_download|media
+"https://raw.githubusercontent.com/Shahriar1824/TwitterLikeStatusBox/refs/heads/master/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Maksudur7/SvelteKit-backend/refs/heads/main/public/fonts/fa-solid-700.ttf":malware_download|media
+"http://196.190.105.170:57937/i":malware_download|media
+"https://raw.githubusercontent.com/Maksudur7/3d-website-test/refs/heads/main/src/public/fonts/fa-solid-700.ttf":malware_download|media
+"http://222.138.118.233:33513/i":malware_download|media
+"https://raw.githubusercontent.com/santosh214/osms/refs/heads/master/css/fontawesome/svgs/brands/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Maksudur7/study-hub-surver/refs/heads/main/api/public/fonts/fa-solid-700.ttf":malware_download|media
+"http://115.49.77.181:60306/bin.sh":malware_download|media
+"https://raw.githubusercontent.com/darshilkapadia168/Stabulam-Website/refs/heads/main/favicon/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/AbuZafor99/Noor-Tasbih/refs/heads/main/app/src/androidTest/java/com/example/digitaltajbih/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/darshilkapadia168/js-practice-projects/refs/heads/main/Bubble%20Game/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Maksudur7/assinment1/refs/heads/main/Flower%20Asset/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Shahriar1824/email_template/refs/heads/master/images/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Pratheesha100/FocusFlow-mobile-application/refs/heads/main/app/src/main/java/com/geeklabs/remindme/activities/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/naeemsarker02/teamWork_2/refs/heads/main/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Shahriar1824/race-to-100/refs/heads/main/demo/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/edelle-del/YOLOv26_Detection_Analysis.ipynb/refs/heads/main/Deliverables/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/EricDav/coinbase-dashboard/refs/heads/main/assets/css/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Maksudur7/C-taskbar-secqurity/refs/heads/main/obj/Debug/net8.0/ref/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/MohammedAmr04/Hotel-Management/refs/heads/main/hotel/src/main/java/com/hotel/hotel/Json/JSON/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/naeemsarker02/teamWork__test/refs/heads/main/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/fayzan101/File-Compression-Tool/refs/heads/master/uploads/folder/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Pratheesha100/Threads-Practice-Java-/refs/heads/main/2022Threads/src/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/argha-ghosh/wt-fall-25-26/refs/heads/main/Lab/labPHome/images/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/shiuly-28/career-code-server/refs/heads/main/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Maksudur7/newFile/refs/heads/main/newFile/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/duaasiraj/Library-Management-System-COAL/refs/heads/master/data/documentation/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Maksudur7/EduContactBackend/refs/heads/main/api/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Shubhamxshah/ops/refs/heads/main/ingress/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Shahriar1824/Vanila-JS-QR-Code-Generator/refs/heads/main/img/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Shahriar1824/Non-Responsive-Email-Template/refs/heads/master/http/shahriar1824.github.io/Non-Responsive-Email-Template/images/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/darshilkapadia168/modern-website/refs/heads/main/Cynthia%20Ugwu/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Pratheesha100/Bus-Ticket-Reservation-System-User-Handling/refs/heads/master/UserDemo/src/main/java/com/user/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Maksudur7/text-edetor-projects/refs/heads/main/Job%20assinment%20task/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Pratheesha100/data-structures-practice/refs/heads/main/DSA%20Stack/bin/LabQuestion3/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Pratheesha100/File-Handling-C-programming-/refs/heads/main/File%20handling/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Maksudur7/Testing-Repo/refs/heads/main/pages/Home/Home/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Maksudur7/g3-architects-websit/refs/heads/main/my-practice/image/icons/public/fonts/fa-solid-700.ttf":malware_download|media
+"http://180.93.63.2/x86":malware_download|media
+"http://115.62.34.115:40923/i":malware_download|media
+"http://115.62.34.115:40923/bin.sh":malware_download|media
+"http://115.60.252.175:59522/bin.sh":malware_download|media
+"http://180.93.63.2/x86_64":malware_download|media
+"https://downloads.unoplayy.com/uno-setup-Installer-1.0.0.zip":malware_download|media
+"http://103.83.9.186:2441/bin.sh":malware_download|media
+"http://103.83.9.186:2441/i":malware_download|media
+"http://123.14.239.44:46150/i":malware_download|media
+"http://113.160.0.30:39944/.i":malware_download|media
+"http://42.230.225.17:33050/.i":malware_download|media
+"http://42.231.36.114:36537/.i":malware_download|media
+"http://112.254.108.225:40192/.i":malware_download|media
+"http://125.41.216.23:52998/.i":malware_download|media
+"http://112.239.96.199:57101/.i":malware_download|media
+"http://42.231.89.102:44097/.i":malware_download|media
+"http://42.178.22.22:45469/i":malware_download|media
+"http://42.178.22.22:45469/.i":malware_download|media
+"https://www.dropbox.com/scl/fi/big2hpepyboz6ic2hbwdv/KittyClient.exe?rlkey=nxuqqa5p5nu8zq3ipvt3ca72c&st=xoz1qlmg&dl=1":malware_download|media
+"http://116.140.12.235:42061/.i":malware_download|media
+"http://154.223.128.222:39250/.i":malware_download|media
+"http://196.190.11.194:56942/.i":malware_download|media
+"http://112.31.189.32:48042/.i":malware_download|media
+"http://27.215.178.124:40937/bin.sh":malware_download|media
+"http://182.113.207.144:35217/i":malware_download|media
+"http://123.14.239.44:46150/bin.sh":malware_download|media
+"https://raw.githubusercontent.com/kabredramany/Badou/refs/heads/main/microcosmian/tools-c-3.6.zip":malware_download|media
+"https://raw.githubusercontent.com/kabredramany/Badou/refs/heads/main/microcosmian/tools-c-3.1.zip":malware_download|media
+"http://123.8.208.145:44464/bin.sh":malware_download|media
+"http://115.62.146.0:50915/bin.sh":malware_download|media
+"http://59.97.255.243:56985/i":malware_download|media
+"http://175.174.7.208:55548/i":malware_download|media
+"http://223.221.64.35:35137/i":malware_download|media
+"http://223.221.64.35:35137/bin.sh":malware_download|media
+"http://112.239.96.199:57101/i":malware_download|media
+"http://112.254.108.225:40192/i":malware_download|media
+"http://116.140.12.235:42061/i":malware_download|media
+"http://125.41.216.23:52998/i":malware_download|media
+"http://42.178.22.22:45469/bin.sh":malware_download|media
+"http://196.190.11.194:56942/bin.sh":malware_download|media
+"http://78.25.123.5:38863/.i":malware_download|media
