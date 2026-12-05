@@ -1,4 +1,7 @@
 cve,vendor,product,name,date_added,ransomware
+CVE-2026-139934,Microsoft,Azure API Management (APIM),Microsoft Azure API Management Incorrect Authorization Vulnerability,2026-12-04,Unknown
+CVE-2026-80325,Ping Identity,PingIDM,Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability,2026-12-04,Unknown
+CVE-2026-80326,Ping Identity,PingIDM,Ping Identity PingIDM Improper Preservation of Permissions Vulnerability,2026-12-04,Unknown
 CVE-2026-87887,Acronis,Acronis Backup,Acronis Acronis Backup Incorrect Authorization Vulnerability,2026-12-03,Unknown
 CVE-2026-125160,TYPO3,TYPO3 CMS,TYPO3 CMS Information Disclosure Vulnerability,2026-11-30,Unknown
 CVE-2026-61500,Rejetto,HTTP File Server (HFS),Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability,2026-11-30,Unknown
@@ -20,7 +23,3 @@ CVE-2026-131914,Idunno,AntiCsrf,Idunno AntiCsrf Deserialization of Untrusted Dat
 CVE-2026-132165,Drupal,Core,Drupal Core Remote Code Execution Vulnerability,2026-11-24,Unknown
 CVE-2026-133968,Project MONAI,MONAI Label,Project MONAI MONAI Label Path Traversal Vulnerability,2026-11-23,Unknown
 CVE-2026-134624,N-able,MailAssure,N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability,2026-11-23,Unknown
-CVE-2026-129448,Apache,Roller,Apache Roller Deserialization of Untrusted Data Vulnerability,2026-11-20,Unknown
-CVE-2026-123890,Broadcom,VMware vCenter,VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability,2026-11-20,Unknown
-CVE-2025-42884,SAP,NetWeaver,SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability,2026-11-20,Unknown
-CVE-2026-76466,Cisco,Expressway Series,Cisco Expressway Series Use of Hard-coded Credentials Vulnerability,2026-11-20,Unknown

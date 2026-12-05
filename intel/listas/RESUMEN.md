@@ -3,19 +3,19 @@
 <!-- Generado por tools/sync_cti.py desde ScriptNewsCTI - no editar a mano -->
 
 **Origen:** [ScriptNewsCTI](https://github.com/BlueShield-Ch4rl13/ScriptNewsCTI)  
-**Feed generado:** 2026-12-04 04:05 UTC  
-**Listas generadas:** 2026-12-04T06:39:42Z  
+**Feed generado:** 2026-12-05 05:51 UTC  
+**Listas generadas:** 2026-12-05T14:58:36Z  
 **Filtro aplicado:** nivel minimo `media`, maximo `30` dias de antiguedad
 
 ## Que hay en cada lista
 
 | Indicador | Entradas | Uso previsto |
 |---|---:|---|
-| IP | 811 | Caza programada, no alerta directa |
-| Dominio | 201 | Caza programada, no alerta directa |
-| URL | 442 | Caza programada, no alerta directa |
-| Hash | 906 | **Alerta directa**: un hash coincide o no |
-| CVE en KEV | 25 | Priorizacion de parcheo y caza de explotacion |
+| IP | 767 | Caza programada, no alerta directa |
+| Dominio | 244 | Caza programada, no alerta directa |
+| URL | 1660 | Caza programada, no alerta directa |
+| Hash | 1290 | **Alerta directa**: un hash coincide o no |
+| CVE en KEV | 24 | Priorizacion de parcheo y caza de explotacion |
 
 ## Por que las IP y los dominios no alertan
 
@@ -29,51 +29,51 @@ mirar. Se despliegan como **consultas de caza programadas con umbral**, en
 El hash es distinto: no comparte infraestructura con nada legitimo, asi que
 va como alerta y ademas sin caducidad.
 
-## Que se descarto del feed (9 de 2369)
+## Que se descarto del feed (91 de 4052)
 
 | Motivo | Descartados |
 |---|---:|
-| nivel bajo | 9 |
+| nivel bajo | 91 |
 
 ## Familias mas presentes
 
 | Amenaza | Indicadores |
 |---|---:|
-| Unknown malware | 1097 |
-| Risk Alert: Widespread Propagation of the FlyLegit Botnet | 177 |
-| Mirai | 133 |
-| VShell | 108 |
-| Unknown Stealer | 100 |
-| malware_download | 99 |
-| Unknown Loader | 74 |
-| Vidar | 62 |
-| Unknown RAT | 51 |
-| Remcos | 30 |
-| SNOWLIGHT | 29 |
-| Mozi | 25 |
+| Unknown malware | 1047 |
+| VShell | 1044 |
+| Mirai | 442 |
+| SNOWLIGHT | 310 |
+| SalatStealer | 202 |
+| malware_download | 100 |
+| Cobalt Strike | 96 |
+| Unknown Loader | 83 |
+| Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players | 78 |
+| IClickFix | 46 |
+| Unknown Stealer | 45 |
+| Unknown RAT | 39 |
 
 ## Ficheros generados
 
 | Fichero | Entradas |
 |---|---:|
-| `wazuh/cti_ip` | 811 |
-| `wazuh/cti_dominio` | 201 |
-| `wazuh/cti_url` | 442 |
-| `wazuh/cti_hash` | 906 |
-| `wazuh/cti_cve_kev` | 25 |
-| `splunk/cti_ip.csv` | 811 |
-| `splunk/cti_dominio.csv` | 201 |
-| `splunk/cti_url.csv` | 442 |
-| `splunk/cti_hash.csv` | 906 |
-| `splunk/cti_cve_kev.csv` | 25 |
-| `sentinel/CTI_Ip.csv` | 811 |
-| `sentinel/CTI_Dominio.csv` | 201 |
-| `sentinel/CTI_Url.csv` | 442 |
-| `sentinel/CTI_Hash.csv` | 906 |
-| `elastic/cti_ip.ndjson` | 811 |
-| `elastic/cti_dominio.ndjson` | 201 |
-| `elastic/cti_url.ndjson` | 442 |
-| `elastic/cti_hash.ndjson` | 906 |
+| `wazuh/cti_ip` | 767 |
+| `wazuh/cti_dominio` | 244 |
+| `wazuh/cti_url` | 1660 |
+| `wazuh/cti_hash` | 1290 |
+| `wazuh/cti_cve_kev` | 24 |
+| `splunk/cti_ip.csv` | 767 |
+| `splunk/cti_dominio.csv` | 244 |
+| `splunk/cti_url.csv` | 1660 |
+| `splunk/cti_hash.csv` | 1290 |
+| `splunk/cti_cve_kev.csv` | 24 |
+| `sentinel/CTI_Ip.csv` | 767 |
+| `sentinel/CTI_Dominio.csv` | 244 |
+| `sentinel/CTI_Url.csv` | 1660 |
+| `sentinel/CTI_Hash.csv` | 1290 |
+| `elastic/cti_ip.ndjson` | 767 |
+| `elastic/cti_dominio.ndjson` | 244 |
+| `elastic/cti_url.ndjson` | 1660 |
+| `elastic/cti_hash.ndjson` | 1290 |
 
 ## Como se instala cada una
 
