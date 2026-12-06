@@ -1,1660 +1,286 @@
 "http://154.94.232.212:9999/ipf_cs.exe":Cobalt Strike|media
-"https://github.com/SCUMBAG0LEE/E-Commerce-Marketplace/releases/download/3.0.7/E-Commerce-Marketplace-3.0.7.zip":SmartLoader|media
-"http://182.16.98.85:21/?h=182.16.98.85&p=21&t=ws&a=m64&stage=true":VShell|media
-"http://119.42.148.190:8081/?h=119.42.148.190&p=8081&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.91/?h=182.16.98.91&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.82/?h=182.16.98.82&p=80&t=tcp&a=l32&stage=true":SNOWLIGHT|media
-"http://182.16.98.85/?h=182.16.98.85&p=80&t=tcp&a=l32&stage=true":SNOWLIGHT|media
-"http://182.16.98.88/?h=182.16.98.88&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.93/?h=182.16.98.93&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.91/?h=182.16.98.91&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.90/?h=182.16.98.90&p=80&t=ws&a=l64&stage=true":SNOWLIGHT|media
-"http://119.42.148.189/?h=119.42.148.189&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.92/?h=182.16.98.92&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://119.42.148.187/?h=119.42.148.187&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=w32&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=w64&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=d64&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=m64&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=a32&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=a64&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=l32&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=l64&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=w32&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=w64&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=d64&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=m64&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=a32&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=a64&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=l32&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=w32&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=w64&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=d64&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=m64&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=a32&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=a64&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=l32&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=l64&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=w32&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=w64&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=d64&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=m64&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=a32&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=a64&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=l32&stage=true":VShell|media
-"http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=l64&stage=true":VShell|media
-"http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=l64&stage=true":VShell|media
-"http://182.16.98.85/?h=182.16.98.85&p=80&t=tcp&a=l64&stage=true":SNOWLIGHT|media
-"http://182.16.98.89/?h=182.16.98.89&p=80&t=ws&a=l32&stage=true":SNOWLIGHT|media
-"http://182.16.98.85/?h=182.16.98.85&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.93/?h=182.16.98.93&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.93/?h=182.16.98.93&p=80&t=ws&a=l64&stage=true":SNOWLIGHT|media
-"http://119.42.148.190/?h=119.42.148.190&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://119.42.148.190/?h=119.42.148.190&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.94/?h=182.16.98.94&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://119.42.148.190/?h=119.42.148.190&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.89/?h=182.16.98.89&p=80&t=ws&a=l64&stage=true":SNOWLIGHT|media
-"http://119.42.148.189:2333/?h=119.42.148.189&p=2333&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.82/?h=182.16.98.82&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://119.42.148.190/?h=119.42.148.190&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://119.42.148.190/?h=119.42.148.190&p=80&t=tcp&a=w32&stage=true":VShell|media
-"http://119.42.148.186/?h=119.42.148.186&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://119.42.148.190/?h=119.42.148.190&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://119.42.148.190/?h=119.42.148.190&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://119.42.148.186/?h=119.42.148.186&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://119.42.148.186/?h=119.42.148.186&p=80&t=tcp&a=w64&stage=true":VShell|media
-"http://119.42.148.190/?h=119.42.148.190&p=80&t=ws&a=w32&stage=true":VShell|media
-"http://119.42.148.186/?h=119.42.148.186&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://119.42.148.186/?h=119.42.148.186&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://154.94.232.212:9999/probe_docker.exe":VShell|media
-"http://154.94.232.212:9999/s46_stager.ps1":VShell|media
-"http://154.94.232.212:9999/vshell_agent_x64.exe":VShell|media
-"http://82.22.62.147:8080/bot.arc_gnu_2017.09_prebuilt_uclibc_le_arc700_linux_install":Mirai|media
-"http://82.22.62.147:8080/bot.i586":Mirai|media
-"http://82.22.62.147:8080/bot.i486":Mirai|media
-"http://82.22.62.147:8080/bot.armv5l":Mirai|media
-"http://82.22.62.147:8080/bot.armv4l":Mirai|media
-"http://82.22.62.147:8080/bot.mipsel":Mirai|media
-"http://82.22.62.147:8080/bot.powerpc":Mirai|media
-"http://154.94.232.212:9999/l1v4_dwmapi.dll":VShell|media
-"http://154.94.232.212:9999/l1v4_Dll1.dll":Cobalt Strike|media
-"http://154.94.232.212:9999/l1v4_crypt32.dll":VShell|media
-"http://154.94.232.212:9999/l1_winobj_version_winobj64.exe":VShell|media
-"http://154.94.232.212:9999/l1_winobj_version_version.dll":VShell|media
-"https://camelliabroch.net/token/beta-json.js":SmartApeSG|media
-"https://chromitedun.info/token/beta-json.js":SmartApeSG|media
-"http://154.94.232.212:9999/l1_bililive_libcef_Dll1.dll":Cobalt Strike|media
-"https://chromitedun.info/token/route-bundle.js":SmartApeSG|media
-"https://chromitedun.info/token/token-state":SmartApeSG|media
-"https://featherswallet.net/download/files/releases/linux/feather-2.8.1-a.AppImage":Unknown malware|media
-"https://featherswallet.net/download/files/releases/mac/Feather.app.zip":Unknown malware|media
-"https://featherswallet.net/download/files/releases/linux/feather-2.8.1-linux.zip":Unknown malware|media
-"https://featherswallet.net/download/files/releases/linux/feather-2.8.1.AppImage":Unknown malware|media
-"https://featherswallet.net/download/files/releases/win-installer/feather-2.8.1-win.zip":Unknown malware|media
+"https://github.com/Skinandevastate/rob-run-cheat/releases/download/latest/Installer-x64-v1.2.9.zip":MopsStealer|media
+"https://22lp1.784bcct.life/1fcb3049086b47329447-1.9.xpi":Unknown malware|media
+"https://163.52.128.111":Unknown malware|media
+"https://163.52.128.111:45043":Unknown malware|media
+"http://163.52.128.111:3000":Unknown malware|media
+"https://195.178.110.200.sslip.io/c/ingest/Saber-loader":Unknown Loader|media
+"https://195.178.110.200.sslip.io/c/task/Saber-loader":Unknown Loader|media
+"http://192.162.199.249/we57xj14g":AMOS|media
+"https://downloads.getmonero.org/cli/androidarm7":Unknown malware|media
+"https://downloads.getmonero.org/cli/freebsd64":Unknown malware|media
+"https://downloads.getmonero.org/cli/linux64":Unknown malware|media
+"http://193.32.204.47:8700/api/modules/hcdp/0.4.16":Hermes (Stealer)|media
+"http://193.32.204.47:8700/api/modules/hidden-desktop/0.1.93":Hermes (Stealer)|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=ws&a=a64&stage=true":VShell|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=ws&a=a32&stage=true":VShell|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=ws&a=m64&stage=true":VShell|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=ws&a=d64&stage=true":VShell|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=ws&a=w64&stage=true":VShell|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=ws&a=w32&stage=true":VShell|media
+"http://182.16.98.82/?h=182.16.98.82&p=80&t=tcp&a=a64&stage=true":VShell|media
+"http://182.16.98.89:2333/?h=182.16.98.89&p=2333&t=tcp&a=d64&stage=true":VShell|media
+"http://182.16.98.94/?h=182.16.98.94&p=80&t=ws&a=l64&stage=true":SNOWLIGHT|media
+"http://43.139.226.160:18084/?h=43.139.226.160&p=18084&t=tcp&a=l64&stage=true":VShell|media
+"http://182.16.98.89/?h=182.16.98.89&p=80&t=tcp&a=m64&stage=true":VShell|media
+"http://182.16.98.82/?h=182.16.98.82&p=80&t=ws&a=l32&stage=true":VShell|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=ws&a=d64&stage=true":VShell|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=ws&a=w64&stage=true":VShell|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=ws&a=w32&stage=true":VShell|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=tcp&a=l32&stage=true":VShell|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=tcp&a=a64&stage=true":VShell|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=tcp&a=a32&stage=true":VShell|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=tcp&a=m64&stage=true":VShell|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=tcp&a=d64&stage=true":VShell|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=tcp&a=w64&stage=true":VShell|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=tcp&a=w32&stage=true":VShell|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=ws&a=l64&stage=true":VShell|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=ws&a=l32&stage=true":VShell|media
+"http://47.102.104.95:8088/aaa9":Cobalt Strike|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=tcp&a=l64&stage=true":VShell|media
+"http://114.116.227.169:8084/?h=114.116.227.169&p=8084&t=tcp&a=l64&stage=true":VShell|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=tcp&a=l32&stage=true":VShell|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=tcp&a=a64&stage=true":VShell|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=tcp&a=a32&stage=true":VShell|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=tcp&a=m64&stage=true":VShell|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=tcp&a=d64&stage=true":VShell|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=tcp&a=w64&stage=true":VShell|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=tcp&a=w32&stage=true":VShell|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=ws&a=l64&stage=true":VShell|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=ws&a=l32&stage=true":VShell|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=ws&a=a64&stage=true":VShell|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=ws&a=a32&stage=true":VShell|media
+"http://124.223.164.97:8081/?h=124.223.164.97&p=8081&t=ws&a=m64&stage=true":VShell|media
+"https://hadescheats.cc/":MopsStealer|media
+"https://hadescheats.cc/Installer-x64-v1.2.9.zip":MopsStealer|media
+"https://hadescheats.cc/Installer-x64-v3.1.zip":MopsStealer|media
+"https://github.com/SensationBeatPlan/Roblox-Executor":MopsStealer|media
+"https://github.com/SensationBeatPlan/Roblox-Executor/releases/download/latest/Installer-x64-v2.8.5.zip":MopsStealer|media
+"https://github.com/SensationBeatPlan/genshin-x64-mod-menu":MopsStealer|media
+"https://github.com/SensationBeatPlan/gta-6-pc-release-port":MopsStealer|media
+"https://github.com/SensationBeatPlan/rob-run":MopsStealer|media
+"https://github.com/SensationBeatPlan/rob-run-cheat":MopsStealer|media
+"https://www.dropbox.com/scl/fi/ba5c19fzf7vd9qsufmbt6/hades-v1.3.0.rar":MopsStealer|media
 "https://featherswallet.net/download/files/releases/win-installer/FeatherWalletSetup-2.8.1.exe":Unknown malware|media
-"http://82.22.62.147:8080/cat.sh":Mirai|media
-"http://82.22.62.147:8080/bot.x86_64":Mirai|media
-"http://82.22.62.147:8080/bot.sh4":Mirai|media
-"http://82.22.62.147:8080/bot.mips":Mirai|media
-"http://82.22.62.147:8080/bot.m68k":Mirai|media
-"http://82.22.62.147:8080/bot.i686":Mirai|media
-"http://182.16.98.92/?h=182.16.98.92&p=80&t=ws&a=l64&stage=true":SNOWLIGHT|media
-"http://182.16.98.90/?h=182.16.98.90&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.86/?h=182.16.98.86&p=80&t=ws&a=l32&stage=true":VShell|media
-"http://119.42.148.186/?h=119.42.148.186&p=80&t=tcp&a=l32&stage=true":SNOWLIGHT|media
-"http://182.16.98.92/?h=182.16.98.92&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://119.42.148.186/?h=119.42.148.186&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://119.42.148.190/?h=119.42.148.190&p=80&t=ws&a=a64&stage=true":VShell|media
-"http://119.42.148.186/?h=119.42.148.186&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.87/?h=182.16.98.87&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://119.42.148.187/?h=119.42.148.187&p=80&t=ws&a=l32&stage=true":SNOWLIGHT|media
-"http://182.16.98.87:8081/?h=182.16.98.87&p=8081&t=ws&a=m64&stage=true":VShell|media
-"http://119.42.148.186:21/?h=119.42.148.186&p=21&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.88:2333/?h=182.16.98.88&p=2333&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.92/?h=182.16.98.92&p=80&t=tcp&a=l32&stage=true":SNOWLIGHT|media
-"https://bj8865.com/":NjRAT|media
-"http://182.16.98.87/?h=182.16.98.87&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://106.12.47.232:52806/?h=106.12.47.232&p=52806&t=ws&a=a32&stage=true":VShell|media
-"http://119.42.148.190:2333/?h=119.42.148.190&p=2333&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.86/?h=182.16.98.86&p=80&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.86/?h=182.16.98.86&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.86/?h=182.16.98.86&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.92/?h=182.16.98.92&p=80&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.92/?h=182.16.98.92&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.92/?h=182.16.98.92&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.92/?h=182.16.98.92&p=80&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.92/?h=182.16.98.92&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.93/?h=182.16.98.93&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.93/?h=182.16.98.93&p=80&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.93/?h=182.16.98.93&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.93/?h=182.16.98.93&p=80&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.93/?h=182.16.98.93&p=80&t=ws&a=w32&stage=true":VShell|media
-"http://64.89.163.112/x86_64":Mirai|media
-"http://103.125.163.10:7080/x86_64":Hajime|media
-"http://103.164.200.170:7080/x86_64":Hajime|media
-"http://2.27.248.193/larp/x86_64":Mirai|media
-"http://180.93.63.2/x86_64":Mirai|media
-"http://180.93.69.174/mipsel":Mirai|media
-"https://118.190.204.115:443/aaa9":Cobalt Strike|media
-"http://191.96.81.156:8000/arm64":Mirai|media
-"http://45.198.224.130/syn/f9c_x64":Unknown malware|media
-"http://191.96.81.156:8000/arm4":Mirai|media
-"https://39.109.126.185/?h=39.109.126.185&p=80&t=tcp&a=l32&stage=true":SNOWLIGHT|media
-"http://182.16.98.86/?h=182.16.98.86&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://119.42.148.186:21/?h=119.42.148.186&p=21&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.87/?h=182.16.98.87&p=80&t=tcp&a=l64&stage=true":SNOWLIGHT|media
-"http://119.42.148.189/?h=119.42.148.189&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://39.109.126.185/?h=39.109.126.185&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://39.109.126.185/?h=39.109.126.185&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://39.109.126.185/?h=39.109.126.185&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://39.109.126.185/?h=39.109.126.185&p=80&t=ws&a=w32&stage=true":VShell|media
-"http://39.109.126.185/?h=39.109.126.185&p=80&t=ws&a=a64&stage=true":VShell|media
-"http://39.109.126.185/?h=39.109.126.185&p=80&t=ws&a=l64&stage=true":VShell|media
-"http://39.109.126.185/?h=39.109.126.185&p=80&t=ws&a=l32&stage=true":VShell|media
-"http://39.109.126.185/?h=39.109.126.185&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://39.109.126.185/?h=39.109.126.185&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://39.109.126.185/?h=39.109.126.185&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://39.109.126.185/?h=39.109.126.185&p=80&t=tcp&a=l64&stage=true":SNOWLIGHT|media
-"http://39.109.126.185/?h=39.109.126.185&p=80&t=tcp&a=l32&stage=true":SNOWLIGHT|media
-"http://39.109.126.185/?h=39.109.126.185&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://39.109.126.185/?h=39.109.126.185&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.91/?h=182.16.98.91&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.92:2333/?h=182.16.98.92&p=2333&t=tcp&a=d64&stage=true":VShell|media
-"http://198.44.178.17:8084/?h=198.44.178.17&p=8084&t=ws&a=d64&stage=true":VShell|media
-"http://106.12.47.232:52806/?h=106.12.47.232&p=52806&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.89/?h=182.16.98.89&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://119.42.148.187/?h=119.42.148.187&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://119.42.148.189/?h=119.42.148.189&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.91/?h=182.16.98.91&p=80&t=tcp&a=l32&stage=true":SNOWLIGHT|media
-"http://182.16.98.90/?h=182.16.98.90&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.89/?h=182.16.98.89&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.90/?h=182.16.98.90&p=80&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.94/?h=182.16.98.94&p=80&t=ws&a=a64&stage=true":VShell|media
-"https://39.109.126.185/?h=39.109.126.185&p=80&t=ws&a=w64&stage=true":VShell|media
-"https://39.109.126.185/?h=39.109.126.185&p=80&t=ws&a=w32&stage=true":VShell|media
-"http://31.59.220.93/bin/lithium.aarch64":Mirai|media
-"http://31.59.220.93/bin/lithium.arm":Mirai|media
-"http://31.59.220.93/bin/lithium.i686":Mirai|media
-"http://31.59.220.93/bin/lithium.m68k":Mirai|media
-"http://31.59.220.93/bin/lithium.mips":Mirai|media
-"http://31.59.220.93/bin/lithium.ppc":Mirai|media
-"http://31.59.220.93/bin/lithium.sh4":Mirai|media
-"http://31.59.220.93/bin/lithium.x86_64":Mirai|media
-"http://180.93.69.174/arm":Mirai|media
-"http://180.93.69.174/mips":Mirai|media
-"http://180.93.69.174/i686":Mirai|media
-"http://180.93.69.174/ppc":Mirai|media
-"http://180.93.69.174/m68k":Mirai|media
-"http://180.93.69.174/sh4":Mirai|media
-"http://180.93.69.174/aarch64":Mirai|media
-"https://www.sear-stahl.de/t/img?k=bqqilxrh0zisiv4c&v=194538":Unknown Loader|media
-"https://www.sear-recycling.de/t/img?k=j3y2zu4m1f78292m&v=199047":Unknown Loader|media
-"http://160.191.243.95/most-arm5":Mirai|media
-"http://160.191.243.95/most-arm6":Mirai|media
-"http://160.191.243.95/most-m68k":Mirai|media
-"http://160.191.243.95/most-mips":Mirai|media
-"http://160.191.243.95/most-ppc":Mirai|media
-"http://160.191.243.95/most-mpsl":Mirai|media
-"http://160.191.243.95/most-sh4":Mirai|media
-"http://180.93.69.174/bins/sora.x86_64":Mirai|media
-"http://180.93.69.174/bins/sora.x86":Mirai|media
-"http://180.93.69.174/bins/sora.i686":Mirai|media
-"http://180.93.69.174/bins/sora.ppc":Mirai|media
-"http://180.93.69.174/bins/sora.m68k":Mirai|media
-"http://180.93.69.174/bins/sora.sh4":Mirai|media
-"http://180.93.69.174/bins/sora.aarch64":Mirai|media
-"http://180.93.69.174/bins/sora.mips":Mirai|media
-"http://193.32.204.47:8700/api/modules/client-recovery/1.1.26":Hermes (Stealer)|media
-"http://193.32.204.47:8700/api/modules/clipboard/0.1.0":Hermes (Stealer)|media
-"http://193.32.204.47:8700/api/modules/file-manager/0.1.1":Hermes (Stealer)|media
-"http://193.32.204.47:8700/api/modules/hcdp/0.4.10":Hermes (Stealer)|media
-"http://193.32.204.47:8700/api/modules/hidden-desktop/0.1.90":Hermes (Stealer)|media
-"http://193.32.204.47:8700/api/modules/input-logger/0.2.0":Hermes (Stealer)|media
-"http://193.32.204.47:8700/api/modules/media/0.1.1":Hermes (Stealer)|media
-"http://193.32.204.47:8700/api/modules/process-manager/0.1.1":Hermes (Stealer)|media
-"http://193.32.204.47:8700/api/modules/reverse/0.1.0":Hermes (Stealer)|media
-"http://193.32.204.47:8700/api/modules/screen-viewer/0.1.7":Hermes (Stealer)|media
-"http://193.32.204.47:8700/api/modules/terminal/0.1.0":Hermes (Stealer)|media
-"http://193.32.204.47:8700/api/modules/url-download/1.0.0":Hermes (Stealer)|media
-"http://193.32.204.47:8080/ws/publisher":Hermes (Stealer)|media
-"http://193.32.204.47:8700/api/modules/catalog":Hermes (Stealer)|media
-"http://193.32.204.47:8787/api/client/report":Hermes (Stealer)|media
-"http://185.99.96.149/yrjrs/abc.bba":Unknown malware|media
-"http://85.234.100.107/yrjrs/cc.bba":Unknown malware|media
-"https://camelliabroch.net/token/token-state":SmartApeSG|media
-"https://camelliabroch.net/token/route-bundle.js":SmartApeSG|media
-"http://82.156.240.211:7777/aaa9":Cobalt Strike|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=tcp&a=l64&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=tcp&a=l64&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=tcp&a=l32&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=tcp&a=w64&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=tcp&a=w32&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=ws&a=l64&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=ws&a=l32&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=ws&a=a64&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://39.109.126.185:80/?h=39.109.126.185&p=80&t=ws&a=w32&stage=true":VShell|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=tcp&a=l32&stage=true":VShell|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=tcp&a=a64&stage=true":VShell|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=tcp&a=a32&stage=true":VShell|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=tcp&a=m64&stage=true":VShell|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=tcp&a=d64&stage=true":VShell|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=tcp&a=w64&stage=true":VShell|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=tcp&a=w32&stage=true":VShell|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=ws&a=l64&stage=true":VShell|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=ws&a=l32&stage=true":VShell|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=ws&a=a64&stage=true":VShell|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=ws&a=a32&stage=true":VShell|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=ws&a=m64&stage=true":VShell|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=ws&a=d64&stage=true":VShell|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=ws&a=w64&stage=true":VShell|media
-"http://115.89.98.94:4567/?h=115.89.98.94&p=4567&t=ws&a=w32&stage=true":VShell|media
-"http://180.93.69.174/bins/sora.armv6l":Mirai|media
-"http://180.93.69.174/bins/sora.mipsel":Mirai|media
-"http://180.93.69.174/bins/sora.armv5l":Mirai|media
-"http://180.93.69.174/bins/sora.armv4l":Mirai|media
-"http://45.198.224.130/syn/f9c_arm":Mirai|media
-"http://45.198.224.130:8082/f3_mipsel":Mirai|media
-"http://45.198.224.130:8082/w_mips.raw":Mirai|media
-"http://45.198.224.130:8082/u_mipsel.raw":Mirai|media
-"http://45.198.224.130:8082/mini_arm":Mirai|media
-"http://45.198.224.130:8082/u_x64.raw":Mirai|media
-"http://45.198.224.130:8082/u_arm5s":Mirai|media
-"http://45.198.224.130:8082/m_mips":Mirai|media
-"http://45.198.224.130:8082/mini_mips":Mirai|media
-"http://45.198.224.130:8082/m_mipsel":Mirai|media
-"http://45.198.224.130:8082/m_mipsel.old":Mirai|media
-"http://45.198.224.130:8082/m_arm.old":Mirai|media
-"http://45.198.224.130:8082/f8_mipsel":Mirai|media
-"http://45.198.224.130:8082/m_arm":Mirai|media
-"http://45.198.224.130:8082/m2_mips":Mirai|media
-"http://45.198.224.130:8082/f_mipsel":Mirai|media
-"http://45.198.224.130:8082/f_armhf":Mirai|media
-"http://45.198.224.130:8082/f9b_mipsel":Mirai|media
-"http://45.198.224.130:8082/f9_x64":Mirai|media
-"http://45.198.224.130:8082/f5_x64":Mirai|media
-"http://45.198.224.130:8082/f8_x64":Mirai|media
-"http://45.198.224.130:8082/f4_mipsel":Mirai|media
-"http://45.198.224.130:8082/f7_arm64":Mirai|media
-"http://45.198.224.130:8082/f6_x64":Mirai|media
-"http://45.198.224.130/syn/f9b_arm":Mirai|media
-"http://45.198.224.130:8082/f4_x64":Mirai|media
-"http://45.198.224.130:8082/f2_x64":Mirai|media
-"http://45.198.224.130:8082/f3_x64":Mirai|media
-"http://45.198.224.130/syn/f9b_x64":Unknown malware|media
-"http://182.16.98.90:2333/?h=182.16.98.90&p=2333&t=ws&a=d64&stage=true":VShell|media
-"http://119.42.148.190:8081/?h=119.42.148.190&p=8081&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.82/?h=182.16.98.82&p=80&t=tcp&a=l64&stage=true":SNOWLIGHT|media
-"http://182.16.98.89:2333/?h=182.16.98.89&p=2333&t=ws&a=l64&stage=true":VShell|media
-"http://119.42.148.186:21/?h=119.42.148.186&p=21&t=tcp&a=w32&stage=true":SNOWLIGHT|media
-"http://182.16.98.91/?h=182.16.98.91&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.87:2333/?h=182.16.98.87&p=2333&t=tcp&a=l64&stage=true":VShell|media
-"http://182.16.98.86/?h=182.16.98.86&p=80&t=tcp&a=l64&stage=true":SNOWLIGHT|media
-"http://182.16.98.94/?h=182.16.98.94&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.90/?h=182.16.98.90&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://119.42.148.189/?h=119.42.148.189&p=80&t=ws&a=l32&stage=true":SNOWLIGHT|media
-"http://182.16.98.94/?h=182.16.98.94&p=80&t=tcp&a=l32&stage=true":SNOWLIGHT|media
-"http://117.72.112.223:8084/?h=117.72.112.223&p=8084&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.86/?h=182.16.98.86&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.86/?h=182.16.98.86&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.94/?h=182.16.98.94&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.91/?h=182.16.98.91&p=80&t=tcp&a=l64&stage=true":SNOWLIGHT|media
-"http://182.16.98.85/?h=182.16.98.85&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://103.153.68.126/arm":Mirai|media
-"http://103.153.68.126/arm4":Mirai|media
-"http://103.153.68.126/arm5":Mirai|media
-"http://103.153.68.126/arm7":Mirai|media
-"http://103.153.68.126/mips":Mirai|media
-"http://103.153.68.126/mipsel":Mirai|media
-"http://103.153.68.126/mpsl":Mirai|media
-"http://103.153.68.126/wget.sh":Mirai|media
-"http://103.153.68.126/curl.sh":Mirai|media
-"ftp://103.153.68.126/ftpget.sh":Mirai|media
-"http://45.198.224.130:8082/f3_arm":Mirai|media
-"http://191.96.81.156:8000/arm":Mirai|media
-"http://191.96.81.156:8000/arm5":Mirai|media
-"http://191.96.81.156:8000/arm7":Mirai|media
-"http://191.96.81.156:8000/mips":Mirai|media
-"http://191.96.81.156:8000/mpsl":Mirai|media
-"http://191.96.81.156:8000/x86":Mirai|media
-"http://45.198.224.130:8082/f6_arm":Mirai|media
-"https://apexdevmate.online/api/check":Unknown malware|media
-"https://apexdevmate.online/api/generate":Unknown malware|media
-"http://119.42.148.190:8081/?a=d64&h=119.42.148.190&t=ws_&p=8081":Unknown RAT|media
-"http://182.16.98.89:2333/?a=l64&h=182.16.98.89&t=ws_&p=2333":Unknown RAT|media
-"http://119.42.148.190:8081/?a=m64&h=119.42.148.190&t=ws_&p=8081":Unknown RAT|media
-"http://182.16.98.89:2333/?a=w64&h=182.16.98.89&t=ws_&p=2333":Unknown RAT|media
-"http://182.16.98.87:2333/?a=w64&h=182.16.98.87&t=ws_&p=2333":Unknown RAT|media
-"http://182.16.98.89:2333/?a=d64&h=182.16.98.89&t=ws_&p=2333":Unknown RAT|media
-"http://182.16.98.89:2333/?a=m64&h=182.16.98.89&t=ws_&p=2333":Unknown RAT|media
-"http://43.139.226.160:18084/?a=l64&h=43.139.226.160&t=ws_&p=18084":Unknown RAT|media
-"http://43.139.226.160:18084/?a=w64&h=43.139.226.160&t=ws_&p=18084":Unknown RAT|media
-"http://119.42.148.190:8081/?a=w64&h=119.42.148.190&t=ws_&p=8081":Unknown RAT|media
-"http://182.16.98.94:8081/?a=l64&h=182.16.98.94&t=ws_&p=8081":Unknown RAT|media
-"http://119.42.148.190:8081/?a=l64&h=119.42.148.190&t=ws_&p=8081":Unknown RAT|media
-"http://43.139.226.160:18084/?a=d64&h=43.139.226.160&t=ws_&p=18084":Unknown RAT|media
-"http://43.139.226.160:18084/?a=m64&h=43.139.226.160&t=ws_&p=18084":Unknown RAT|media
-"http://182.16.98.89:80/?a=m64&h=182.16.98.89&t=ws_&p=80":Unknown RAT|media
-"http://182.16.98.94:8081/?a=w64&h=182.16.98.94&t=ws_&p=8081":Unknown RAT|media
-"http://182.16.98.94:8081/?a=m64&h=182.16.98.94&t=ws_&p=8081":Unknown RAT|media
-"http://182.16.98.89:2333/?a=a32&h=182.16.98.89&t=ws_&p=2333":Unknown RAT|media
-"http://182.16.98.87:2333/?a=l32&h=182.16.98.87&t=ws_&p=2333":Unknown RAT|media
-"http://182.16.98.89:80/?a=d64&h=182.16.98.89&t=ws_&p=80":Unknown RAT|media
-"http://182.16.98.87:2333/?a=d64&h=182.16.98.87&t=ws_&p=2333":Unknown RAT|media
-"http://182.16.98.87:2333/?a=l64&h=182.16.98.87&t=ws_&p=2333":Unknown RAT|media
-"http://182.16.98.89:80/?a=w64&h=182.16.98.89&t=ws_&p=80":Unknown RAT|media
-"http://182.16.98.87:2333/?a=m64&h=182.16.98.87&t=ws_&p=2333":Unknown RAT|media
-"http://182.16.98.94:8081/?a=d64&h=182.16.98.94&t=ws_&p=8081":Unknown RAT|media
-"http://182.16.98.89:80/?a=l64&h=182.16.98.89&t=ws_&p=80":Unknown RAT|media
-"https://systemnotifier.st/api/static/update":Unknown Loader|media
-"https://tribot.co.uk/gateway.php":Unknown Stealer|media
-"https://runeliteplus.net/downloads/RuneLite.exe":Unknown Stealer|media
-"https://tribot.co.uk/abe.exe":Unknown Stealer|media
-"http://160.191.243.95/and":MooBot|media
-"http://160.191.243.95/most-arm7":MooBot|media
-"http://160.191.243.95/most-x86_64":MooBot|media
-"http://85.192.42.218/bins/mirai.x86":Mirai|media
-"http://182.16.98.86/?h=182.16.98.86&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.89:2333/?h=182.16.98.89&p=2333&t=ws&a=a32&stage=true":VShell|media
-"http://117.72.112.223:8084/?h=117.72.112.223&p=8084&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.90/?h=182.16.98.90&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.88:21/?h=182.16.98.88&p=21&t=tcp&a=m64&stage=true":SNOWLIGHT|media
-"http://182.16.98.85/?h=182.16.98.85&p=80&t=ws&a=l32&stage=true":SNOWLIGHT|media
-"http://119.42.148.189/?h=119.42.148.189&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://106.12.47.232:52806/?h=106.12.47.232&p=52806&t=ws&a=a64&stage=true":VShell|media
-"http://106.12.47.232:52806/?h=106.12.47.232&p=52806&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.91/?h=182.16.98.91&p=80&t=ws&a=l32&stage=true":SNOWLIGHT|media
-"http://182.16.98.87:2333/?h=182.16.98.87&p=2333&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.92/?h=182.16.98.92&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://43.139.226.160:18084/?h=43.139.226.160&p=18084&t=tcp&a=d64&stage=true":VShell|media
-"http://45.198.224.130:8082/f6_mips":Mirai|media
-"http://217.145.72.116/qtm.arm64":Mirai|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=ws&a=w32&stage=true":VShell|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=ws&a=a64&stage=true":VShell|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=ws&a=l32&stage=true":VShell|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=ws&a=l64&stage=true":VShell|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=tcp&a=w32&stage=true":VShell|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=tcp&a=w64&stage=true":VShell|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=tcp&a=l32&stage=true":VShell|media
-"http://202.79.166.110:80/?h=202.79.166.110&p=80&t=tcp&a=l64&stage=true":VShell|media
-"http://137.184.145.120/arm":Mirai|media
-"http://137.184.145.120/arm5":Mirai|media
-"http://137.184.145.120/arm7":Mirai|media
-"http://137.184.145.120/x86":Mirai|media
-"http://82.39.155.169/i686":Mirai|media
-"http://82.39.155.169/m68k":Mirai|media
-"http://82.39.155.169/mips":Mirai|media
-"http://82.39.155.169/sh4":Mirai|media
-"http://137.184.145.120/mpsl":Mirai|media
-"http://217.145.72.116/qtm.arm7":Mirai|media
-"http://217.145.72.116/qtm.mips":Mirai|media
-"http://217.145.72.116/qtm.mpsl":Mirai|media
-"http://217.145.72.116/qtm.x86_64":Mirai|media
-"http://217.145.72.116/qtm.m68k":Mirai|media
-"http://217.145.72.116/qtm.spc":Mirai|media
-"http://217.145.72.116/main_mips":Mirai|media
-"http://217.145.72.116/main_mpsl":Mirai|media
-"http://217.145.72.116/main_x86_64":Mirai|media
-"http://217.145.72.116/main_m68k":Mirai|media
-"http://217.145.72.116/main_spc":Mirai|media
-"http://217.145.72.116/main_arm7":Mirai|media
-"https://github.com/MetalMindTier/ZAPreT_youtUbe/releases/download/1.10.8/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/UltraShogun33/ZapRet-YOUtubE/releases/download/1.10.8/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Brilliancekatackle96/YOuTubE_ZapreT/releases/download/1.10.8/zapret-youtube.zip":SalatStealer|media
-"https://github.com/UltraShogun33/YOUtuBE_zapRET/releases/download/1.10.7/zapret-youtube.zip":SalatStealer|media
-"https://github.com/rivetsalamanderband/yOUtUbE_zAPrET/releases/download/1.10.7/zapret-youtube.zip":SalatStealer|media
-"https://github.com/MetalMindTier/yOuTubE-ZAPReT/releases/download/1.10.7/zapret-youtube.zip":SalatStealer|media
-"https://github.com/BandVendorRetake/ZaprET_YOutUbE/releases/download/1.10.7/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/MindVoiceVoid22/zapREt-YOUtUbe/releases/download/1.10.6/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/MortarCaptainRhythm/zAPReT-yoUtuBe/releases/download/1.10.5/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/CrewmanMatch/yOUtuBe-zaPREt/releases/download/1.10.6/zapret-youtube.zip":SalatStealer|media
-"https://github.com/Futureflarace/ZApret-YOUTuBE/releases/download/1.10.4/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/MortarCaptainRhythm/YoUtUbe-ZaPRET/releases/download/1.10.5/zapret-youtube.zip":SalatStealer|media
-"https://github.com/BandVendorRetake/yOUtUbe-ZapRet/releases/download/1.10.4/zapret-youtube.zip":SalatStealer|media
-"https://github.com/Futureflarace/Youtube-zApRet/releases/download/1.10.4/zapret-youtube.zip":SalatStealer|media
-"https://github.com/MindVoiceVoid22/YouTUbE-zaprET/releases/download/1.10.4/zapret-youtube.zip":SalatStealer|media
-"https://github.com/rivetsalamanderband/ZApRet-YOuTUbE/releases/download/1.10.9/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/WeldInspectionTruss/yoUtUbE-ZaPRET/releases/download/1.10.9/zapret-youtube.zip":SalatStealer|media
-"https://github.com/Brilliancekatackle96/ZApRet-yOUTuBE/releases/download/1.11.0/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/WeldInspectionTruss/zapREt_yOutuBe/releases/download/1.11.1/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/BraveSwordTongs/YOutuBE_ZApREt/releases/download/1.11.0/zapret-youtube.zip":SalatStealer|media
-"https://github.com/lasersupervisorbait7/yoUtuBE-ZaPrEt/releases/download/1.11.0/zapret-youtube.zip":SalatStealer|media
-"https://github.com/FuseMonarch16/YOuTUbE-zaPRET/releases/download/1.11.1/zapret-youtube.zip":SalatStealer|media
-"https://github.com/DoctorBolt47/YoUTube_ZapRET/releases/download/1.11.1/zapret-youtube.zip":SalatStealer|media
-"https://github.com/BailiffDifferentiate/YOUTUBE-zaPRet/releases/download/1.11.2/zapret-youtube.zip":SalatStealer|media
-"https://github.com/BraveSwordTongs/ZapREt_YoUtUbe/releases/download/1.11.2/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/BailiffDifferentiate/zApREt-YoUtUBe/releases/download/1.11.3/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/FuseMonarch16/zApreT_YOuTUbE/releases/download/1.11.3/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/DoctorBolt47/zaPRet-YoutubE/releases/download/1.11.4/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/lasersupervisorbait7/zApReT_YoUTuBe/releases/download/1.11.5/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/KnotPebbleMonitor10/yoUTUbe_ZAPRet/releases/download/1.11.3/zapret-youtube.zip":SalatStealer|media
-"https://github.com/UnitConstable/YOUTubE_zapRET/releases/download/1.11.4/zapret-youtube.zip":SalatStealer|media
-"https://github.com/KnotPebbleMonitor10/ZApRet-yOUtUbE/releases/download/1.11.6/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Leviathangrawharf/ZaPretDIscord/releases/download/1.9.9c/zapret-discord-youtube-1.9.9c.zip":SalatStealer|media
-"https://github.com/WallFinancial/zaPReTdiSCOrD/releases/download/1.9.9c/zapret-discord-youtube-1.9.9c.zip":SalatStealer|media
-"https://github.com/CoxswainEstimate/zaPretDiScorD/releases/download/1.9.9c/zapret-discord-youtube-1.9.9c.zip":SalatStealer|media
-"https://github.com/eyepez816/appcode-desktop/releases/download/v2.0/Software.zip":SmartLoader|media
-"https://github.com/eyepez816/Waves-SSL4000-Analog-Sound/releases/download/v2.0/Software.zip":SmartLoader|media
-"http://182.16.98.90/?h=182.16.98.90&p=80&t=tcp&a=m64&stage=true":VShell|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444765713/be3c3a58-9793-4b77-9b34-2ca31112e7d2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A56%3A14Z&rscd=attachment%3B+filename%3Dzapret-discord-youtube-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A55%3A44Z&ske=2026-11-03T21%3A56%3A14Z&sks=b&skv=2018-11-09&sig=nl9dTWXKyYFLH9OFDVluwVI%2F7meWqKPHVHivKpOXycE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MTc5NiwibmJmIjoxNzkzNzM5OTk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CcGjmbVhVrcveGSK6cI4iliOah4YZ46_ZlhOfTlMloI&response-content-disposition=attachment%3B%20filename%3Dzapret-discord-youtube-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444765607/44b86209-b539-4693-a5f3-fc0bb0a44f04?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A44%3A36Z&rscd=attachment%3B+filename%3Dzapret-discord-youtube-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A44%3A32Z&ske=2026-11-03T21%3A44%3A36Z&sks=b&skv=2018-11-09&sig=itOB%2FkJ5t4M1c1rcEJEw%2BjKytxEL%2BJ6FIYGSL143oKk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MTc5NiwibmJmIjoxNzkzNzM5OTk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CcGjmbVhVrcveGSK6cI4iliOah4YZ46_ZlhOfTlMloI&response-content-disposition=attachment%3B%20filename%3Dzapret-discord-youtube-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444767779/34532251-2dc2-43a7-80f0-853f5cf846c2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A47%3A08Z&rscd=attachment%3B+filename%3Dzapret-discord-youtube.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A46%3A24Z&ske=2026-11-03T21%3A47%3A08Z&sks=b&skv=2018-11-09&sig=O%2FcPXC2nZsBIhHSF8NWwFkAjRv%2BmBaz69xeNTtZcJVk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MTc5NywibmJmIjoxNzkzNzM5OTk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.cIeWgOEI2fXmiOkbYuts1DpGAqQdmvgm1Wnv7UibKD8&response-content-disposition=attachment%3B%20filename%3Dzapret-discord-youtube.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444768282/3b58d88b-a613-4904-a153-783c9744569a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A43%3A52Z&rscd=attachment%3B+filename%3Dzapret-discord-youtube-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A43%3A09Z&ske=2026-11-03T21%3A43%3A52Z&sks=b&skv=2018-11-09&sig=qKVgtkykHCnZgKElr7NiWJjHlhjgiD9WcxliiTsnlNU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MTgwMiwibmJmIjoxNzkzNzQwMDAyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PRM6GslltcoNQ3-gKCvZ6qOf01ivNaGAoSApFbapdlk&response-content-disposition=attachment%3B%20filename%3Dzapret-discord-youtube-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444763843/e24e7c3a-5792-4f4a-b010-6e30a04dbecb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A42%3A23Z&rscd=attachment%3B+filename%3Dzapret-discord-youtube-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A41%3A42Z&ske=2026-11-03T21%3A42%3A23Z&sks=b&skv=2018-11-09&sig=yibKDkr4nk7sxJPQq%2Bp%2FkBFgkB8v%2Bl%2B7xf8UFPOJWEc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MTgwMywibmJmIjoxNzkzNzQwMDAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VPvfNVbPMGHjWRii13o0_4emn88tHHDQnslIjS1Jnqk&response-content-disposition=attachment%3B%20filename%3Dzapret-discord-youtube-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444768289/973ce6bb-d802-415e-8d8f-54ff6dd319db?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A43%3A44Z&rscd=attachment%3B+filename%3Dzapret-discord-youtube.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A43%3A02Z&ske=2026-11-03T21%3A43%3A44Z&sks=b&skv=2018-11-09&sig=QsDI2bQW5VuMO%2F26qDdKyQjydr%2Be7qu0DBuI%2F0PJVLQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MTgwNSwibmJmIjoxNzkzNzQwMDA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wwzENtf54LQKwEMSXYAqWfSdZ6tP_BQCmlmiqZs5MbI&response-content-disposition=attachment%3B%20filename%3Dzapret-discord-youtube.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444767123/e939db48-ce15-42d1-9ce0-0f343cbcc715?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A40%3A05Z&rscd=attachment%3B+filename%3Dzapret-discord-youtube-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A39%3A44Z&ske=2026-11-03T21%3A40%3A05Z&sks=b&skv=2018-11-09&sig=RL9JA8DEzYmVNpdvTxFBdRUDsBEU%2BVCrtEx53XtprQ8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MTgxMCwibmJmIjoxNzkzNzQwMDEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5fp1v-MRqY9QsbodexiZoKHNuKfHCzItTPie6mkcJhc&response-content-disposition=attachment%3B%20filename%3Dzapret-discord-youtube-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444768282/3b58d88b-a613-4904-a153-783c9744569a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T05%3A34%3A10Z&rscd=attachment%3B+filename%3Dzapret-discord-youtube-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A33%3A14Z&ske=2026-11-05T05%3A34%3A10Z&sks=b&skv=2018-11-09&sig=WRk%2BqsCXIZIPEhy5Sm7zYMk5Ink1%2BVfRLiMqJE4hOyc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NTk0MywibmJmIjoxNzkzODU0MTQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZpvPsoZzf6eHnVW2S4hZrbFWtU2SY6xSXa71CFsn-cQ&response-content-disposition=attachment%3B%20filename%3Dzapret-discord-youtube-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444763843/e24e7c3a-5792-4f4a-b010-6e30a04dbecb?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T05%3A30%3A47Z&rscd=attachment%3B+filename%3Dzapret-discord-youtube-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A30%3A16Z&ske=2026-11-05T05%3A30%3A47Z&sks=b&skv=2018-11-09&sig=K6xTXemx6VDWUexufHXkNRLFCOTDUCNBcZScUghJack%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NjEwNSwibmJmIjoxNzkzODU0MzA1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.B2YaDPxyTyfCLVVx1WbnkqVm_1-qUzNHlF2197OYvgc&response-content-disposition=attachment%3B%20filename%3Dzapret-discord-youtube-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444767779/34532251-2dc2-43a7-80f0-853f5cf846c2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T05%3A56%3A56Z&rscd=attachment%3B+filename%3Dzapret-discord-youtube.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A56%3A31Z&ske=2026-11-05T05%3A56%3A56Z&sks=b&skv=2018-11-09&sig=VKiiRYoE6ZNBiUU%2FyzzUqTfCWbrXoyhOtcC2ZmhC2rc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NjU0MSwibmJmIjoxNzkzODU0NzQxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.X0QEaI2gboABUaeXnSUetcGVHLfmqpgW5hCL-GMmbDQ&response-content-disposition=attachment%3B%20filename%3Dzapret-discord-youtube.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444767123/e939db48-ce15-42d1-9ce0-0f343cbcc715?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T05%3A41%3A02Z&rscd=attachment%3B+filename%3Dzapret-discord-youtube-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A40%3A13Z&ske=2026-11-05T05%3A41%3A02Z&sks=b&skv=2018-11-09&sig=xiOA4s8xlJd2xEkauK5diPf9DKrcdQrwF3CXQ4n1nP8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NjY0NSwibmJmIjoxNzkzODU0ODQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0HdeN0aQI6GkCfulYbyGtZaNgXT-C4xZNtMsyVQ47Cs&response-content-disposition=attachment%3B%20filename%3Dzapret-discord-youtube-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444768289/973ce6bb-d802-415e-8d8f-54ff6dd319db?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T06%3A02%3A06Z&rscd=attachment%3B+filename%3Dzapret-discord-youtube.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T05%3A02%3A02Z&ske=2026-11-05T06%3A02%3A06Z&sks=b&skv=2018-11-09&sig=hW1Bz%2B2AVG%2FQcNWlerJYlUQxeMp%2B06N0IzFOuVVGY3I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1Njc4OCwibmJmIjoxNzkzODU0OTg4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gBkN59UVty9zkY_Gf0qRH5LsTDn1sQEMfVWkiaDvptw&response-content-disposition=attachment%3B%20filename%3Dzapret-discord-youtube.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444765607/44b86209-b539-4693-a5f3-fc0bb0a44f04?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T06%3A00%3A31Z&rscd=attachment%3B+filename%3Dzapret-discord-youtube-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A59%3A51Z&ske=2026-11-05T06%3A00%3A31Z&sks=b&skv=2018-11-09&sig=I%2FuY8SqcNsFEqBqHV5P33nK2ND6ykiScZ249%2FSdyxIY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NzIwMywibmJmIjoxNzkzODU1NDAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kuBCtfxzm-uWlGf0s34gG391MJjofGya4YcPLBfrOWM&response-content-disposition=attachment%3B%20filename%3Dzapret-discord-youtube-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444765713/be3c3a58-9793-4b77-9b34-2ca31112e7d2?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T06%3A00%3A41Z&rscd=attachment%3B+filename%3Dzapret-discord-youtube-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T05%3A00%3A16Z&ske=2026-11-05T06%3A00%3A41Z&sks=b&skv=2018-11-09&sig=I4FmKttUAjSUZVDDlQYLPwesFqbC4dATxZI4CYQhpFo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NzMwMywibmJmIjoxNzkzODU1NTAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.x3QDFys3XcmvtLnvh6lTJNqAhVxPj5cY0q8fxtbfCcg&response-content-disposition=attachment%3B%20filename%3Dzapret-discord-youtube-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444770369/30a97b71-36c2-4e74-8f4a-3f1cb15a5b79?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A43%3A37Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A42%3A45Z&ske=2026-11-03T21%3A43%3A37Z&sks=b&skv=2018-11-09&sig=1E8q%2FTUvfGxrioHUTGJGYTR1qq9mve5Rkbt31qxy1UI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MTc5NiwibmJmIjoxNzkzNzM5OTk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CcGjmbVhVrcveGSK6cI4iliOah4YZ46_ZlhOfTlMloI&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444760014/d78e2c90-9cca-430b-a96f-e5442dbf8be6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A44%3A47Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A44%3A07Z&ske=2026-11-03T21%3A44%3A47Z&sks=b&skv=2018-11-09&sig=UJwO%2F9wYD0kzsh0lbMmsUiJWtYijcRvzib9O9RiQXmo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MDI5OCwibmJmIjoxNzkzNzM5OTk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Fj7uvKq-9LRUJUkkroWs1BNA5NKT4X-ivyThb5hZQA4&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444759921/5871f3a4-c821-45de-b156-5ff41570d50a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A44%3A50Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A44%3A38Z&ske=2026-11-03T21%3A44%3A50Z&sks=b&skv=2018-11-09&sig=KFw8Ds9647GBYUiG0M4gFkKq%2BqoPipSuSYSwDFB5xP4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MDMwMCwibmJmIjoxNzkzNzQwMDAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lzB9fhyvJ3cLtOW5Jai7iKB3RSZsLzOL2QXZnJuMOwI&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444772065/834c9a6a-db68-460f-bb3c-7f641f12c580?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A40%3A07Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A40%3A06Z&ske=2026-11-03T21%3A40%3A07Z&sks=b&skv=2018-11-09&sig=ZOLSOk2O%2BugSLGQiiJw59LIbkEuWlAXbWhjJGPuAkJU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MTc5NywibmJmIjoxNzkzNzM5OTk3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.cIeWgOEI2fXmiOkbYuts1DpGAqQdmvgm1Wnv7UibKD8&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444770200/2b640555-d17c-4190-88ef-1368263982f8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A40%3A28Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A40%3A07Z&ske=2026-11-03T21%3A40%3A28Z&sks=b&skv=2018-11-09&sig=hHgc7T59vKh1koZOgiIptbhPTdMz%2FoLhdh45xH%2FYfzo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MTgwMywibmJmIjoxNzkzNzQwMDAzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VPvfNVbPMGHjWRii13o0_4emn88tHHDQnslIjS1Jnqk&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444759999/ff9f3484-71f7-438f-b05e-e2064088dcb8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A40%3A02Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A39%3A36Z&ske=2026-11-03T21%3A40%3A02Z&sks=b&skv=2018-11-09&sig=J4f3B%2BLwTi5lSOWl%2FjA%2BBd8iokrkjQxLtQw9l6PzMF8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MDMwNCwibmJmIjoxNzkzNzQwMDA0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.cvm4x7lmg49Y25IYHv7kAiVIkHbRPa6MEgKRdYGuUfM&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444759918/368b8c6a-cabc-4248-a1fe-032cd20f9d4d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T22%3A06%3A28Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T21%3A06%3A20Z&ske=2026-11-03T22%3A06%3A28Z&sks=b&skv=2018-11-09&sig=rfO7RHkNC7NKSpeTxYUApZZ7soqbahU1RqBFVBMGsnE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MDMwMCwibmJmIjoxNzkzNzQwMDAwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.lzB9fhyvJ3cLtOW5Jai7iKB3RSZsLzOL2QXZnJuMOwI&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444772065/834c9a6a-db68-460f-bb3c-7f641f12c580?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T05%3A33%3A00Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A32%3A11Z&ske=2026-11-05T05%3A33%3A00Z&sks=b&skv=2018-11-09&sig=1ZDeMr3iJxRCY9jLxAtpZXCzbtf2yZnEE5%2Bdq3FgKJc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NjIwMSwibmJmIjoxNzkzODU0NDAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.62JXBmCEjgcF7JP5Or32D9FIY1dmjkl1xfQolSU3tX0&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444770369/30a97b71-36c2-4e74-8f4a-3f1cb15a5b79?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T05%3A34%3A16Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A33%3A30Z&ske=2026-11-05T05%3A34%3A16Z&sks=b&skv=2018-11-09&sig=pkyIXcPShzlJRUT9unmZjifJOtDt1W6mvQyjbP2Id9M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NjU5MCwibmJmIjoxNzkzODU0NzkwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.D3mhWk1IAFCarzjd-YFWrqE1oN8cakUpAqDgW3n7z_Y&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444760014/d78e2c90-9cca-430b-a96f-e5442dbf8be6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T06%3A00%3A57Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T05%3A00%3A45Z&ske=2026-11-05T06%3A00%3A57Z&sks=b&skv=2018-11-09&sig=DZMQwp0cJ%2FwbwlK%2FzA172k9ghUaa0npzjYl2RnlivMM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NTE4NywibmJmIjoxNzkzODU0ODg3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vCJmF0X4eGjAUiqtzCehGtHMAy3o8umiVSltUU6QKis&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://github.com/HallMacawEmpty/tElEGrAM-ZaPRet/releases/download/1.12.0/zapret-telegram.zip":SalatStealer|media
-"https://github.com/HallMacawEmpty/ZaPrEt_TELEGrAm/releases/download/1.12.8/zapret-telegram.zip":SalatStealer|media
-"https://github.com/NecromancerTier/zaPRET_TELEgraM/releases/download/1.12.7/zapret-telegram.zip":SalatStealer|media
-"https://github.com/NecromancerTier/ZAPrEttELegrAM/releases/download/1.12.2/zapret-telegram.zip":SalatStealer|media
-"https://github.com/NecromancerTier/TELEgraM-zApRET/releases/download/1.12.0/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Capitalwithforce/zaPRETTeLegRaM/releases/download/1.12.1/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Capitalwithforce/tELegraM-ZAPreT/releases/download/1.11.9/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Capitalwithforce/ZaPreT-teleGRAM/releases/download/1.12.6/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Mortalficlip/zApreTtELegRaM/releases/download/1.12.0/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Mortalficlip/tElEGRam_zAPrET/releases/download/1.11.8/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Mortalficlip/ZapREt-TELeGRam/releases/download/1.12.6/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Circleeichisel/zApRETTElEgrAM/releases/download/1.12.1/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Circleeichisel/tElegrAm_zapret/releases/download/1.11.9/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Circleeichisel/ZaPreT-TELEgRaM/releases/download/1.12.5/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Mortalficlip/ZAPRet-youtubE-DIscORD-teLegRam/releases/download/1.12.2/zapret-discord-youtube-telegram.zip":SalatStealer|media
-"https://github.com/Capitalwithforce/zapret-yOutuBe-DiSCOrD-tELeGRam/releases/download/1.12.2/zapret-discord-youtube-telegram.zip":SalatStealer|media
-"https://github.com/Circleeichisel/ZAprET-yoUTuBE-diScoRD-tElegRAM/releases/download/1.12.2/zapret-discord-youtube-telegram.zip":SalatStealer|media
-"https://github.com/NecromancerTier/zaprET-yOuTube-DiscoRD-TElegRaM/releases/download/1.12.3/zapret-discord-youtube-telegram.zip":SalatStealer|media
-"https://github.com/Circleeichisel/zAPret-DIsCORd-YOUTUBE-1.10.4/releases/download/1.12.0/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Mortalficlip/zAPret-dISCORd-yoUtUbE-1.10.4/releases/download/1.12.0/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Handcuffnaclamp/zAPReT-YoUTuBe-DisCORD_TElEGrAM/releases/download/1.12.4/zapret-discord-youtube-telegram.zip":SalatStealer|media
-"https://github.com/Behemothnaendure/zApReT-diScord_yOUtUbE_1.10.4/releases/download/1.12.4/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/HallMacawEmpty/zaPReT-disCord-YOuTuBe-1.10.4/releases/download/1.12.3/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/HallMacawEmpty/ZaPRET-YouTube-dIScorD-teLegraM/releases/download/1.12.4/zapret-discord-youtube-telegram.zip":SalatStealer|media
-"https://github.com/Capitalwithforce/ZAPRet-diSCorD_youtUbe-1.10.4/releases/download/1.12.1/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Behemothnaendure/TEleGRAM_zaPrEt/releases/download/1.12.1/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Moderndelelevator/dISCordZapREt/releases/download/1.10.4/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Behemothnaendure/ZApret-TELEgrAm/releases/download/1.12.9/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Behemothnaendure/zapREttelEgRam/releases/download/1.12.4/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Handcuffnaclamp/TELegRam-ZapreT/releases/download/1.11.9/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Handcuffnaclamp/ZaprET-tEleGRam/releases/download/1.12.9/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Handcuffnaclamp/zaPReTtelegrAM/releases/download/1.12.3/zapret-telegram.zip":SalatStealer|media
-"https://github.com/Melodyzumcupola/DisCordZAPreT/releases/download/1.10.4/zapret-discord-youtube.zip":SalatStealer|media
-"http://43.110.154.15:8443/?h=43.110.154.15&p=8443&t=tcp&a=l64&stage=true":VShell|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444763329/89b438e5-faf2-4e96-9d76-bbe15822fe52?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T05%3A56%3A31Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A56%3A08Z&ske=2026-11-05T05%3A56%3A31Z&sks=b&skv=2018-11-09&sig=GBdApMUWQWkM0uDG6qlhUUn3Mqztoxt5wHKyroxtUyY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NzAxNSwibmJmIjoxNzkzODU1MjE1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.e45y4iSzuOeGaHsKCVu5Rrz5TeajKxnCKNmNccoZ65w&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444760057/fde5dbbe-739e-428c-b863-06ddb79a9333?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T05%3A43%3A07Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A42%3A55Z&ske=2026-11-05T05%3A43%3A07Z&sks=b&skv=2018-11-09&sig=m4eiWneABRn1nO5bLKcx%2FTWc96S40piGffQKujlyIgI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NDk5OCwibmJmIjoxNzkzODU0Njk4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Xm7QUSn8f6qtbTVTfmabvH9IfI-1jjwFycayYjFXq1M&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444760139/6923f584-dc0d-4310-8a05-02535060cc57?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T05%3A48%3A43Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A48%3A09Z&ske=2026-11-05T05%3A48%3A43Z&sks=b&skv=2018-11-09&sig=jOrmpdWTH4TLgaHi2qqf3KkigJyt3qs1UpWeJSApQ3o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NDc5NiwibmJmIjoxNzkzODU0NDk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.POgHhUIt3LiudG18Q4l_KpQW6Tg1tu263yPxCYl1MbA&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444763268/77f0a815-e1b0-4061-8f0c-f925b1662a3e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T05%3A33%3A10Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A32%3A25Z&ske=2026-11-05T05%3A33%3A10Z&sks=b&skv=2018-11-09&sig=4U7QPHMMlJjYIhRNmofVW1VOgnrp0S1iCrKn%2FXme5NM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NjE1NCwibmJmIjoxNzkzODU0MzU0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.fQ_1qDthnNZc6jlZ42cwEwX3xCO6X0nISs-r1MmxLTI&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444764943/d3a1cbf8-6ad9-4fce-8453-dc7d4e2f21f7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T05%3A33%3A22Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A33%3A04Z&ske=2026-11-05T05%3A33%3A22Z&sks=b&skv=2018-11-09&sig=Szftc7ZO4CuItemsUnJ5rQuKwYCIWxBqb41f1he6zWY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NTU2NSwibmJmIjoxNzkzODUzNzY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.jTkEuZma9heByo2IuA_TQQWKgSCix6a2AfuQPFWcMPo&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444772662/43edce19-c9c8-44f3-bc31-f2dec72c2f58?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T05%3A33%3A29Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A32%3A57Z&ske=2026-11-05T05%3A33%3A29Z&sks=b&skv=2018-11-09&sig=nL%2FzcTDgphG8KdwRj25lqrdNi%2BRHOGWOTYVdgkB1n%2FU%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NTYxNCwibmJmIjoxNzkzODUzODE0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TgeK8VE8b6FULTMJl5N2uPDGItf_X1elRk2ty-NEXPk&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444760139/6923f584-dc0d-4310-8a05-02535060cc57?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A41%3A46Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A41%3A23Z&ske=2026-11-03T21%3A41%3A46Z&sks=b&skv=2018-11-09&sig=4TO6128jwSuJUS9IXAbINCq4tyzusc3zFrz46AfSoZw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MDMwNiwibmJmIjoxNzkzNzQwMDA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.0EPlDQdpXEKceK2Y-si_kfFRC9KKi_qd9rftOQfmCEQ&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444772662/43edce19-c9c8-44f3-bc31-f2dec72c2f58?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A42%3A28Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A42%3A23Z&ske=2026-11-03T21%3A42%3A28Z&sks=b&skv=2018-11-09&sig=WyZ2OuR9oVJX10heJVV0xfmSYyyKnx9Rdka4%2FGv9O7M%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MTgxMCwibmJmIjoxNzkzNzQwMDEwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.5fp1v-MRqY9QsbodexiZoKHNuKfHCzItTPie6mkcJhc&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444764943/d3a1cbf8-6ad9-4fce-8453-dc7d4e2f21f7?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A42%3A52Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A41%3A53Z&ske=2026-11-03T21%3A42%3A52Z&sks=b&skv=2018-11-09&sig=0SfbKUzhe%2FOau0xuMz%2BoXpYE3wMWFX9rA1Irkfi4yMA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MTgwNiwibmJmIjoxNzkzNzQwMDA2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.zLDZW-8BF845HWNcwU2HrlGsE-wEO_gb7VVF5bdzVbk&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444763268/77f0a815-e1b0-4061-8f0c-f925b1662a3e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A42%3A41Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A42%3A27Z&ske=2026-11-03T21%3A42%3A41Z&sks=b&skv=2018-11-09&sig=cikWOHhPqCPffIDe2bn8ai18TywzWRXZRUiIruzoB7o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MTgwMSwibmJmIjoxNzkzNzQwMDAxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.DuuC3FislfbgCew7_f2vGZAvbLtI_I6f1qUFcqXWoEw&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444760057/fde5dbbe-739e-428c-b863-06ddb79a9333?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A41%3A10Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A40%3A14Z&ske=2026-11-03T21%3A41%3A10Z&sks=b&skv=2018-11-09&sig=nbjKwoRrWtc%2BbKmZypC1WAWGUbhjla0wUCo7KQXk90w%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MDI5OSwibmJmIjoxNzkzNzM5OTk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qPWLuGTewgJK552TMPqTwrVhw66r5oBjx_pOiZkEwvM&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444777559/7842e0fd-033c-4e8a-8250-4f32504ef254?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A39%3A57Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A39%3A17Z&ske=2026-11-03T21%3A39%3A57Z&sks=b&skv=2018-11-09&sig=%2FeTXD4pmHyakSP%2F%2FrPGkR4gfO60IJEMNUrVKKTNldLw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MTc5OSwibmJmIjoxNzkzNzM5OTk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.gAK7PcT8M5mfmthDFCvNqk73W6ilT2tiNA6LEVm5FHc&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444763329/89b438e5-faf2-4e96-9d76-bbe15822fe52?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-03T21%3A48%3A34Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-03T20%3A47%3A38Z&ske=2026-11-03T21%3A48%3A34Z&sks=b&skv=2018-11-09&sig=l28fEf9WZ2BOUbXaXQS1M8ehuZyksLkIGSg6gqNXnTE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzc0MTc5NiwibmJmIjoxNzkzNzM5OTk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CcGjmbVhVrcveGSK6cI4iliOah4YZ46_ZlhOfTlMloI&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444759999/ff9f3484-71f7-438f-b05e-e2064088dcb8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T05%3A55%3A43Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A54%3A52Z&ske=2026-11-05T05%3A55%3A43Z&sks=b&skv=2018-11-09&sig=fOL1y81P96hBqCz9kJ%2B%2BKrAZ%2Fbjm0%2Fgb0Ray3ycPFlI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NTg1OSwibmJmIjoxNzkzODU1NTU5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.WIuUcVnR_wvUT-jK__M8HrV1WfELNkLT6eDGThwpQQs&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444759921/5871f3a4-c821-45de-b156-5ff41570d50a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T05%3A46%3A25Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A45%3A35Z&ske=2026-11-05T05%3A46%3A25Z&sks=b&skv=2018-11-09&sig=ttfYhRklqBvmb1hHIBSPloHoynKm9YFXyFr7tk7bMoY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NTQ2OCwibmJmIjoxNzkzODU1MTY4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.JrKxmis7RK3Uwa5p_xvUG76f-JoqISvgm6LNtzTGdWw&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"https://release-assets.githubusercontent.com/github-production-release-asset/1444770200/2b640555-d17c-4190-88ef-1368263982f8?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-11-05T05%3A45%3A49Z&rscd=attachment%3B+filename%3Dzapret-telegram.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-11-05T04%3A45%3A10Z&ske=2026-11-05T05%3A45%3A49Z&sks=b&skv=2018-11-09&sig=dJAm7Z%2BlarZBNqNs3sgmKqjsNVVG8xx2g6b7PamH9qs%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mzg1NjkyNSwibmJmIjoxNzkzODU1MTI1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.TH7WThFkCI5yDrseUXGEcLDIrab34My4Le0HWRZrVgo&response-content-disposition=attachment%3B%20filename%3Dzapret-telegram.zip&response-content-type=application%2Foctet-stream":SalatStealer|media
-"http://118.178.231.189:80/?h=118.178.231.189&p=80&t=tcp&a=l64&stage=true":VShell|media
-"https://github.com/TensorExecutive/ZAPRET-disCorD/releases/download/1.10.9/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/WeldInspectionTruss/ZApRet-DiScOrD-yoUtUBE-GIthuB/releases/download/1.11.2/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Brilliancekatackle96/ZaPrEt-DiSCord-YoutubE-gIthUb/releases/download/1.11.1/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Brilliancekatackle96/zaPRet_diScoRD-yOUtUbE/releases/download/1.11.4/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/WeldInspectionTruss/zapret-DiScorD-YoUtuBE/releases/download/1.11.5/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/MetalMindTier/zaPret-DIScOrd_YOUTUbe-githUb/releases/download/1.11.0/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/UltraShogun33/zapRet-DiscoRd-YOutUbE_Github/releases/download/1.10.9/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/ClayParakeet/DiscoRdzAPReT/releases/download/1.11.1/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/BodyTortoiseStare/DiscOrDZAPrEt/releases/download/1.11.2/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/SectionWorkerFetter/DiScorDZapret/releases/download/1.11.3/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/rivetsalamanderband/ZApRet-disCorD-yOUtUbe-gITHuB/releases/download/1.10.8/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/MetalMindTier/zaPrET-dISCoRD_YouTUbE/releases/download/1.11.3/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/WeldInspectionTruss/zapreT_YouTuBe-TEleGRAm-diScord/releases/download/1.11.1/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/rivetsalamanderband/zapRet_DIscord-yoUTuBe/releases/download/1.11.2/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/UltraShogun33/ZaprEt-dIsCord-YouTUBe/releases/download/1.11.1/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Brilliancekatackle96/zaPreT-yOutUbe-TELegrAm-DIsCorD/releases/download/1.11.0/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/rivetsalamanderband/ZAprET-yoUTuBe-TELegrAm-diScORD/releases/download/1.10.9/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/UltraShogun33/zaPrET-YOutUBE-TelegRAm-DiSCorD/releases/download/1.10.8/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/TensorExecutive/DiScOrd_zapRet/releases/download/1.11.1/zapret-discord-youtube.zip":SalatStealer|media
-"http://120.24.23.212:8888/?h=120.24.23.212&p=8888&t=tcp&a=l64&stage=true":SNOWLIGHT|media
-"http://121.37.45.124:7443/?h=121.37.45.124&p=7443&t=tcp&a=l64&stage=true":VShell|media
-"https://github.com/BraveSwordTongs/ZapREt_YouTuBE-discOrd/releases/download/1.10.7/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/SectionWorkerFetter/zAPREtDISCOrD/releases/download/1.11.5/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/ForemanArouse/dISCordZapreT/releases/download/1.11.5/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/passaeromancerpray/dIscorDZaPrET/releases/download/1.11.6/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/BodyTortoiseStare/ZAPRETDIScord/releases/download/1.11.4/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/SectionWorkerFetter/zaprEt_dISCoRD_yOUtUBe/releases/download/1.12.3/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/BodyTortoiseStare/zaPReT-discOrd-yOuTUbE/releases/download/1.12.2/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/ClayParakeet/ZAPREt-DIscORd_yoUtUbe/releases/download/1.12.1/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/BodyTortoiseStare/diSCOrd_ZapREt/releases/download/1.11.4/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/ClayParakeet/DisCORd-ZapreT/releases/download/1.11.4/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/BodyTortoiseStare/ZaPRet_diScORD/releases/download/1.11.0/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/SectionWorkerFetter/ZaprEt-discOrD/releases/download/1.11.1/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/ClayParakeet/ZAPRET-dISCORD/releases/download/1.11.0/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/TensorExecutive/ZapREtdIsCORD/releases/download/1.11.0/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/TensorExecutive/zapreT_DiSCOrD_youTuBe/releases/download/1.11.8/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/selflevelspin/dIsCORD-ZApret/releases/download/1.10.8/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/selflevelspin/zapRetDiSCoRd/releases/download/1.10.8/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/selflevelspin/zAPRET_discoRD_YoutubE/releases/download/1.10.6/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/selflevelspin/zAPRet-disCoRd/releases/download/1.10.6/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/weavejudgedetonate/ZaPREtDiscoRD/releases/download/1.11.0/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/weavejudgedetonate/DiscoRd-zapRET/releases/download/1.11.0/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/weavejudgedetonate/ZapRet-dIsCORD-youtUbE/releases/download/1.10.8/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/weavejudgedetonate/ZaPReT-dIScORd/releases/download/1.10.7/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/toothgumshoehost/ZaPRetdiscORD/releases/download/1.11.2/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/toothgumshoehost/DIscorD-zAPREt/releases/download/1.11.2/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/toothgumshoehost/zapret-DiscoRD_YOuTuBE/releases/download/1.10.9/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/toothgumshoehost/zAPret_dIscorD/releases/download/1.10.9/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/hideconductoramend/ZapRetDIsCorD/releases/download/1.11.3/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/hideconductoramend/zaprET-dIScoRd-YoUTube/releases/download/1.11.1/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/ShaleSkinkDescribe/DISCORD-zaPREt/releases/download/1.11.5/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/ShaleSkinkDescribe/zAPREt-DIScORd-yoUtUBE/releases/download/1.11.2/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/hideconductoramend/zAPrET-dIScoRD/releases/download/1.11.0/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/ShaleSkinkDescribe/zAPREtdIscORD/releases/download/1.11.4/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/ShaleSkinkDescribe/DisCOrdzapREt/releases/download/1.11.2/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/ShaleSkinkDescribe/ZaPret_DiScOrd/releases/download/1.11.1/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/CascadeMistGlow6/zaPReT-disCOrD/releases/download/1.10.3/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/pebblekindcharm/ZapRet-dISCord/releases/download/1.10.3/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/BrightFleaRaise/zApREt-DIscorD/releases/download/1.10.3/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Summitchabuild/ZapRet-DiscOrd/releases/download/1.10.4/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/pebblekindcharm/diScOrD_ZaPrEt/releases/download/1.10.4/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/BrightFleaRaise/dIScoRd-ZApREt/releases/download/1.10.4/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Summitchabuild/dIscOrd-ZApreT/releases/download/1.10.5/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/CascadeMistGlow6/diScoRd_zAPREt/releases/download/1.10.5/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/BrightFleaRaise/ZaPreT_disCORD-YOUTube/releases/download/1.10.4/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/pebblekindcharm/ZAPreT-DISCord-YouTubE/releases/download/1.10.5/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/CascadeMistGlow6/ZaPREt_DiSCoRD_youtUbE/releases/download/1.10.6/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/BrightFleaRaise/zaPReTdiSCoRd/releases/download/1.10.4/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Summitchabuild/zaPrET-DISCoRd_YOutuBE/releases/download/1.10.7/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/pebblekindcharm/zAprEtdiscorD/releases/download/1.10.5/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/catsoft321/travellers-rest-desktop/releases/download/v1.0/Release_x64.zip":SmartLoader|media
-"https://github.com/aimzhann/Roblox-Fisch-Script/releases/download/v1.0/Release.zip":SmartLoader|media
-"https://github.com/Summitchabuild/zAPrETdiscoRD/releases/download/1.10.7/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/CascadeMistGlow6/ZapReTDiSCOrd/releases/download/1.10.6/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/BrightFleaRaise/DIsCoRDzaprET/releases/download/1.10.4/zapret-discord-youtube.zip":SalatStealer|media
-"http://182.16.98.93:21/?h=182.16.98.93&p=21&t=ws&a=w32&stage=true":SNOWLIGHT|media
-"https://raw.githubusercontent.com/difamiliar5739/difamiliar5739.github.io/refs/heads/main/src/content/3.7.zip":SmartLoader|media
-"https://de-aml.cc/s/20261202-0034":Unknown malware|media
-"https://hollingsworthkelley.com/payload.exe":Unknown Loader|media
-"https://muniebiz.com/payload.exe":Unknown Loader|media
-"https://kanzleikotz.de/payload.exe":Unknown Loader|media
-"https://unostroagesdeel.cc/files/oleg.exe":Unknown RAT|media
-"https://unostroagesdeel.cc/files/antwan.exe":Unknown RAT|media
-"https://unostroagesdeel.cc/files/babon.exe":Unknown RAT|media
-"https://github.com/pebblekindcharm/DiScorDZAPReT/releases/download/1.10.5/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/CascadeMistGlow6/DiScOrdZApRET/releases/download/1.10.6/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Summitchabuild/diSCOrdzApRET/releases/download/1.10.7/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Shinezenloop35/ZAPReT_dIScord/releases/download/1.10.5/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/BaronBewitch/ZapREt-DIScord/releases/download/1.10.6/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/SectorProceed/ZapReT_diSCoRD/releases/download/1.10.6/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/meteorgrackledepot/zApret_dIscORd/releases/download/1.10.5/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Shinezenloop35/DIsCORD_zAPreT/releases/download/1.10.6/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/SectorProceed/DISCORD-zApreT/releases/download/1.10.6/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/meteorgrackledepot/DisCoRD_zaPRET/releases/download/1.10.6/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/meteorgrackledepot/ZAPRet-DiSCord-yOuTUBE/releases/download/1.10.9/zapret-discord-youtube.zip":SalatStealer|media
-"https://github.com/Shinezenloop35/ZapReTDisCOrd/releases/download/1.10.8/zapret-discord-youtube.zip":SalatStealer|media
-"http://154.8.201.166:80/aaa9":Cobalt Strike|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=ws&a=w32&stage=true":VShell|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=ws&a=w64&stage=true":VShell|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=ws&a=d64&stage=true":VShell|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=ws&a=m64&stage=true":VShell|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=ws&a=a32&stage=true":VShell|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=ws&a=a64&stage=true":VShell|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=ws&a=l32&stage=true":VShell|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=ws&a=l64&stage=true":VShell|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=tcp&a=w32&stage=true":VShell|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=tcp&a=w64&stage=true":VShell|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=tcp&a=d64&stage=true":VShell|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=tcp&a=m64&stage=true":VShell|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=tcp&a=a32&stage=true":VShell|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=tcp&a=a64&stage=true":VShell|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=tcp&a=l32&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=ws&a=w32&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=ws&a=w64&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=ws&a=d64&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=ws&a=m64&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=ws&a=a32&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=ws&a=a64&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=ws&a=l32&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=ws&a=l64&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=tcp&a=w32&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=tcp&a=w64&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=tcp&a=d64&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=tcp&a=m64&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=tcp&a=a32&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=tcp&a=a64&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=tcp&a=l32&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=ws&a=w32&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=ws&a=w64&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=ws&a=d64&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=ws&a=m64&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=ws&a=a32&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=ws&a=a64&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=ws&a=l32&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=ws&a=l64&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=tcp&a=w32&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=tcp&a=w64&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=tcp&a=d64&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=tcp&a=m64&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=tcp&a=a32&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=tcp&a=a64&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=tcp&a=l32&stage=true":VShell|media
-"https://github.com/irfanr-source/Get-NetScalerTimeline/releases/download/v1.0/Software.zip":SmartLoader|media
-"https://github.com/irfanr-source/Get-NetScalerTimeline/releases/download/v2.0/Software.zip":SmartLoader|media
-"https://github.com/f15117937-svg/d/releases/download/d/d.exe":SalatStealer|media
-"https://github.com/Silvermax12/E-commerce-app/releases/download/v3.0/E-commerce-app.v3.0.zip":SmartLoader|media
-"https://github.com/jobetsison/Working-with-Form-Validation-in-an-ASP.NET-Core-Rich-Text-Editor/releases/download/v1.0/Program.zip":SmartLoader|media
-"https://github.com/jobetsison/Working-with-Form-Validation-in-an-ASP.NET-Core-Rich-Text-Editor/releases/download/v2.0/Software.zip":SmartLoader|media
-"http://119.42.148.186:8081/?h=119.42.148.186&p=8081&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.88:2333/?h=182.16.98.88&p=2333&t=ws&a=l32&stage=true":SNOWLIGHT|media
-"http://182.16.98.85:21/?h=182.16.98.85&p=21&t=tcp&a=w64&stage=true":VShell|media
-"http://119.42.148.186:2333/?h=119.42.148.186&p=2333&t=tcp&a=l64&stage=true":SNOWLIGHT|media
-"http://119.42.148.186:2333/?h=119.42.148.186&p=2333&t=tcp&a=l32&stage=true":SNOWLIGHT|media
-"http://43.153.118.75:8094/?h=43.153.118.75&p=8094&t=tcp&a=l64&stage=true":VShell|media
-"http://47.103.214.7:8084/?h=47.103.214.7&p=8084&t=tcp&a=l64&stage=true":VShell|media
-"http://47.108.71.104:2222/?h=47.108.71.104&p=2222&t=tcp&a=l64&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=ws&a=w32&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=ws&a=w64&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=ws&a=d64&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=ws&a=m64&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=ws&a=a32&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=ws&a=a64&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=ws&a=l32&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=ws&a=l64&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=tcp&a=w32&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=tcp&a=w64&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=tcp&a=d64&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=tcp&a=m64&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=tcp&a=a32&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=tcp&a=a64&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=tcp&a=l32&stage=true":VShell|media
-"http://130.94.20.78:8443/?h=130.94.20.78&p=8443&t=tcp&a=l64&stage=true":VShell|media
-"http://132.226.72.148:10000/?h=132.226.72.148&p=10000&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.88:2333/?h=182.16.98.88&p=2333&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.89:8081/?h=182.16.98.89&p=8081&t=tcp&a=w32&stage=true":VShell|media
-"http://132.226.72.148:10000/?h=132.226.72.148&p=10000&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.83:2333/?h=182.16.98.83&p=2333&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.88:2333/?h=182.16.98.88&p=2333&t=ws&a=a32&stage=true":VShell|media
-"http://111.229.215.182:8084/?h=111.229.215.182&p=8084&t=tcp&a=l32&stage=true":VShell|media
-"http://119.42.148.186:8081/?h=119.42.148.186&p=8081&t=ws&a=a64&stage=true":VShell|media
-"http://45.135.118.214:2095/?h=45.135.118.214&p=2095&t=ws&a=l32&stage=true":VShell|media
-"http://64.188.91.188/x86_64":Mirai|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=ws&a=w32&stage=true":VShell|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=ws&a=w64&stage=true":VShell|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=ws&a=d64&stage=true":VShell|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=ws&a=m64&stage=true":VShell|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=ws&a=a32&stage=true":VShell|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=ws&a=a64&stage=true":VShell|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=ws&a=l32&stage=true":VShell|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=ws&a=l64&stage=true":VShell|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=tcp&a=w32&stage=true":VShell|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=tcp&a=w64&stage=true":VShell|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=tcp&a=d64&stage=true":VShell|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=tcp&a=m64&stage=true":VShell|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=tcp&a=a32&stage=true":VShell|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=tcp&a=a64&stage=true":VShell|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=tcp&a=l32&stage=true":VShell|media
-"http://47.236.204.56:3695/?h=47.236.204.56&p=3695&t=tcp&a=l64&stage=true":VShell|media
-"http://85.120.217.51:443/?h=85.120.217.51&p=443&t=tcp&a=l64&stage=true":VShell|media
-"http://45.135.118.214:2095/?h=45.135.118.214&p=2095&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.91:2333/?h=182.16.98.91&p=2333&t=ws&a=a32&stage=true":SNOWLIGHT|media
-"http://120.24.23.212:8888/?h=120.24.23.212&p=8888&t=tcp&a=a64&stage=true":VShell|media
-"http://120.24.23.212:8888/?h=120.24.23.212&p=8888&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.91:2333/?h=182.16.98.91&p=2333&t=ws&a=l32&stage=true":SNOWLIGHT|media
-"http://64.188.91.188:8080/mipsel":Mirai|media
-"http://64.188.91.188:8081/mipsel":Mirai|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=ws&a=w32&stage=true":VShell|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=ws&a=w64&stage=true":VShell|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=ws&a=d64&stage=true":VShell|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=ws&a=m64&stage=true":VShell|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=ws&a=a32&stage=true":VShell|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=ws&a=a64&stage=true":VShell|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=ws&a=l32&stage=true":VShell|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=ws&a=l64&stage=true":VShell|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=tcp&a=w32&stage=true":VShell|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=tcp&a=w64&stage=true":VShell|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=tcp&a=d64&stage=true":VShell|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=tcp&a=m64&stage=true":VShell|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=tcp&a=a32&stage=true":VShell|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=tcp&a=a64&stage=true":VShell|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=tcp&a=l32&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=ws&a=w32&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=ws&a=a64&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=ws&a=l32&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=ws&a=l64&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=tcp&a=w32&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=tcp&a=w64&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.82:2333/?h=182.16.98.82&p=2333&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.89:21/?h=182.16.98.89&p=21&t=tcp&a=w64&stage=true":VShell|media
-"http://64.188.91.188/mipsel":Mirai|media
-"http://64.188.91.188/wget.sh":Mirai|media
-"http://64.188.91.188:8083/wget.sh":Mirai|media
-"http://64.188.91.188:8091/wget.sh":Mirai|media
-"http://5.175.221.19:9982/wajio291/deathstarsh4":Mirai|media
-"https://120.76.202.116:18443/igY3":Cobalt Strike|media
-"http://115.190.250.28:5521/02.08.2022.exe":Cobalt Strike|media
-"http://115.190.250.28:5521/OQcY":Cobalt Strike|media
-"https://113.250.188.15:6784/Xh4h":Cobalt Strike|media
-"http://111.230.37.219:8080/8vy5":Cobalt Strike|media
-"http://117.72.220.70:8443/NKvM":Cobalt Strike|media
-"https://1.117.74.144:18443/45yz":Cobalt Strike|media
-"https://101.42.255.92:8081/3Asu":Cobalt Strike|media
-"https://101.42.255.92:8081/TFWk":Cobalt Strike|media
-"https://101.42.255.92:8081/XJwC":Cobalt Strike|media
-"https://101.42.255.92:8081/lcBK":Cobalt Strike|media
-"https://101.42.255.92:8081/fda1":Cobalt Strike|media
-"http://101.42.255.92:2234/8iyB":Cobalt Strike|media
-"http://101.42.255.92:2234/d4Ou":Cobalt Strike|media
-"http://101.42.255.92:2234/zW8S":Cobalt Strike|media
-"http://101.42.255.92:2234/1Kvj":Cobalt Strike|media
-"http://101.42.255.92:2234/fMRW":Cobalt Strike|media
-"http://101.42.255.92:2234/TFWk":Cobalt Strike|media
-"http://101.42.255.92:2234/JeYT":Cobalt Strike|media
-"http://101.42.255.92:2234/3Asu":Cobalt Strike|media
-"http://139.159.217.241:20086/?h=139.159.217.241&p=20086&t=tcp&a=l64&stage=true":VShell|media
-"http://139.224.72.151:80/?h=139.224.72.151&p=80&t=tcp&a=l64&stage=true":VShell|media
-"http://8.160.165.56:4444/aaa9":Cobalt Strike|media
-"http://8.146.227.247:8090/aaa9":Cobalt Strike|media
-"http://8.146.227.247:80/aaa9":Cobalt Strike|media
-"http://8.133.225.94:80/aaa9":Cobalt Strike|media
-"https://62.234.59.4:8443/aaa9":Cobalt Strike|media
-"http://58.87.89.59:8080/aaa9":Cobalt Strike|media
-"http://49.235.158.141:18097/aaa9":Cobalt Strike|media
-"https://49.235.158.141:1111/aaa9":Cobalt Strike|media
-"http://47.120.32.72:8075/aaa9":Cobalt Strike|media
-"https://46.19.140.50:8443/aaa9":Cobalt Strike|media
-"https://46.19.140.50:2083/aaa9":Cobalt Strike|media
-"http://45.251.240.174:5986/aaa9":Cobalt Strike|media
-"https://45.251.240.174:5987/aaa9":Cobalt Strike|media
-"http://45.251.240.174:5985/aaa9":Cobalt Strike|media
-"https://45.251.240.174:443/aaa9":Cobalt Strike|media
-"http://43.167.177.224:7778/aaa9":Cobalt Strike|media
-"http://39.96.78.162:8089/aaa9":Cobalt Strike|media
-"http://38.76.190.209:8090/aaa9":Cobalt Strike|media
-"http://23.132.164.13:44444/aaa9":Cobalt Strike|media
-"http://183.60.226.2:38080/aaa9":Cobalt Strike|media
-"http://175.178.126.48:8443/aaa9":Cobalt Strike|media
-"http://150.187.25.242:9999/aaa9":Cobalt Strike|media
-"https://139.224.67.151:8443/aaa9":Cobalt Strike|media
-"https://134.199.159.81:443/aaa9":Cobalt Strike|media
-"https://130.94.67.43:8081/aaa9":Cobalt Strike|media
-"http://129.204.47.139:8080/aaa9":Cobalt Strike|media
-"https://124.220.22.82:18443/aaa9":Cobalt Strike|media
-"https://123.207.214.140:6322/aaa9":Cobalt Strike|media
-"http://123.207.214.140:6321/aaa9":Cobalt Strike|media
-"http://121.196.109.255:4444/aaa9":Cobalt Strike|media
-"https://120.48.28.246:7443/aaa9":Cobalt Strike|media
-"http://120.46.197.246:80/aaa9":Cobalt Strike|media
-"http://120.46.197.246:4444/aaa9":Cobalt Strike|media
-"https://120.27.20.98:55801/aaa9":Cobalt Strike|media
-"http://118.89.79.131:6528/aaa9":Cobalt Strike|media
-"http://117.72.220.70:8443/aaa9":Cobalt Strike|media
-"http://117.72.125.206:11111/aaa9":Cobalt Strike|media
-"http://115.190.250.28:5521/aaa9":Cobalt Strike|media
-"https://115.190.165.108:55413/aaa9":Cobalt Strike|media
-"https://113.250.188.15:6784/aaa9":Cobalt Strike|media
-"http://111.230.37.219:8080/aaa9":Cobalt Strike|media
-"https://101.42.255.92:8081/aaa9":Cobalt Strike|media
-"http://101.42.255.92:2234/aaa9":Cobalt Strike|media
-"http://101.200.72.6:80/aaa9":Cobalt Strike|media
-"http://1.15.82.253:9999/aaa9":Cobalt Strike|media
-"http://1.15.82.253:8888/aaa9":Cobalt Strike|media
-"https://1.117.74.144:18443/aaa9":Cobalt Strike|media
-"https://123.57.153.206:443/aaa9":Cobalt Strike|media
-"https://120.76.202.116:18443/aaa9":Cobalt Strike|media
-"https://47.123.2.19:443/aaa9":Cobalt Strike|media
-"https://49.234.39.80:9991/aaa9":Cobalt Strike|media
-"http://106.55.243.241:8443/aaa9":Cobalt Strike|media
-"http://118.190.204.115:18888/aaa9":Cobalt Strike|media
-"http://101.37.167.149:8080/aaa9":Cobalt Strike|media
-"https://8.152.204.130:443/aaa9":Cobalt Strike|media
-"https://101.35.137.250:443/aaa9":Cobalt Strike|media
-"http://154.94.232.212:80/aaa9":Cobalt Strike|media
-"https://80.87.102.161:443/aaa9":Cobalt Strike|media
-"http://80.87.102.161:80/aaa9":Cobalt Strike|media
-"https://175.24.184.117:4433/aaa9":Cobalt Strike|media
-"http://45.227.253.132:45333/aaa9":Cobalt Strike|media
-"http://120.24.23.212:8888/?h=120.24.23.212&p=8888&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.88:2333/?h=182.16.98.88&p=2333&t=ws&a=l64&stage=true":VShell|media
-"http://120.24.23.212:8888/?h=120.24.23.212&p=8888&t=ws&a=l64&stage=true":VShell|media
-"http://43.156.17.196:8084/?h=43.156.17.196&p=8084&t=tcp&a=l32&stage=true":VShell|media
-"http://43.156.17.196:8084/?h=43.156.17.196&p=8084&t=tcp&a=l64&stage=true":VShell|media
-"http://111.229.215.182:8084/?h=111.229.215.182&p=8084&t=tcp&a=a64&stage=true":VShell|media
-"http://113.44.130.39:8087/?h=113.44.130.39&p=8087&t=ws&a=w32&stage=true":VShell|media
-"http://113.44.130.39:8087/?h=113.44.130.39&p=8087&t=ws&a=w64&stage=true":VShell|media
-"http://113.44.130.39:8087/?h=113.44.130.39&p=8087&t=ws&a=d64&stage=true":VShell|media
-"http://113.44.130.39:8087/?h=113.44.130.39&p=8087&t=ws&a=m64&stage=true":VShell|media
-"http://113.44.130.39:8087/?h=113.44.130.39&p=8087&t=ws&a=a32&stage=true":VShell|media
-"http://113.44.130.39:8087/?h=113.44.130.39&p=8087&t=ws&a=a64&stage=true":VShell|media
-"http://113.44.130.39:8087/?h=113.44.130.39&p=8087&t=ws&a=l32&stage=true":VShell|media
-"http://113.44.130.39:8087/?h=113.44.130.39&p=8087&t=ws&a=l64&stage=true":VShell|media
-"http://113.44.130.39:8087/?h=113.44.130.39&p=8087&t=tcp&a=w32&stage=true":VShell|media
-"http://113.44.130.39:8087/?h=113.44.130.39&p=8087&t=tcp&a=w64&stage=true":VShell|media
-"http://113.44.130.39:8087/?h=113.44.130.39&p=8087&t=tcp&a=d64&stage=true":VShell|media
-"http://113.44.130.39:8087/?h=113.44.130.39&p=8087&t=tcp&a=m64&stage=true":VShell|media
-"http://113.44.130.39:8087/?h=113.44.130.39&p=8087&t=tcp&a=a32&stage=true":VShell|media
-"http://113.44.130.39:8087/?h=113.44.130.39&p=8087&t=tcp&a=a64&stage=true":VShell|media
-"http://113.44.130.39:8087/?h=113.44.130.39&p=8087&t=tcp&a=l32&stage=true":VShell|media
-"http://8.160.189.25:8088/assets/vv5r8L9Qx.js":VShell|media
-"http://8.160.189.25:8088/assets/vr0UQxwYG.js":VShell|media
-"http://8.160.189.25:8088/app.config.js?v=2.10.1-232935d7515d":VShell|media
-"http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=ws&a=w32&stage=true":VShell|media
-"http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=ws&a=w64&stage=true":VShell|media
-"http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=ws&a=d64&stage=true":VShell|media
-"http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=ws&a=m64&stage=true":VShell|media
-"http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=ws&a=a32&stage=true":VShell|media
-"http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=ws&a=a64&stage=true":VShell|media
-"http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=ws&a=l32&stage=true":VShell|media
-"http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=ws&a=l64&stage=true":VShell|media
-"http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=tcp&a=w32&stage=true":VShell|media
-"http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=tcp&a=w64&stage=true":VShell|media
-"http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=tcp&a=d64&stage=true":VShell|media
-"http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=tcp&a=m64&stage=true":VShell|media
-"http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=tcp&a=a32&stage=true":VShell|media
-"http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=tcp&a=a64&stage=true":VShell|media
-"http://203.91.76.64:8080/?h=203.91.76.64&p=8080&t=tcp&a=l32&stage=true":VShell|media
-"http://180.165.28.32:51040/assets/vBJt3FqIb.js":VShell|media
-"http://180.165.28.32:51040/assets/vv5r8L9Qx.js":VShell|media
-"http://180.165.28.32:51040/assets/vr0UQxwYG.js":VShell|media
-"http://180.165.28.32:51040/app.config.js?v=2.10.1-232935d7515d":VShell|media
-"http://8.160.189.25:9001/?h=8.160.189.25&p=9001&t=ws&a=w32&stage=true":VShell|media
-"http://8.160.189.25:9001/?h=8.160.189.25&p=9001&t=ws&a=w64&stage=true":VShell|media
-"http://8.160.189.25:9001/?h=8.160.189.25&p=9001&t=ws&a=d64&stage=true":VShell|media
-"http://8.160.189.25:9001/?h=8.160.189.25&p=9001&t=ws&a=m64&stage=true":VShell|media
-"http://8.160.189.25:9001/?h=8.160.189.25&p=9001&t=ws&a=a32&stage=true":VShell|media
-"http://8.160.189.25:9001/?h=8.160.189.25&p=9001&t=ws&a=a64&stage=true":VShell|media
-"http://8.160.189.25:9001/?h=8.160.189.25&p=9001&t=ws&a=l32&stage=true":VShell|media
-"http://8.160.189.25:9001/?h=8.160.189.25&p=9001&t=ws&a=l64&stage=true":VShell|media
-"http://8.160.189.25:9001/?h=8.160.189.25&p=9001&t=tcp&a=w32&stage=true":VShell|media
-"http://8.160.189.25:9001/?h=8.160.189.25&p=9001&t=tcp&a=w64&stage=true":VShell|media
-"http://8.160.189.25:9001/?h=8.160.189.25&p=9001&t=tcp&a=d64&stage=true":VShell|media
-"http://8.160.189.25:9001/?h=8.160.189.25&p=9001&t=tcp&a=m64&stage=true":VShell|media
-"http://8.160.189.25:9001/?h=8.160.189.25&p=9001&t=tcp&a=a32&stage=true":VShell|media
-"http://8.160.189.25:9001/?h=8.160.189.25&p=9001&t=tcp&a=a64&stage=true":VShell|media
-"http://8.160.189.25:9001/?h=8.160.189.25&p=9001&t=tcp&a=l32&stage=true":VShell|media
-"http://8.160.189.25:8443/?h=8.160.189.25&p=8443&t=ws&a=w32&stage=true":VShell|media
-"http://8.160.189.25:8443/?h=8.160.189.25&p=8443&t=ws&a=w64&stage=true":VShell|media
-"http://8.160.189.25:8443/?h=8.160.189.25&p=8443&t=ws&a=d64&stage=true":VShell|media
-"http://8.160.189.25:8443/?h=8.160.189.25&p=8443&t=ws&a=m64&stage=true":VShell|media
-"http://8.160.189.25:8443/?h=8.160.189.25&p=8443&t=ws&a=a32&stage=true":VShell|media
-"http://8.160.189.25:8443/?h=8.160.189.25&p=8443&t=ws&a=a64&stage=true":VShell|media
-"http://8.160.189.25:8443/?h=8.160.189.25&p=8443&t=ws&a=l32&stage=true":VShell|media
-"http://8.160.189.25:8443/?h=8.160.189.25&p=8443&t=ws&a=l64&stage=true":VShell|media
-"http://8.160.189.25:8443/?h=8.160.189.25&p=8443&t=tcp&a=w32&stage=true":VShell|media
-"http://8.160.189.25:8443/?h=8.160.189.25&p=8443&t=tcp&a=w64&stage=true":VShell|media
-"http://8.160.189.25:8443/?h=8.160.189.25&p=8443&t=tcp&a=d64&stage=true":VShell|media
-"http://8.160.189.25:8443/?h=8.160.189.25&p=8443&t=tcp&a=m64&stage=true":VShell|media
-"http://8.160.189.25:8443/?h=8.160.189.25&p=8443&t=tcp&a=a32&stage=true":VShell|media
-"http://8.160.189.25:8443/?h=8.160.189.25&p=8443&t=tcp&a=a64&stage=true":VShell|media
-"http://8.160.189.25:8443/?h=8.160.189.25&p=8443&t=tcp&a=l32&stage=true":VShell|media
-"http://47.92.149.211:8084/?h=47.92.149.211&p=8084&t=ws&a=w32&stage=true":VShell|media
-"http://47.92.149.211:8084/?h=47.92.149.211&p=8084&t=ws&a=w64&stage=true":VShell|media
-"http://47.92.149.211:8084/?h=47.92.149.211&p=8084&t=ws&a=d64&stage=true":VShell|media
-"http://47.92.149.211:8084/?h=47.92.149.211&p=8084&t=ws&a=m64&stage=true":VShell|media
-"http://47.92.149.211:8084/?h=47.92.149.211&p=8084&t=ws&a=a32&stage=true":VShell|media
-"http://47.92.149.211:8084/?h=47.92.149.211&p=8084&t=ws&a=a64&stage=true":VShell|media
-"http://47.92.149.211:8084/?h=47.92.149.211&p=8084&t=ws&a=l32&stage=true":VShell|media
-"http://47.92.149.211:8084/?h=47.92.149.211&p=8084&t=ws&a=l64&stage=true":VShell|media
-"http://47.92.149.211:8084/?h=47.92.149.211&p=8084&t=tcp&a=w32&stage=true":VShell|media
-"http://47.92.149.211:8084/?h=47.92.149.211&p=8084&t=tcp&a=w64&stage=true":VShell|media
-"http://47.92.149.211:8084/?h=47.92.149.211&p=8084&t=tcp&a=d64&stage=true":VShell|media
-"http://47.92.149.211:8084/?h=47.92.149.211&p=8084&t=tcp&a=m64&stage=true":VShell|media
-"http://47.92.149.211:8084/?h=47.92.149.211&p=8084&t=tcp&a=a32&stage=true":VShell|media
-"http://47.92.149.211:8084/?h=47.92.149.211&p=8084&t=tcp&a=a64&stage=true":VShell|media
-"http://47.92.149.211:8084/?h=47.92.149.211&p=8084&t=tcp&a=l32&stage=true":VShell|media
-"http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=ws&a=w32&stage=true":VShell|media
-"http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=ws&a=w64&stage=true":VShell|media
-"http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=ws&a=d64&stage=true":VShell|media
-"http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=ws&a=m64&stage=true":VShell|media
-"http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=ws&a=a32&stage=true":VShell|media
-"http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=ws&a=a64&stage=true":VShell|media
-"http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=ws&a=l32&stage=true":VShell|media
-"http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=ws&a=l64&stage=true":VShell|media
-"http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=tcp&a=w32&stage=true":VShell|media
-"http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=tcp&a=w64&stage=true":VShell|media
-"http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=tcp&a=d64&stage=true":VShell|media
-"http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=tcp&a=m64&stage=true":VShell|media
-"http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=tcp&a=a32&stage=true":VShell|media
-"http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=tcp&a=a64&stage=true":VShell|media
-"http://47.119.113.5:10001/?h=47.119.113.5&p=10001&t=tcp&a=l32&stage=true":VShell|media
-"http://47.92.149.211:8443/?h=47.92.149.211&p=8443&t=ws&a=w32&stage=true":VShell|media
-"http://47.92.149.211:8443/?h=47.92.149.211&p=8443&t=ws&a=w64&stage=true":VShell|media
-"http://47.92.149.211:8443/?h=47.92.149.211&p=8443&t=ws&a=d64&stage=true":VShell|media
-"http://47.92.149.211:8443/?h=47.92.149.211&p=8443&t=ws&a=m64&stage=true":VShell|media
-"http://47.92.149.211:8443/?h=47.92.149.211&p=8443&t=ws&a=a32&stage=true":VShell|media
-"http://47.92.149.211:8443/?h=47.92.149.211&p=8443&t=ws&a=a64&stage=true":VShell|media
-"http://47.92.149.211:8443/?h=47.92.149.211&p=8443&t=ws&a=l32&stage=true":VShell|media
-"http://47.92.149.211:8443/?h=47.92.149.211&p=8443&t=ws&a=l64&stage=true":VShell|media
-"http://47.92.149.211:8443/?h=47.92.149.211&p=8443&t=tcp&a=w32&stage=true":VShell|media
-"http://47.92.149.211:8443/?h=47.92.149.211&p=8443&t=tcp&a=w64&stage=true":VShell|media
-"http://47.92.149.211:8443/?h=47.92.149.211&p=8443&t=tcp&a=d64&stage=true":VShell|media
-"http://47.92.149.211:8443/?h=47.92.149.211&p=8443&t=tcp&a=m64&stage=true":VShell|media
-"http://47.92.149.211:8443/?h=47.92.149.211&p=8443&t=tcp&a=a32&stage=true":VShell|media
-"http://47.92.149.211:8443/?h=47.92.149.211&p=8443&t=tcp&a=a64&stage=true":VShell|media
-"http://47.92.149.211:8443/?h=47.92.149.211&p=8443&t=tcp&a=l32&stage=true":VShell|media
-"http://43.153.118.75:8098/?h=43.153.118.75&p=8098&t=ws&a=w32&stage=true":VShell|media
-"http://43.153.118.75:8098/?h=43.153.118.75&p=8098&t=ws&a=w64&stage=true":VShell|media
-"http://43.153.118.75:8098/?h=43.153.118.75&p=8098&t=ws&a=d64&stage=true":VShell|media
-"http://43.153.118.75:8098/?h=43.153.118.75&p=8098&t=ws&a=m64&stage=true":VShell|media
-"http://43.153.118.75:8098/?h=43.153.118.75&p=8098&t=ws&a=a32&stage=true":VShell|media
-"http://43.153.118.75:8098/?h=43.153.118.75&p=8098&t=ws&a=a64&stage=true":VShell|media
-"http://43.153.118.75:8098/?h=43.153.118.75&p=8098&t=ws&a=l32&stage=true":VShell|media
-"http://43.153.118.75:8098/?h=43.153.118.75&p=8098&t=ws&a=l64&stage=true":VShell|media
-"http://43.153.118.75:8098/?h=43.153.118.75&p=8098&t=tcp&a=w32&stage=true":VShell|media
-"http://43.153.118.75:8098/?h=43.153.118.75&p=8098&t=tcp&a=w64&stage=true":VShell|media
-"http://43.153.118.75:8098/?h=43.153.118.75&p=8098&t=tcp&a=d64&stage=true":VShell|media
-"http://43.153.118.75:8098/?h=43.153.118.75&p=8098&t=tcp&a=m64&stage=true":VShell|media
-"http://43.153.118.75:8098/?h=43.153.118.75&p=8098&t=tcp&a=a32&stage=true":VShell|media
-"http://43.153.118.75:8098/?h=43.153.118.75&p=8098&t=tcp&a=a64&stage=true":VShell|media
-"http://43.153.118.75:8098/?h=43.153.118.75&p=8098&t=tcp&a=l32&stage=true":VShell|media
-"http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=ws&a=w32&stage=true":VShell|media
-"http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=ws&a=w64&stage=true":VShell|media
-"http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=ws&a=d64&stage=true":VShell|media
-"http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=ws&a=m64&stage=true":VShell|media
-"http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=ws&a=a32&stage=true":VShell|media
-"http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=ws&a=a64&stage=true":VShell|media
-"http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=ws&a=l32&stage=true":VShell|media
-"http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=ws&a=l64&stage=true":VShell|media
-"http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=tcp&a=w32&stage=true":VShell|media
-"http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=tcp&a=w64&stage=true":VShell|media
-"http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=tcp&a=d64&stage=true":VShell|media
-"http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=tcp&a=m64&stage=true":VShell|media
-"http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=tcp&a=a32&stage=true":VShell|media
-"http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=tcp&a=a64&stage=true":VShell|media
-"http://111.228.2.9:8443/?h=111.228.2.9&p=8443&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.86:8080/?h=182.16.98.86&p=8080&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.86:8080/?h=182.16.98.86&p=8080&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.86:8080/?h=182.16.98.86&p=8080&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.86:8080/?h=182.16.98.86&p=8080&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.86:8080/?h=182.16.98.86&p=8080&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.86:8080/?h=182.16.98.86&p=8080&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.86:8080/?h=182.16.98.86&p=8080&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.86:8080/?h=182.16.98.86&p=8080&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.86:8080/?h=182.16.98.86&p=8080&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.86:8080/?h=182.16.98.86&p=8080&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.86:8080/?h=182.16.98.86&p=8080&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.86:8080/?h=182.16.98.86&p=8080&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.86:8080/?h=182.16.98.86&p=8080&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.86:8080/?h=182.16.98.86&p=8080&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.86:8080/?h=182.16.98.86&p=8080&t=tcp&a=l32&stage=true":VShell|media
-"http://124.221.177.217:8084/?h=124.221.177.217&p=8084&t=ws&a=w32&stage=true":VShell|media
-"http://124.221.177.217:8084/?h=124.221.177.217&p=8084&t=ws&a=w64&stage=true":VShell|media
-"http://124.221.177.217:8084/?h=124.221.177.217&p=8084&t=ws&a=d64&stage=true":VShell|media
-"http://124.221.177.217:8084/?h=124.221.177.217&p=8084&t=ws&a=m64&stage=true":VShell|media
-"http://124.221.177.217:8084/?h=124.221.177.217&p=8084&t=ws&a=a32&stage=true":VShell|media
-"http://124.221.177.217:8084/?h=124.221.177.217&p=8084&t=ws&a=a64&stage=true":VShell|media
-"http://124.221.177.217:8084/?h=124.221.177.217&p=8084&t=ws&a=l32&stage=true":VShell|media
-"http://124.221.177.217:8084/?h=124.221.177.217&p=8084&t=ws&a=l64&stage=true":VShell|media
-"http://124.221.177.217:8084/?h=124.221.177.217&p=8084&t=tcp&a=w32&stage=true":VShell|media
-"http://124.221.177.217:8084/?h=124.221.177.217&p=8084&t=tcp&a=w64&stage=true":VShell|media
-"http://124.221.177.217:8084/?h=124.221.177.217&p=8084&t=tcp&a=d64&stage=true":VShell|media
-"http://124.221.177.217:8084/?h=124.221.177.217&p=8084&t=tcp&a=m64&stage=true":VShell|media
-"http://124.221.177.217:8084/?h=124.221.177.217&p=8084&t=tcp&a=a32&stage=true":VShell|media
-"http://124.221.177.217:8084/?h=124.221.177.217&p=8084&t=tcp&a=a64&stage=true":VShell|media
-"http://124.221.177.217:8084/?h=124.221.177.217&p=8084&t=tcp&a=l32&stage=true":VShell|media
-"http://36.133.235.214:8088/?h=36.133.235.214&p=8088&t=ws&a=w32&stage=true":VShell|media
-"http://36.133.235.214:8088/?h=36.133.235.214&p=8088&t=ws&a=w64&stage=true":VShell|media
-"http://36.133.235.214:8088/?h=36.133.235.214&p=8088&t=ws&a=d64&stage=true":VShell|media
-"http://36.133.235.214:8088/?h=36.133.235.214&p=8088&t=ws&a=m64&stage=true":VShell|media
-"http://36.133.235.214:8088/?h=36.133.235.214&p=8088&t=ws&a=a32&stage=true":VShell|media
-"http://36.133.235.214:8088/?h=36.133.235.214&p=8088&t=ws&a=a64&stage=true":VShell|media
-"http://36.133.235.214:8088/?h=36.133.235.214&p=8088&t=ws&a=l32&stage=true":VShell|media
-"http://36.133.235.214:8088/?h=36.133.235.214&p=8088&t=ws&a=l64&stage=true":VShell|media
-"http://36.133.235.214:8088/?h=36.133.235.214&p=8088&t=tcp&a=w32&stage=true":VShell|media
-"http://36.133.235.214:8088/?h=36.133.235.214&p=8088&t=tcp&a=w64&stage=true":VShell|media
-"http://36.133.235.214:8088/?h=36.133.235.214&p=8088&t=tcp&a=d64&stage=true":VShell|media
-"http://36.133.235.214:8088/?h=36.133.235.214&p=8088&t=tcp&a=m64&stage=true":VShell|media
-"http://36.133.235.214:8088/?h=36.133.235.214&p=8088&t=tcp&a=a32&stage=true":VShell|media
-"http://36.133.235.214:8088/?h=36.133.235.214&p=8088&t=tcp&a=a64&stage=true":VShell|media
-"http://36.133.235.214:8088/?h=36.133.235.214&p=8088&t=tcp&a=l32&stage=true":VShell|media
-"http://119.42.148.186:8080/?h=119.42.148.186&p=8080&t=ws&a=w32&stage=true":VShell|media
-"http://119.42.148.186:8080/?h=119.42.148.186&p=8080&t=ws&a=w64&stage=true":VShell|media
-"http://119.42.148.186:8080/?h=119.42.148.186&p=8080&t=ws&a=d64&stage=true":VShell|media
-"http://119.42.148.186:8080/?h=119.42.148.186&p=8080&t=ws&a=m64&stage=true":VShell|media
-"http://119.42.148.186:8080/?h=119.42.148.186&p=8080&t=ws&a=a32&stage=true":VShell|media
-"http://119.42.148.186:8080/?h=119.42.148.186&p=8080&t=ws&a=a64&stage=true":VShell|media
-"http://119.42.148.186:8080/?h=119.42.148.186&p=8080&t=ws&a=l32&stage=true":VShell|media
-"http://119.42.148.186:8080/?h=119.42.148.186&p=8080&t=ws&a=l64&stage=true":VShell|media
-"http://119.42.148.186:8080/?h=119.42.148.186&p=8080&t=tcp&a=w32&stage=true":VShell|media
-"http://119.42.148.186:8080/?h=119.42.148.186&p=8080&t=tcp&a=w64&stage=true":VShell|media
-"http://119.42.148.186:8080/?h=119.42.148.186&p=8080&t=tcp&a=d64&stage=true":VShell|media
-"http://119.42.148.186:8080/?h=119.42.148.186&p=8080&t=tcp&a=m64&stage=true":VShell|media
-"http://119.42.148.186:8080/?h=119.42.148.186&p=8080&t=tcp&a=a32&stage=true":VShell|media
-"http://119.42.148.186:8080/?h=119.42.148.186&p=8080&t=tcp&a=a64&stage=true":VShell|media
-"http://119.42.148.186:8080/?h=119.42.148.186&p=8080&t=tcp&a=l32&stage=true":VShell|media
-"http://192.253.225.168:8443/?h=192.253.225.168&p=8443&t=ws&a=w32&stage=true":VShell|media
-"http://192.253.225.168:8443/?h=192.253.225.168&p=8443&t=ws&a=w64&stage=true":VShell|media
-"http://192.253.225.168:8443/?h=192.253.225.168&p=8443&t=ws&a=d64&stage=true":VShell|media
-"http://192.253.225.168:8443/?h=192.253.225.168&p=8443&t=ws&a=m64&stage=true":VShell|media
-"http://192.253.225.168:8443/?h=192.253.225.168&p=8443&t=ws&a=a32&stage=true":VShell|media
-"http://192.253.225.168:8443/?h=192.253.225.168&p=8443&t=ws&a=a64&stage=true":VShell|media
-"http://192.253.225.168:8443/?h=192.253.225.168&p=8443&t=ws&a=l32&stage=true":VShell|media
-"http://192.253.225.168:8443/?h=192.253.225.168&p=8443&t=ws&a=l64&stage=true":VShell|media
-"http://192.253.225.168:8443/?h=192.253.225.168&p=8443&t=tcp&a=w32&stage=true":VShell|media
-"http://192.253.225.168:8443/?h=192.253.225.168&p=8443&t=tcp&a=w64&stage=true":VShell|media
-"http://192.253.225.168:8443/?h=192.253.225.168&p=8443&t=tcp&a=d64&stage=true":VShell|media
-"http://192.253.225.168:8443/?h=192.253.225.168&p=8443&t=tcp&a=m64&stage=true":VShell|media
-"http://192.253.225.168:8443/?h=192.253.225.168&p=8443&t=tcp&a=a32&stage=true":VShell|media
-"http://192.253.225.168:8443/?h=192.253.225.168&p=8443&t=tcp&a=a64&stage=true":VShell|media
-"http://192.253.225.168:8443/?h=192.253.225.168&p=8443&t=tcp&a=l32&stage=true":VShell|media
-"http://119.42.148.190:8080/?h=119.42.148.190&p=8080&t=ws&a=w32&stage=true":VShell|media
-"http://119.42.148.190:8080/?h=119.42.148.190&p=8080&t=ws&a=w64&stage=true":VShell|media
-"http://119.42.148.190:8080/?h=119.42.148.190&p=8080&t=ws&a=d64&stage=true":VShell|media
-"http://119.42.148.190:8080/?h=119.42.148.190&p=8080&t=ws&a=m64&stage=true":VShell|media
-"http://119.42.148.190:8080/?h=119.42.148.190&p=8080&t=ws&a=a32&stage=true":VShell|media
-"http://119.42.148.190:8080/?h=119.42.148.190&p=8080&t=ws&a=a64&stage=true":VShell|media
-"http://119.42.148.190:8080/?h=119.42.148.190&p=8080&t=ws&a=l32&stage=true":VShell|media
-"http://119.42.148.190:8080/?h=119.42.148.190&p=8080&t=ws&a=l64&stage=true":VShell|media
-"http://119.42.148.190:8080/?h=119.42.148.190&p=8080&t=tcp&a=w32&stage=true":VShell|media
-"http://119.42.148.190:8080/?h=119.42.148.190&p=8080&t=tcp&a=w64&stage=true":VShell|media
-"http://119.42.148.190:8080/?h=119.42.148.190&p=8080&t=tcp&a=d64&stage=true":VShell|media
-"http://119.42.148.190:8080/?h=119.42.148.190&p=8080&t=tcp&a=m64&stage=true":VShell|media
-"http://119.42.148.190:8080/?h=119.42.148.190&p=8080&t=tcp&a=a32&stage=true":VShell|media
-"http://119.42.148.190:8080/?h=119.42.148.190&p=8080&t=tcp&a=a64&stage=true":VShell|media
-"http://119.42.148.190:8080/?h=119.42.148.190&p=8080&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.82:80/?h=182.16.98.82&p=80&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.82:80/?h=182.16.98.82&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.82:80/?h=182.16.98.82&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.82:80/?h=182.16.98.82&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.82:80/?h=182.16.98.82&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.82:80/?h=182.16.98.82&p=80&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.82:80/?h=182.16.98.82&p=80&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.82:80/?h=182.16.98.82&p=80&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.82:80/?h=182.16.98.82&p=80&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.82:80/?h=182.16.98.82&p=80&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.82:80/?h=182.16.98.82&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.82:80/?h=182.16.98.82&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.82:80/?h=182.16.98.82&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.82:80/?h=182.16.98.82&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.82:80/?h=182.16.98.82&p=80&t=tcp&a=l32&stage=true":VShell|media
-"http://124.222.75.144:8079/?h=124.222.75.144&p=8079&t=ws&a=w32&stage=true":VShell|media
-"http://124.222.75.144:8079/?h=124.222.75.144&p=8079&t=ws&a=w64&stage=true":VShell|media
-"http://124.222.75.144:8079/?h=124.222.75.144&p=8079&t=ws&a=d64&stage=true":VShell|media
-"http://124.222.75.144:8079/?h=124.222.75.144&p=8079&t=ws&a=m64&stage=true":VShell|media
-"http://124.222.75.144:8079/?h=124.222.75.144&p=8079&t=ws&a=a32&stage=true":VShell|media
-"http://124.222.75.144:8079/?h=124.222.75.144&p=8079&t=ws&a=a64&stage=true":VShell|media
-"http://124.222.75.144:8079/?h=124.222.75.144&p=8079&t=ws&a=l32&stage=true":VShell|media
-"http://124.222.75.144:8079/?h=124.222.75.144&p=8079&t=ws&a=l64&stage=true":VShell|media
-"http://124.222.75.144:8079/?h=124.222.75.144&p=8079&t=tcp&a=w32&stage=true":VShell|media
-"http://124.222.75.144:8079/?h=124.222.75.144&p=8079&t=tcp&a=w64&stage=true":VShell|media
-"http://124.222.75.144:8079/?h=124.222.75.144&p=8079&t=tcp&a=d64&stage=true":VShell|media
-"http://124.222.75.144:8079/?h=124.222.75.144&p=8079&t=tcp&a=m64&stage=true":VShell|media
-"http://124.222.75.144:8079/?h=124.222.75.144&p=8079&t=tcp&a=a32&stage=true":VShell|media
-"http://124.222.75.144:8079/?h=124.222.75.144&p=8079&t=tcp&a=a64&stage=true":VShell|media
-"http://124.222.75.144:8079/?h=124.222.75.144&p=8079&t=tcp&a=l32&stage=true":VShell|media
-"http://47.119.113.5:10005/?h=47.119.113.5&p=10005&t=ws&a=w32&stage=true":VShell|media
-"http://47.119.113.5:10005/?h=47.119.113.5&p=10005&t=ws&a=w64&stage=true":VShell|media
-"http://47.119.113.5:10005/?h=47.119.113.5&p=10005&t=ws&a=d64&stage=true":VShell|media
-"http://47.119.113.5:10005/?h=47.119.113.5&p=10005&t=ws&a=m64&stage=true":VShell|media
-"http://47.119.113.5:10005/?h=47.119.113.5&p=10005&t=ws&a=a32&stage=true":VShell|media
-"http://47.119.113.5:10005/?h=47.119.113.5&p=10005&t=ws&a=a64&stage=true":VShell|media
-"http://47.119.113.5:10005/?h=47.119.113.5&p=10005&t=ws&a=l32&stage=true":VShell|media
-"http://47.119.113.5:10005/?h=47.119.113.5&p=10005&t=ws&a=l64&stage=true":VShell|media
-"http://47.119.113.5:10005/?h=47.119.113.5&p=10005&t=tcp&a=w32&stage=true":VShell|media
-"http://47.119.113.5:10005/?h=47.119.113.5&p=10005&t=tcp&a=w64&stage=true":VShell|media
-"http://47.119.113.5:10005/?h=47.119.113.5&p=10005&t=tcp&a=d64&stage=true":VShell|media
-"http://47.119.113.5:10005/?h=47.119.113.5&p=10005&t=tcp&a=m64&stage=true":VShell|media
-"http://47.119.113.5:10005/?h=47.119.113.5&p=10005&t=tcp&a=a32&stage=true":VShell|media
-"http://47.119.113.5:10005/?h=47.119.113.5&p=10005&t=tcp&a=a64&stage=true":VShell|media
-"http://47.119.113.5:10005/?h=47.119.113.5&p=10005&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.83:8080/?h=182.16.98.83&p=8080&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.83:8080/?h=182.16.98.83&p=8080&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.83:8080/?h=182.16.98.83&p=8080&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.83:8080/?h=182.16.98.83&p=8080&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.83:8080/?h=182.16.98.83&p=8080&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.83:8080/?h=182.16.98.83&p=8080&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.83:8080/?h=182.16.98.83&p=8080&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.83:8080/?h=182.16.98.83&p=8080&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.83:8080/?h=182.16.98.83&p=8080&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.83:8080/?h=182.16.98.83&p=8080&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.83:8080/?h=182.16.98.83&p=8080&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.83:8080/?h=182.16.98.83&p=8080&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.83:8080/?h=182.16.98.83&p=8080&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.83:8080/?h=182.16.98.83&p=8080&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.83:8080/?h=182.16.98.83&p=8080&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.87:80/?h=182.16.98.87&p=80&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.90:80/?h=182.16.98.90&p=80&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.91:8080/?h=182.16.98.91&p=8080&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.93:8080/?h=182.16.98.93&p=8080&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.92:8080/?h=182.16.98.92&p=8080&t=tcp&a=l32&stage=true":VShell|media
-"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=ws&a=w32&stage=true":VShell|media
-"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=ws&a=w64&stage=true":VShell|media
-"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=ws&a=d64&stage=true":VShell|media
-"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=ws&a=m64&stage=true":VShell|media
-"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=ws&a=a32&stage=true":VShell|media
-"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=ws&a=a64&stage=true":VShell|media
-"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=ws&a=l32&stage=true":VShell|media
-"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=ws&a=l64&stage=true":VShell|media
-"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=tcp&a=w32&stage=true":VShell|media
-"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=tcp&a=w64&stage=true":VShell|media
-"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=tcp&a=d64&stage=true":VShell|media
-"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=tcp&a=m64&stage=true":VShell|media
-"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=tcp&a=a32&stage=true":VShell|media
-"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=tcp&a=a64&stage=true":VShell|media
-"http://102.204.223.218:33061/?h=102.204.223.218&p=33061&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.82:8080/?h=182.16.98.82&p=8080&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.87:8080/?h=182.16.98.87&p=8080&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.93:80/?h=182.16.98.93&p=80&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.92:80/?h=182.16.98.92&p=80&t=tcp&a=l32&stage=true":VShell|media
-"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=ws&a=w32&stage=true":VShell|media
-"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=ws&a=w64&stage=true":VShell|media
-"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=ws&a=d64&stage=true":VShell|media
-"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=ws&a=m64&stage=true":VShell|media
-"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=ws&a=a32&stage=true":VShell|media
-"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=ws&a=a64&stage=true":VShell|media
-"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=ws&a=l64&stage=true":VShell|media
-"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=ws&a=l32&stage=true":VShell|media
-"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=tcp&a=w32&stage=true":VShell|media
-"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=tcp&a=w64&stage=true":VShell|media
-"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=tcp&a=d64&stage=true":VShell|media
-"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=tcp&a=m64&stage=true":VShell|media
-"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=tcp&a=a32&stage=true":VShell|media
-"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=tcp&a=a64&stage=true":VShell|media
-"http://139.9.143.101:7711/?h=139.9.143.101&p=7711&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.85:8080/?h=182.16.98.85&p=8080&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.84:8080/?h=182.16.98.84&p=8080&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.86:80/?h=182.16.98.86&p=80&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.88:8080/?h=182.16.98.88&p=8080&t=tcp&a=l32&stage=true":VShell|media
-"http://175.27.227.221:58888/static/js/language.js":VShell|media
-"http://175.27.227.221:58888/static/js/bootstrap.min.js":VShell|media
-"http://175.27.227.221:58888/static/js/jquery-3.4.1.min.js":VShell|media
-"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=d64&stage=true":VShell|media
-"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=m64&stage=true":VShell|media
-"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=a32&stage=true":VShell|media
-"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=a64&stage=true":VShell|media
-"http://182.16.98.85:80/?h=182.16.98.85&p=80&t=tcp&a=l32&stage=true":VShell|media
-"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=ws&a=w32&stage=true":VShell|media
-"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=ws&a=w64&stage=true":VShell|media
-"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=ws&a=d64&stage=true":VShell|media
-"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=ws&a=m64&stage=true":VShell|media
-"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=ws&a=a32&stage=true":VShell|media
-"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=ws&a=a64&stage=true":VShell|media
-"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=ws&a=l32&stage=true":VShell|media
-"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=ws&a=l64&stage=true":VShell|media
-"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=tcp&a=w32&stage=true":VShell|media
-"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=tcp&a=w64&stage=true":VShell|media
-"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=tcp&a=d64&stage=true":VShell|media
-"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=tcp&a=m64&stage=true":VShell|media
-"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=tcp&a=a32&stage=true":VShell|media
-"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=tcp&a=a64&stage=true":VShell|media
-"http://60.205.123.96:47001/?h=60.205.123.96&p=47001&t=tcp&a=l32&stage=true":VShell|media
-"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=ws&a=w32&stage=true":VShell|media
-"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=ws&a=w64&stage=true":VShell|media
-"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=ws&a=m64&stage=true":VShell|media
-"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=ws&a=d64&stage=true":VShell|media
-"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=ws&a=a32&stage=true":VShell|media
-"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=ws&a=a64&stage=true":VShell|media
-"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=ws&a=l32&stage=true":VShell|media
-"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=ws&a=l64&stage=true":VShell|media
-"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=tcp&a=w32&stage=true":VShell|media
-"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=tcp&a=w64&stage=true":VShell|media
-"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=tcp&a=d64&stage=true":VShell|media
-"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=tcp&a=m64&stage=true":VShell|media
-"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=tcp&a=a32&stage=true":VShell|media
-"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=tcp&a=a64&stage=true":VShell|media
-"http://49.233.199.138:18082/?h=49.233.199.138&p=18082&t=tcp&a=l32&stage=true":VShell|media
-"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=ws&a=w32&stage=true":VShell|media
-"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=ws&a=w64&stage=true":VShell|media
-"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=ws&a=d64&stage=true":VShell|media
-"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=ws&a=m64&stage=true":VShell|media
-"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=ws&a=a32&stage=true":VShell|media
-"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=ws&a=a64&stage=true":VShell|media
-"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=ws&a=l32&stage=true":VShell|media
-"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=ws&a=l64&stage=true":VShell|media
-"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=tcp&a=w32&stage=true":VShell|media
-"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=tcp&a=w64&stage=true":VShell|media
-"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=tcp&a=d64&stage=true":VShell|media
-"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=tcp&a=m64&stage=true":VShell|media
-"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=tcp&a=a64&stage=true":VShell|media
-"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=tcp&a=a32&stage=true":VShell|media
-"http://8.130.87.217:6379/?h=8.130.87.217&p=6379&t=tcp&a=l32&stage=true":VShell|media
-"http://182.16.98.88:80/?h=182.16.98.88&p=80&t=ws&a=w32&stage=true":VShell|media
-"http://182.16.98.88:80/?h=182.16.98.88&p=80&t=ws&a=w64&stage=true":VShell|media
-"http://182.16.98.88:80/?h=182.16.98.88&p=80&t=ws&a=d64&stage=true":VShell|media
-"http://182.16.98.88:80/?h=182.16.98.88&p=80&t=ws&a=m64&stage=true":VShell|media
-"http://182.16.98.88:80/?h=182.16.98.88&p=80&t=ws&a=a32&stage=true":VShell|media
-"http://182.16.98.88:80/?h=182.16.98.88&p=80&t=ws&a=a64&stage=true":VShell|media
-"http://182.16.98.88:80/?h=182.16.98.88&p=80&t=ws&a=l32&stage=true":VShell|media
-"http://182.16.98.88:80/?h=182.16.98.88&p=80&t=ws&a=l64&stage=true":VShell|media
-"http://182.16.98.88:80/?h=182.16.98.88&p=80&t=tcp&a=w32&stage=true":VShell|media
-"http://182.16.98.88:80/?h=182.16.98.88&p=80&t=tcp&a=w64&stage=true":VShell|media
-"http://182.16.98.88:80/?h=182.16.98.88&p=80&t=tcp&a=d64&stage=true":VShell|media
-"https://m.ultrabet948.com/":Unknown malware|media
-"https://privatel11ayer.com/eot/":HijackLoader|media
-"https://pakcop.org/download/fetch/list1/22751/view/0c92310a-d9ae-4fea-8906-8b8760c9a596":BadNews|media
-"https://pksecure.org/download/fetch/list1/27322/view/ddf1d0a0-8508-492b-a8d7-ab7f0cb1be86":BadNews|media
+"https://featherswallet.net/download/files/releases/win-installer/feather-2.8.1-win.zip":Unknown malware|media
+"https://featherswallet.net/download/files/releases/linux/feather-2.8.1.AppImage":Unknown malware|media
+"https://featherswallet.net/download/files/releases/linux/feather-2.8.1-linux.zip":Unknown malware|media
+"https://featherswallet.net/download/files/releases/mac/Feather.app.zip":Unknown malware|media
+"https://featherswallet.net/download/files/releases/linux/feather-2.8.1-a.AppImage":Unknown malware|media
+"https://chromitedun.info/token/token-state":SmartApeSG|media
+"https://chromitedun.info/token/route-bundle.js":SmartApeSG|media
+"http://154.94.232.212:9999/l1_bililive_libcef_Dll1.dll":Cobalt Strike|media
+"http://119.42.148.190:2333/?h=119.42.148.190&p=2333&t=tcp&a=a32&stage=true":VShell|media
+"http://182.16.98.88/?h=182.16.98.88&p=80&t=ws&a=m64&stage=true":VShell|media
+"http://182.16.98.89/?h=182.16.98.89&p=80&t=ws&a=a64&stage=true":VShell|media
+"http://38.175.192.57:8080/?h=38.175.192.57&p=8080&t=tcp&a=d64&stage=true":VShell|media
+"http://119.42.148.186:21/?h=119.42.148.186&p=21&t=ws&a=d64&stage=true":VShell|media
+"http://182.16.98.89:21/?h=182.16.98.89&p=21&t=ws&a=a64&stage=true":VShell|media
+"https://raw.githubusercontent.com/KENNEDY7774/KENNEDY7774.github.io/refs/heads/main/_includes/App_pictoradiogram.zip":SmartLoader|media
+"http://80.66.66.133":Unknown malware|media
+"https://elpibe.com.pe/":Unknown malware|media
+"https://lp.pixlclinic.com/":Unknown malware|media
+"https://kkhf7a.s.gy/b5b0cb4cae71351b":OtterCandy|media
 "https://techmomentum.org/SqX55Z32TtCh/oA3gW185qmtI.php":BadNews|media
 "https://secscience.org/sXwc0Gznwd3F/C3gwzSFOY0YX.php":BadNews|media
 "https://graypark.org/sXwc0Gznwd3F/C3gwzSFOY0YX.php":BadNews|media
-"https://kkhf7a.s.gy/b5b0cb4cae71351b":OtterCandy|media
-"https://m.trendbet425.com/":Unknown malware|media
-"https://www.careforcrashvictims.com/":Unknown malware|media
-"http://62.60.226.31:235/logic.sh":Unknown malware|media
-"http://62.60.226.140/amka/file.exe":Amadey|media
-"https://millionbullion.com/":Unknown malware|media
-"https://kedai-tinted.com/":Unknown malware|media
-"https://aadlogin.instaloji.com/":Unknown malware|media
-"https://aadlogin.cz-podzone.com/":Unknown malware|media
-"https://aadlogin.buysteroidspro.com/":Unknown malware|media
-"https://lovelybake.googlecloudservices.com/":Unknown malware|media
-"https://handypay.app/api/252/stat":Unknown Stealer|media
-"https://handypay.app/api/252/stop":Unknown Stealer|media
-"https://handypay.app/api/252/taps":Unknown Stealer|media
-"https://handypay.app/api/252/ping":Unknown Stealer|media
-"https://handypay.app/api/252/tap":Unknown Stealer|media
+"https://pakcop.org/download/fetch/list1/22751/view/0c92310a-d9ae-4fea-8906-8b8760c9a596":BadNews|media
+"https://pksecure.org/download/fetch/list1/27322/view/ddf1d0a0-8508-492b-a8d7-ab7f0cb1be86":BadNews|media
+"https://privatel11ayer.com/eot/":HijackLoader|media
+"https://m.ultrabet948.com/":Unknown malware|media
 "https://tools.bombay.st/3CkWAFCFpXmAiQoe1POX.png":IClickFix|media
-"http://bbos.1337.cx:8080/bin/x86_64":Unknown malware|media
 "https://ttctsslre20.cc/assets/vendor.min.js":IClickFix|media
-"http://z9zzecrcg2h.kimi-legacy-cursor.com:83/":xmrig|media
-"http://z9zzecrcg2h.soundcloud-cadbury-node.com:83/":xmrig|media
-"http://z9zzecrcg2h.dove-falkon-bootstrap.com:83/":xmrig|media
-"http://z9zzecrcg2h.byd-writer-cargo.com:83/":xmrig|media
-"http://z9zzecrcg2h.joe-statusbar-opnsense.com:83/Resource_GIP.bin":xmrig|media
-"http://z9zzecrcg2h.joe-statusbar-opnsense.com:83/md5_GIP.txt":xmrig|media
-"http://www.google.com.backend-beta.com:85/":xmrig|media
+"https://wspmyg.sbs/api/plugins/pull/":Unknown RAT|media
+"http://182.123.211.138:39807/i":Mozi|media
+"http://153.117.50.15:46913/Mozi.m":Mozi|media
+"http://130.12.209.132:36012/bin.sh":Mirai|media
+"http://42.86.113.222:46399/i":Mirai|media
+"http://115.57.228.95:32881/i":Mozi|media
+"http://176.74.88.43:43882/i":Mozi|media
+"http://119.73.7.107:46822/Mozi.m":Mozi|media
+"http://182.112.28.136:43166/bin.sh":Mozi|media
+"http://42.231.93.56:52164/i":Mozi|media
+"http://42.4.118.112:34555/i":Mirai|media
+"http://27.15.130.107:45547/i":Mirai|media
+"http://130.12.209.132:36012/i":Mirai|media
+"http://39.90.150.80:46693/i":Mozi|media
+"http://42.238.134.55:45841/i":Mozi|media
+"http://95.137.253.64:54054/i":Mirai|media
+"http://200.115.102.246:48810/i":Mirai|media
+"http://112.232.29.116:34181/i":Mozi|media
+"http://196.190.69.149:45359/i":Mirai|media
+"https://api.apifallback.workers.dev/m/license-20261130102932-6463":Unknown malware|media
+"http://sock-server.132546.xyz/nezha/v2.1.0":Unknown malware|media
+"http://177.22.88.133:8080/.x/pax.txt":Unknown malware|media
+"https://yandexes.top/dispatch":Unknown malware|media
+"http://182.117.90.62:38930/bin.sh":Mozi|media
+"http://175.107.3.191:50199/Mozi.m":Mozi|media
+"http://182.117.90.62:38930/i":Mozi|media
+"http://158.255.83.64:40062/Mozi.a":Mirai|media
+"http://210.208.111.100:38748/i":Mirai|media
+"https://yavrenqoltima.website/":WARDENStealer|media
+"https://xavqornelitra.website/":WARDENStealer|media
+"https://steamcommunity.com/profiles/76561198612847216/gate":Vidar|media
+"https://telegram.me/eg0ttt/gate":Vidar|media
+"https://steamcommunity.com/profiles/76561198617303455/gate":Vidar|media
+"https://telegram.me/scat33s/gate":Vidar|media
+"https://f8eeb86d.adobe-update-7or.pages.dev/":Unknown malware|media
+"https://f8eeb86d.adobe-update-7or.pages.dev/Adobe_installation.exe":Unknown malware|media
+"https://adobe-update-7or.pages.dev/":Unknown malware|media
+"http://aa.hostasa.org/config.rar":XOR DDoS|media
+"http://102.33.8.81:36110/Mozi.7":Mozi|media
+"http://222.141.38.218:35748/i":Mozi|media
+"https://cremolvix.website/":WARDENStealer|media
+"https://dulmeraxis.website/":WARDENStealer|media
+"https://0512yodprokla.com/":WARDENStealer|media
+"https://prokla0512yod.com/":WARDENStealer|media
+"https://zavqenoltrixa.website/":WARDENStealer|media
+"https://zornavexqitum.website/":WARDENStealer|media
+"http://223.123.34.201:45773/Mozi.a":Mozi|media
+"http://92.205.104.245:8080/cats.sh":Unknown malware|media
+"http://92.205.104.245:8080/$BOT":Unknown malware|media
+"https://hypesquad.sbs/":Unknown RAT|media
+"https://wspmyg.sbs/":Unknown RAT|media
+"https://goxlr.live/download":SalatStealer|media
+"https://goxlr.live/downloads/goxlr-utility-1-2-4.zip":SalatStealer|media
+"https://goxlr.live/downloads/goxlr-utility-1.2.4.exe":SalatStealer|media
+"https://cheatscan.club/xyzallahuakbar1337.exe":SalatStealer|media
+"https://cafebabe.cc/":SalatStealer|media
 "https://gskill.cfd/G.SKILL-Trident-Z-Lighting-Control-v1.00.31.zip":HijackLoader|media
 "https://gskill.cfd/G.SKILL-Trident-Z-Lighting-Control-v1.00.35.zip":HijackLoader|media
 "https://gskill.cfd/G.SKILL-Trident-Z-Lighting-Control-v1.00.37.zip":HijackLoader|media
 "https://gskill.cfd/G.SKILL-Trident-Z-Lighting-Control-v1.00.38.zip":HijackLoader|media
 "https://gskill.cfd/G.SKILL_RIPJAWSKeyboard_KM570_RGB_Setup_V2.01.zip":HijackLoader|media
-"https://cafebabe.cc/":SalatStealer|media
-"https://goxlr.live/download":SalatStealer|media
-"https://goxlr.live/downloads/goxlr-utility-1-2-4.zip":SalatStealer|media
-"https://goxlr.live/downloads/goxlr-utility-1.2.4.exe":SalatStealer|media
-"https://cheatscan.club/xyzallahuakbar1337.exe":SalatStealer|media
-"https://hypesquad.sbs/":Unknown RAT|media
-"https://wspmyg.sbs/":Unknown RAT|media
-"http://beautck.click:8291/articles":Remus|media
-"http://tfoyses.shop:3452/accounts":Remus|media
-"https://rest-world.rest/":WARDENStealer|media
-"http://92.205.104.245:8080/$BOT":Unknown malware|media
-"http://92.205.104.245:8080/cats.sh":Unknown malware|media
-"https://morelstorage.com/":WARDENStealer|media
-"http://175.167.166.251:51670/i":Mirai|media
-"http://223.123.34.201:45773/Mozi.a":Mozi|media
-"http://139.155.157.79:1443/signin":Cobalt Strike|media
-"https://0212proklyod.com/":WARDENStealer|media
-"https://proklyod0212.com/":WARDENStealer|media
-"http://153.117.13.78:41751/Mozi.m":Mozi|media
-"https://azzvidz.com/":IClickFix|media
-"https://boogienaipe.com.br/":IClickFix|media
-"https://coingape.com/price-predictions/":IClickFix|media
-"https://famographywiki.co.in/":IClickFix|media
-"https://hikmamedical.com/":IClickFix|media
-"https://lianagomes.com.br/":IClickFix|media
-"https://plexique.de/":IClickFix|media
-"https://radioamistadaucayacu.com/":IClickFix|media
-"https://smalsparet.com/":IClickFix|media
-"https://tierraunder.com.ar/abrazo-simbolico-al-zivals-zivals-no-se-expropia/":IClickFix|media
-"https://travelpackage.in.net/":IClickFix|media
-"https://www.ataelectric.in/":IClickFix|media
-"https://www.canalitapevi.com.br/":IClickFix|media
-"https://www.freenaukarialert.in/":IClickFix|media
-"https://personalloanshub.com/":IClickFix|media
-"http://153.117.69.10:56140/Mozi.a":Mozi|media
-"http://112.254.108.225:40192/bin.sh":Mozi|media
-"http://62.212.36.9:58772/i":Mirai|media
-"http://103.82.255.119:37720/Mozi.a":Mozi|media
-"http://112.254.108.225:40192/i":Mozi|media
-"http://60.3.133.135:37129/i":Mirai|media
-"https://captchasecuritypro.com/":WARDENStealer|media
-"https://axerumonvila.website/":WARDENStealer|media
-"http://123.189.92.157:47607/bin.sh":Mirai|media
-"http://5.26.131.236:33352/bin.sh":Mirai|media
-"http://112.255.221.118:41501/i":Mozi|media
-"http://123.4.249.109:50383/Mozi.m":Mozi|media
-"http://45.168.132.19:39705/i":Mirai|media
-"http://123.189.92.157:47607/i":Mirai|media
-"http://5.26.131.236:33352/i":Mirai|media
-"http://121.31.97.235:44186/i":Mirai|media
-"https://clomvexarintola.website/":WARDENStealer|media
-"https://crovexlantiqum.website/":WARDENStealer|media
-"http://153.117.37.215:46132/Mozi.a":Mozi|media
-"https://whispragency.com/cnokulg/nlcayps/knarics/SNAKEKMK.ps1":VIP Keylogger|media
-"http://172.245.209.249/httpswww.shuili.ac.ukcoursesbusiness-and-managementmsc-international-business-managementfull-time2090":Remcos|media
-"http://209.54.101.167/httpswww.shuioi.ac.ukcoursesbusiness-and-managementmsc-international-business-managementfull-time2029":Remcos|media
-"http://125.41.0.92:38966/i":Mozi|media
-"http://196.189.104.106:51943/bin.sh":Mirai|media
-"http://172.168.181.150:33355/Mozi.a":Mozi|media
-"http://187.45.95.254:48341/i":Mirai|media
-"http://100.20.3.104:44613/Mozi.m":Mozi|media
-"http://223.123.34.132:34629/Mozi.m":Mozi|media
-"http://163.142.86.122:52695/bin.sh":Mirai|media
-"http://122.100.129.245:52953/i":Mirai|media
-"http://196.189.104.106:51943/i":Mirai|media
-"http://82.39.155.169/armv7l":Mirai|media
+"http://www.google.com.backend-beta.com:85/":xmrig|media
+"http://z9zzecrcg2h.joe-statusbar-opnsense.com:83/Resource_GIP.bin":xmrig|media
+"http://z9zzecrcg2h.joe-statusbar-opnsense.com:83/md5_GIP.txt":xmrig|media
+"http://z9zzecrcg2h.kimi-legacy-cursor.com:83/":xmrig|media
+"http://z9zzecrcg2h.soundcloud-cadbury-node.com:83/":xmrig|media
+"http://z9zzecrcg2h.dove-falkon-bootstrap.com:83/":xmrig|media
+"http://z9zzecrcg2h.byd-writer-cargo.com:83/":xmrig|media
+"http://112.248.189.139:42170/Mozi.a":Mozi|media
+"http://179.49.213.85:41747/i":Mirai|media
+"http://202.70.139.141:53071/Mozi.m":Mozi|media
+"http://125.41.7.38:56426/i":Mozi|media
+"http://182.117.69.141:43195/bin.sh":Mozi|media
+"http://39.72.83.91:49621/bin.sh":Mirai|media
+"http://27.44.145.99:42447/i":Mirai|media
+"http://77.239.124.167:80/bins/bins.x86":Mirai|media
+"http://103.190.23.91:58163/bin.sh":Mozi|media
+"http://182.117.69.141:43195/i":Mozi|media
+"http://39.72.83.91:49621/i":Mirai|media
+"http://103.190.23.91:58163/i":Mozi|media
+"http://119.157.79.180:59632/Mozi.m":Mozi|media
+"http://66.205.236.147:42536/Mozi.a":Mozi|media
+"https://cazar.cc/sal/":SalatStealer|media
+"https://fsbrf.org/sal/":SalatStealer|media
 "https://whatisuplol.site/":Unknown Stealer|media
 "https://api.bestminecraftplayer.fun/":Unknown Stealer|media
 "https://api.bestminecraftplayer.fun/api/v1/":Unknown Stealer|media
-"https://cazar.cc/sal/":SalatStealer|media
-"https://fsbrf.org/sal/":SalatStealer|media
-"http://122.156.143.62:24684/.i":malware_download|media
-"http://113.255.193.78:43347/.i":malware_download|media
-"http://113.236.116.44:43802/.i":malware_download|media
-"http://123.15.75.26:35019/.i":malware_download|media
-"http://103.190.23.91:58163/.i":malware_download|media
-"http://103.190.23.91:58163/i":malware_download|media
-"http://123.190.225.66:37649/i":malware_download|media
-"http://123.190.225.66:37649/bin.sh":malware_download|media
-"http://113.228.241.182:59733/bin.sh":malware_download|media
-"http://196.190.229.115:44426/bin.sh":malware_download|media
-"http://95.137.212.8:52931/i":malware_download|media
-"http://113.236.116.44:43802/i":malware_download|media
-"http://105.224.80.81:46051/i":malware_download|media
-"http://221.15.200.162:36307/bin.sh":malware_download|media
-"http://103.190.23.91:58163/bin.sh":malware_download|media
-"http://182.116.112.188:37495/i":malware_download|media
-"http://113.236.116.44:43802/bin.sh":malware_download|media
-"https://raw.githubusercontent.com/gamalahmed3265/Prisma-PostgresQL-Node.js-Express/refs/heads/main/prisma/migrations/20240722182404_init/public/fonts/fa-solid-700.ttf":malware_download|media
-"http://113.255.193.78:43347/i":malware_download|media
-"https://raw.githubusercontent.com/Ali1Kh/Furniro-ITI/refs/heads/main/assets/img/product/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/QaziQaiser/seo-web-project/refs/heads/main/assets/images/projects/public/fonts/fa-solid-700.ttf":malware_download|media
-"http://123.15.75.26:35019/i":malware_download|media
-"https://raw.githubusercontent.com/YoussefAboElkhir19/FoodScope/refs/heads/main/css/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/jgwerner/r-1/refs/heads/master/bus-dashboard/metrotransit-data/rds/public/fonts/fa-solid-700.ttf":malware_download|media
-"http://183.7.149.115:47168/.i":malware_download|media
-"http://42.178.23.34:55093/i":malware_download|media
-"http://182.116.114.147:40267/i":malware_download|media
-"https://raw.githubusercontent.com/jgwerner/cc-agents/refs/heads/main/cc-agents/dev/public/fonts/fa-solid-700.ttf":malware_download|media
-"http://182.120.36.167:59313/.i":malware_download|media
-"http://196.189.130.28:47217/i":malware_download|media
-"https://raw.githubusercontent.com/PereraMadhushani/Educational-Quiz-App/refs/heads/main/android/app/src/main/kotlin/com/example/science_quiz_master/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/withrifat/htmlCSS-Assainment2/refs/heads/main/images/public/fonts/fa-solid-700.ttf":malware_download|media
-"http://115.51.124.187:49334/.i":malware_download|media
-"https://raw.githubusercontent.com/YoussefAboElkhir19/final-flutter-app/refs/heads/main/android/app/src/main/kotlin/com/example/flutter_application_1_new/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/jgwerner/documentation/refs/heads/main/api-reference/endpoint/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/withrifat/Travel-Site-3/refs/heads/main/src/css/image/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/Shumaim-Naseer-Kiyani/My-Site/refs/heads/main/CSS/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/mamoriya/hrms/refs/heads/main/HRMS_Application/Controllers/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/kartik761/Assignments/refs/heads/main/A1/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/jjeett0007/alx-zero_day/refs/heads/main/0x03-git/bash/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/jjeett0007/zero_day/refs/heads/master/0x00-vagrant/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/YoussefAboElkhir19/nti-fullstack-php/refs/heads/main/students/pages/auth/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/navaneetsharma22/Random_Password_Generator/refs/heads/main/jsProject2/image/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/withrifat/Capture-moments/refs/heads/main/img/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/pseudosanctions/Finals_Siangco/refs/heads/main/js/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/gamalahmed3265/mvvm/refs/heads/main/android/app/src/main/kotlin/com/example/rmvvm/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/jgwerner/traefik/refs/heads/master/config/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/gamalahmed3265/Moive/refs/heads/main/android/app/src/main/kotlin/com/example/ecommarce/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/withrifat/Agrios-Agriculture-project-3/refs/heads/main/images/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/mamoriya/Ecommerce-Website/refs/heads/main/images/about/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/jgwerner/r-mran/refs/heads/main/bus-dashboard/metrotransit-data/rds/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/jgwerner/course-page-test/refs/heads/main/assets/media/icons/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/withrifat/NginxDocker/refs/heads/main/nginx/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/withrifat/ph-b12-assignment-01/refs/heads/main/Assets/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/jgwerner/starter-book/refs/heads/master/assets/images/icon-pack/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/navaneetsharma22/Weather_Application/refs/heads/main/image/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/withrifat/Assainment01hp/refs/heads/main/images/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/cynos28/calculatorPro/refs/heads/master/app/src/androidTest/java/com/example/calcupro/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/mamoriya/shopmatebackend/refs/heads/main/Controllers/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/Shumaim-Naseer-Kiyani/blog_site/refs/heads/main/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/cynos28/docs/refs/heads/main/api-reference/endpoint/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/jgwerner/mintlify-docs/refs/heads/main/api-reference/endpoint/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/navaneetsharma22/my_Portfolio/refs/heads/main/projects/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/Simplysekinah/piggy-project/refs/heads/main/CSS/public/fonts/fa-solid-700.ttf":malware_download|media
-"http://182.116.112.188:37495/bin.sh":malware_download|media
-"http://61.52.157.106:60976/i":malware_download|media
-"http://122.156.143.62:24684/i":malware_download|media
-"http://222.141.103.68:43967/i":malware_download|media
-"http://27.215.139.50:40867/i":malware_download|media
-"http://115.51.124.187:49334/i":malware_download|media
-"http://196.190.1.39:60963/Mozi.a":malware_download|media
-"http://27.215.139.50:40867/bin.sh":malware_download|media
-"http://182.120.36.167:59313/i":malware_download|media
-"http://182.116.112.18:42531/.i":malware_download|media
-"http://105.184.114.199:49513/.i":malware_download|media
-"http://109.236.44.241:56968/.i":malware_download|media
-"http://123.5.153.55:39609/bin.sh":malware_download|media
-"http://183.7.149.115:47168/i":malware_download|media
-"http://79.53.178.246:36303/i":malware_download|media
-"https://raw.githubusercontent.com/lokeke/CalorieCountdownAppforAndroidBrown/refs/heads/master/app/src/androidTest/java/ese/com/caloriecountdownappforandroidbrown/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/sama-samer/sales-forecasting-and-optimization_depi-Project/refs/heads/main/store-sales-time-series-forecasting/sales-forecasting-and-optimization_depi-Project/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://github.com/bjono6226/Faceit/releases/download/main/Faceit.exe":malware_download|media
-"https://raw.githubusercontent.com/cynos28/docs/refs/heads/main/api-reference/endpoint/public/fonts/fa-solid-600.ttf":malware_download|media
-"https://raw.githubusercontent.com/jjeett0007/alx-low_level_programming/refs/heads/main/0x00-hello_world/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/SasinduYomal/Simple-Travel-Application/refs/heads/master/android/app/src/main/kotlin/com/example/traveling_app/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/samshawon10/C-Programming/refs/heads/main/Array_Problem/public/fonts/fa-solid-700.ttf":malware_download|media
-"http://182.120.36.167:59313/bin.sh":malware_download|media
-"http://27.204.195.215:34298/bin.sh":malware_download|media
-"http://105.184.114.199:49513/i":malware_download|media
-"https://raw.githubusercontent.com/AbdelmoulaElAmrani/codeup-web-exercises/refs/heads/master/extra%20exercises/css/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/K-M-9/Movie-App/refs/heads/main/android/app/src/main/kotlin/com/example/flutter_project/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/jjeett0007/xmrig-docker/refs/heads/main/log/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/DarshiVinushika/SampleRepo/refs/heads/main/NewSample/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/CASDev10/oonique_admin/refs/heads/master/lib/modules/main/screens/banners/cubit/add_update_banner_cubit/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/IRANZI/SpringBoot-BankApp/refs/heads/main/src/main/java/bank/restapi/spring/bankApp/config/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/samshawon10/Smart-Earthquake-Electronics-Project/refs/heads/main/assets/audio/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/jjeett0007/alx-system_engineering-devops/refs/heads/main/0x00-shell_basics/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/jjeett0007/alx-pre_course/refs/heads/main/0x01-git/bash/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/abdallah244/moien-delevery-review/refs/heads/main/docs/assets/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/Thuvarakan-Mahendran/java_project/refs/heads/main/out/production/javapronew/controller/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://195.178.110.200.sslip.io/c/":Unknown malware|media
+"https://195.178.110.200.sslip.io/c/Electron-loader.ps1":Unknown malware|media
+"https://195.178.110.200.sslip.io/c/ingest/":Unknown malware|media
+"https://195.178.110.200.sslip.io/c/out/":Unknown malware|media
+"https://195.178.110.200.sslip.io/c/task/":Unknown malware|media
+"https://195.178.110.200.sslip.io/c/shot/":Unknown malware|media
+"https://195.178.110.200.sslip.io/login":Unknown malware|media
+"https://raw.githubusercontent.com/hayan6969/NextJs-Practices/refs/heads/main/route-handlers-demo/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/kalkidanderso/directus/refs/heads/main/extensions/endpoints/test/index.js":malware_download|media
+"https://raw.githubusercontent.com/Amirshahzad422/Book-Reader-TTS-Admin/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/nomisrmugisa/qims/refs/heads/main/src/App.js":malware_download|media
+"https://raw.githubusercontent.com/mmdev94/webstacks-marketing-sites/refs/heads/main/apps/frontend/websnacks/next.config.js":malware_download|media
+"https://raw.githubusercontent.com/ManojTarad65/wallet-ai-foundation/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/G3ntl3/nodexpay/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Ransom-ISAC-Org/LOCKSTAR/refs/heads/main/XCTDH%20Crypto%20Heist%20-%20Parts%201%20and%202/YaraRules":malware_download|media
+"https://raw.githubusercontent.com/monk-27/mukherjeeweb/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/ManojTarad65/BTU-setup/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/devesh-2004/Image-compressor/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/cencori/arcie/refs/heads/master/web/tailwind.config.cjs":malware_download|media
+"https://raw.githubusercontent.com/NovenGrid/Colosseum/refs/heads/main/ui/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/lewistheforum/eclip-landing/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Dixon282005/Cifrax/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Saddam2508/practice-typescript2/refs/heads/master/client/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/ManojTarad65/code-review-assistant/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/devesh-2004/placard/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/DogukanGun/NexAI/refs/heads/main/platform/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/sakkib443/bdcallingacademy-client/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/softvence-agency/softvence/refs/heads/main/packages/s3/eslint.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/ronykader/laravel-next-starter/refs/heads/main/next-frontend/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/C0kke/PG-INVENTARIO/refs/heads/main/backend/eslint.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/musetax/Amus-fe/refs/heads/main/tailwind.config.js":malware_download|media
+"https://raw.githubusercontent.com/bolaabanjo/gitstack/refs/heads/master/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/guidera-git/guidera-backend/refs/heads/master/src/routes/applications.js":malware_download|media
+"https://raw.githubusercontent.com/ManojTarad65/ev-charger-simulator/refs/heads/main/frontend/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Shamimreza82/ai-content-genarator/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/vinayytyagi/lineup/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Franklynstein/Prominess/refs/heads/main/fontawesome-free-6.7.1-web/js/conflict-detection.js":malware_download|media
+"https://raw.githubusercontent.com/Algorify-Labs/finupsbd-frontend/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/mobileteamz/Landhsoft-Frontend/refs/heads/main/tailwind.config.js":malware_download|media
+"https://raw.githubusercontent.com/saifGawdat/superiorAPI/refs/heads/main/apps/web/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/karthik-iyer/ASP_NET_CORE_Best_Practices/refs/heads/master/src/JurisTempus/wwwroot/client/main.js":malware_download|media
+"https://raw.githubusercontent.com/fazlyalahi01/tax-website/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/MUmerch641/safariWeb/refs/heads/main/script.js":malware_download|media
+"https://raw.githubusercontent.com/ManojTarad65/Figma-Project/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/kanchana404/Travel_app/refs/heads/main/next.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/dixre-products/School-Management-System/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Letalandroid/sociem-upao/refs/heads/main/astro.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/webdeveloper510/website_module/refs/heads/main/static/src/js/lane.js":malware_download|media
+"https://raw.githubusercontent.com/smartraysam/email_inbox/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/dsl2022/Liberia-Medical-Mission/refs/heads/main/src/App.js":malware_download|media
+"https://raw.githubusercontent.com/MUmerch641/PDF-Unloacker-app/refs/heads/main/frontend/App.js":malware_download|media
+"https://raw.githubusercontent.com/Nafiz-Al-Turabi/fabyoh-backend/refs/heads/main/index.js":malware_download|media
+"https://raw.githubusercontent.com/kanchana404/Zoom/refs/heads/main/next.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Nafiz-Al-Turabi/Marblestone-Backend/refs/heads/main/index.js":malware_download|media
+"https://raw.githubusercontent.com/MdTehseenKhan/algorithms/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/aHasnat1997/wabisabiart-monorepo/refs/heads/main/apps/storefront/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/aHasnat1997/Kanflow-Brand/refs/heads/main/apps/web/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/ukrocks007/accounting-ai/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Dhilsen18/notificaciones-rrhh/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/a-faqahmad/pinecone-langchain-gpt/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/ImTiaan/alerts/refs/heads/main/next.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/danieldare/news_hub_frontend/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/inanc-can/music-voting-app/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/DavieBik/aisle-marketing/refs/heads/master/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/mridha-rakib/mental-exchange/refs/heads/main/apps/api/eslint.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/RAHULTALWAR123/IPL_AUCTION/refs/heads/main/frontend/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/tahmid122/nextjs-blog/refs/heads/master/client/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/ajayditstek/Next-Js-Template/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Gharoro/gaming-app-backend/refs/heads/main/eslint.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/YEL-59/me/refs/heads/main/frontend/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/ManojTarad65/zod-Forms/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/shriramt124/Reware/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/ManojTarad65/Medical-/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/MrinmoyMondol/assement/refs/heads/main/assets/vendor/aos/aos.cjs.js":malware_download|media
+"https://raw.githubusercontent.com/softvence-agency/softvence/refs/heads/main/apps/s3-example/eslint.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/universeIt137/LMS_Server/refs/heads/main/src/routes/adminRoute.js":malware_download|media
+"https://raw.githubusercontent.com/mujeebahmad03/video-vesta/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/ManojTarad65/Intercepting-routes/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Saddam2508/practice-typescript/refs/heads/master/client/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/ManojTarad65/-TypeScript/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Rafijohari18/next-speed/refs/heads/main/next.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/ShayanZulfiqar/codeyy/refs/heads/master/src/App.js":malware_download|media
+"https://raw.githubusercontent.com/olsam100/backend-challenge/refs/heads/main/automated%20trading%20bot/eslint.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Mohammed-Zain-ul-Hassan/intellidocs/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Saiydur/StudentTracker/refs/heads/main/src/CSS/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Tomas-coder-dev/Power-Mas-Reto/refs/heads/main/gestion-beneficiarios-frontend/tailwind.config.cjs":malware_download|media
+"https://raw.githubusercontent.com/sahil-vanarse/Flask-Resume-Builder/refs/heads/main/static/js/conflict-detection.js":malware_download|media
+"https://raw.githubusercontent.com/radzhiv25/Astro/refs/heads/main/pms/tailwind.config.cjs":malware_download|media
+"https://raw.githubusercontent.com/upma-dev/StudyZen/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/aHasnat1997/Showcase-WabiSaviArt-Nest/refs/heads/main/eslint.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/MahorixTechnologies/Mahorix-web/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/infocodiste/SniperBot/refs/heads/master/snipe.js":malware_download|media
+"https://raw.githubusercontent.com/devlopersabbir/template/refs/heads/main/eslint.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Amirshahzad422/PulseChat/refs/heads/main/apps/dashboard/next.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/devgeektech/AidPlaybook/refs/heads/main/next.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/radzhiv25/Astro/refs/heads/main/fumbling-flare/tailwind.config.cjs":malware_download|media
+"https://raw.githubusercontent.com/aHasnat1997/monoripo_setup/refs/heads/main/apps/api/eslint.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/mdabutalebdev/one-mart/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/arealclimber/pnp-blog/refs/heads/main/tailwind.config.js":malware_download|media
+"https://raw.githubusercontent.com/shrishail356/w3chat.io/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/C0kke/PG-UNEXT/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Sajjadhosenshohan/next-mart-recap/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/ihtishamm/React-Dashboard/refs/heads/main/tailwind.config.js":malware_download|media
+"https://raw.githubusercontent.com/C0kke/EjemploNext/refs/heads/main/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Niyonkuru-olivier/citizen-engagement/refs/heads/main/citizen-engagement/eslint.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/HarshKochar9008/KaashAI/refs/heads/main/frontend/postcss.config.mjs":malware_download|media
+"https://raw.githubusercontent.com/Saddam2508/practice-typescriptmd/refs/heads/master/client/postcss.config.mjs":malware_download|media
