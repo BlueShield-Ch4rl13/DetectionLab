@@ -19,6 +19,3 @@ CVE-2026-133275,Mitel,MiCollab,Mitel MiCollab Unrestricted Upload of File with D
 CVE-2026-133311,Mitel,MiCollab,Mitel MiCollab Weak Authentication Vulnerability,2026-11-25,Unknown
 CVE-2026-133303,Mitel,MiCollab,Mitel MiCollab XML Injection Vulnerability,2026-11-25,Unknown
 CVE-2026-133323,Mitel,MiCollab,Mitel MiCollab OS Command Injection Vulnerability,2026-11-25,Unknown
-CVE-2026-132224,Optimizely,Web Experimentation,Optimizely Web Experimentation External Control of Critical State Data Vulnerability,2026-11-24,Unknown
-CVE-2026-131914,Idunno,AntiCsrf,Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability,2026-11-24,Unknown
-CVE-2026-132165,Drupal,Core,Drupal Core Remote Code Execution Vulnerability,2026-11-24,Unknown
