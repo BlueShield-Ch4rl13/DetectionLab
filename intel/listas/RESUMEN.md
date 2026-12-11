@@ -3,19 +3,19 @@
 <!-- Generado por tools/sync_cti.py desde ScriptNewsCTI - no editar a mano -->
 
 **Origen:** [ScriptNewsCTI](https://github.com/BlueShield-Ch4rl13/ScriptNewsCTI)  
-**Feed generado:** 2026-12-10 13:39 UTC  
-**Listas generadas:** 2026-12-10T21:43:07Z  
+**Feed generado:** 2026-12-11 07:39 UTC  
+**Listas generadas:** 2026-12-11T22:42:56Z  
 **Filtro aplicado:** nivel minimo `media`, maximo `30` dias de antiguedad
 
 ## Que hay en cada lista
 
 | Indicador | Entradas | Uso previsto |
 |---|---:|---|
-| IP | 1322 | Caza programada, no alerta directa |
-| Dominio | 129 | Caza programada, no alerta directa |
-| URL | 194 | Caza programada, no alerta directa |
-| Hash | 865 | **Alerta directa**: un hash coincide o no |
-| CVE en KEV | 16 | Priorizacion de parcheo y caza de explotacion |
+| IP | 1079 | Caza programada, no alerta directa |
+| Dominio | 103 | Caza programada, no alerta directa |
+| URL | 222 | Caza programada, no alerta directa |
+| Hash | 533 | **Alerta directa**: un hash coincide o no |
+| CVE en KEV | 20 | Priorizacion de parcheo y caza de explotacion |
 
 ## Por que las IP y los dominios no alertan
 
@@ -29,51 +29,51 @@ mirar. Se despliegan como **consultas de caza programadas con umbral**, en
 El hash es distinto: no comparte infraestructura con nada legitimo, asi que
 va como alerta y ademas sin caducidad.
 
-## Que se descarto del feed (54 de 2564)
+## Que se descarto del feed (59 de 1996)
 
 | Motivo | Descartados |
 |---|---:|
-| nivel bajo | 54 |
+| nivel bajo | 59 |
 
 ## Familias mas presentes
 
 | Amenaza | Indicadores |
 |---|---:|
-| Unknown malware | 1696 |
-| Mirai | 108 |
-| malware_download | 99 |
-| Vidar | 69 |
-| ClearFake | 43 |
-| SalatStealer | 36 |
-| NjRAT | 35 |
-| One Breach  Two Victims: Emperador Ransomware Group Pivots to Sister Company | 30 |
-| WARDENStealer | 26 |
-| Malicious bee-js npm Release and Swarm Desktop Releases Deliver SleepyDuck Ethereum C2 Backdoor | 24 |
-| QuartzLine's Update Checker Routine Hides a Multi-Stage Persistence Campaign | 22 |
+| Unknown malware | 1137 |
+| ZStealer | 171 |
+| malware_download | 98 |
+| Vidar | 49 |
+| Mirai | 48 |
+| Unknown Loader | 39 |
+| VShell | 29 |
+| Sliver | 29 |
+| Cobalt Strike | 25 |
+| ClearFake | 25 |
 | Remcos | 21 |
+| Mozi | 20 |
 
 ## Ficheros generados
 
 | Fichero | Entradas |
 |---|---:|
-| `wazuh/cti_ip` | 1322 |
-| `wazuh/cti_dominio` | 129 |
-| `wazuh/cti_url` | 194 |
-| `wazuh/cti_hash` | 865 |
-| `wazuh/cti_cve_kev` | 16 |
-| `splunk/cti_ip.csv` | 1322 |
-| `splunk/cti_dominio.csv` | 129 |
-| `splunk/cti_url.csv` | 194 |
-| `splunk/cti_hash.csv` | 865 |
-| `splunk/cti_cve_kev.csv` | 16 |
-| `sentinel/CTI_Ip.csv` | 1322 |
-| `sentinel/CTI_Dominio.csv` | 129 |
-| `sentinel/CTI_Url.csv` | 194 |
-| `sentinel/CTI_Hash.csv` | 865 |
-| `elastic/cti_ip.ndjson` | 1322 |
-| `elastic/cti_dominio.ndjson` | 129 |
-| `elastic/cti_url.ndjson` | 194 |
-| `elastic/cti_hash.ndjson` | 865 |
+| `wazuh/cti_ip` | 1079 |
+| `wazuh/cti_dominio` | 103 |
+| `wazuh/cti_url` | 222 |
+| `wazuh/cti_hash` | 533 |
+| `wazuh/cti_cve_kev` | 20 |
+| `splunk/cti_ip.csv` | 1079 |
+| `splunk/cti_dominio.csv` | 103 |
+| `splunk/cti_url.csv` | 222 |
+| `splunk/cti_hash.csv` | 533 |
+| `splunk/cti_cve_kev.csv` | 20 |
+| `sentinel/CTI_Ip.csv` | 1079 |
+| `sentinel/CTI_Dominio.csv` | 103 |
+| `sentinel/CTI_Url.csv` | 222 |
+| `sentinel/CTI_Hash.csv` | 533 |
+| `elastic/cti_ip.ndjson` | 1079 |
+| `elastic/cti_dominio.ndjson` | 103 |
+| `elastic/cti_url.ndjson` | 222 |
+| `elastic/cti_hash.ndjson` | 533 |
 
 ## Como se instala cada una
 
