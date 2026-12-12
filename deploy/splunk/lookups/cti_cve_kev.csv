@@ -1,4 +1,5 @@
 cve,vendor,product,name,date_added,ransomware
+CVE-2026-140097,Vite,Vite,Vite Improper Encoding or Escaping of Output Vulnerability,2026-12-11,Unknown
 CVE-2026-136858,JetBrains,TeamCity,JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability,2026-12-10,Unknown
 CVE-2026-147577,Fortinet,FortiAnalyzer and FortiManager,Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability,2026-12-10,Unknown
 CVE-2026-0342,Palo Alto Networks,PAN-OS,Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability,2026-12-10,Unknown
@@ -16,6 +17,3 @@ CVE-2026-80326,Ping Identity,PingIDM,Ping Identity PingIDM Improper Preservation
 CVE-2026-87887,Acronis,Acronis Backup,Acronis Acronis Backup Incorrect Authorization Vulnerability,2026-12-03,Unknown
 CVE-2026-125160,TYPO3,TYPO3 CMS,TYPO3 CMS Information Disclosure Vulnerability,2026-11-30,Unknown
 CVE-2026-61500,Rejetto,HTTP File Server (HFS),Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability,2026-11-30,Unknown
-CVE-2026-120705,OSGeo,GeoServer,OSGeo GeoServer XML Injection Vulnerability,2026-11-27,Unknown
-CVE-2026-129243,OSGeo,GeoServer,OSGeo GeoServer Incorrect Authorization Vulnerability,2026-11-27,Unknown
-CVE-2026-136716,Drupal,Core,Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability,2026-11-27,Unknown

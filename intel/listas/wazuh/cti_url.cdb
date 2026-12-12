@@ -1,222 +1,227 @@
-"https://github.com/yungdsacms-ux/Surf/releases/download/Yourinfo/NextGen_mParivahan.apk":Unknown malware|media
-"http://115.209.201.16:57428/bin.sh":Mirai|media
-"http://130.94.95.62:8080/sp8.ps1":Sliver|media
-"http://46.19.140.50:9998/beacon.enc":Cobalt Strike|media
-"http://130.94.95.62:8080/imp.exe":Sliver|media
-"http://130.94.95.62:8080/svc2.exe":Sliver|media
-"http://130.94.95.62:8080/svc.exe":Sliver|media
-"http://46.19.140.50:9998/elev3.ps1":Cobalt Strike|media
-"http://46.19.140.50:9998/stager.ps1":Cobalt Strike|media
-"http://46.19.140.50:9998/swarmer.exe":Cobalt Strike|media
-"http://46.19.140.50:8080/beacon.bin":Cobalt Strike|media
-"http://46.19.140.50:9998/sys_elevate.exe":Cobalt Strike|media
-"http://204.194.50.61/go2.ps1":Sliver|media
-"http://204.194.50.61/lib64.dll":Sliver|media
-"http://204.194.50.61/linux_2028":Sliver|media
-"http://149.104.111.81/nw.exe":Unknown malware|media
-"https://filedump.dk/download/419a44be-b684-453c-be01-5747a08f575e/nw.exe":Unknown malware|media
-"http://51.91.123.75/a/elox2":PerlBot|media
-"http://13.54.143.39:2020":RevC2|media
-"http://132.243.175.158:8008/FinalNimAgent.exe":Unknown malware|media
-"http://38.146.27.191:8088/loader.ps1":Unknown malware|media
-"http://38.146.27.191:8090/hs.exe":Unknown malware|media
-"http://38.146.27.191:8088/payload.bin":Unknown malware|media
-"http://38.146.27.191:8088/hs2.exe":Unknown malware|media
-"http://38.146.27.191:8088/hive.vbs":Unknown malware|media
-"http://38.146.27.191:8090/hs3.exe":Unknown malware|media
-"http://38.146.27.191:8088/msc.dll":Unknown malware|media
-"http://38.146.27.191:8088/hs4.exe":Unknown malware|media
-"https://179.43.175.22.nip.io/dl/avkiller_2d.zip":Unknown malware|media
-"http://85.239.147.42/netlove":Phorpiex|media
-"https://realrim.com/dynamic?txd=35ab20da4d44f1f8e168dcad860c7e3ec780c04dfbcc59f8672ad4ee44ba8c64":MacSync|media
-"https://realrim.com/curl/35ab20da4d44f1f8e168dcad860c7e3ec780c04dfbcc59f8672ad4ee44ba8c64":MacSync|media
-"https://spoo.me/alore-xuyg":Remus|media
-"https://spoo.me/alore-m2-xuyg":Remus|media
-"http://5.188.86.214:8080/ui/":Unknown RAT|media
-"http://5.188.86.214:8080/api/v1/workers/register":Unknown RAT|media
-"http://5.188.86.214:8080/api/v1/workers/heartbeat":Unknown RAT|media
-"http://5.188.86.214:8080/api/v1/workers/pull-train":Unknown RAT|media
-"http://5.188.86.214:8080/api/v1/workers/pull-deploy":Unknown RAT|media
-"http://160.187.147.119/any/sch.vmd1":Kimsuky|media
-"http://152.32.139.89/any/sch7.vmd":Kimsuky|media
-"http://160.187.147.119/setting.vs":Kimsuky|media
-"http://85.155.224.121/AAAAA/tmp.bat":Kimsuky|media
-"https://raw.githubusercontent.com/urusa4400/uiowuiowq/main/SsldkjvehS.txt":Kimsuky|media
-"http://103.77.242.187/logo.png":Kimsuky|media
-"http://168.100.11.158:8782/Kx.ocx":Harbor RAT|media
-"http://168.100.11.158:8782/watchdog.exe":Harbor RAT|media
-"http://212.80.205.63:8782/Kx.ocx":Harbor RAT|media
-"http://212.80.205.63:8782/agent.ocx":Harbor RAT|media
-"https://spoo.me/alore-m2-5fnr":Remus|media
-"https://spoo.me/alore-5fnr":Remus|media
-"http://38.76.197.25:11903/decoy.xlsx":Unknown Loader|media
-"http://45.86.68.64/debug?m=":Unknown Loader|media
-"http://38.76.197.25:11903/update_check.ps1":Unknown Loader|media
-"http://95.137.252.101:43167/i":Mirai|media
-"http://115.62.179.245:39716/i":Mirai|media
-"http://61.52.182.69:49366/i":Mirai|media
-"http://185.236.25.206/twget.sh":Unknown malware|media
-"http://174.105.154.212:55690/i":Mirai|media
-"http://95.137.235.151:51807/i":Mirai|media
-"http://80.94.92.69/loader.sh":Mirai|media
-"http://112.248.103.196:54555/i":Mirai|media
-"https://viewmparivahaninfo.help/":Unknown malware|media
-"https://discounton.blog/":Unknown malware|media
-"https://aklehealthcaresupport.co.uk/":Unknown malware|media
-"https://www.synonym.be/":Unknown malware|media
-"https://mastalenthr.com/":Unknown malware|media
-"http://ivdrhgfserowepvfmrh.mywebcommunity.org/setting.php":Kimsuky|media
-"http://zsdrt67ki834567.mypressonline.com/setting.php":Kimsuky|media
-"http://2.57.122.129:9099/p/spawned":Unknown Loader|media
-"http://2.57.122.129:9099/p.ps1":Unknown Loader|media
-"http://2.57.122.129:8881/mark":Unknown Loader|media
-"http://2.57.122.129:2096/mark":Unknown Loader|media
-"http://2.57.122.129:2087/mark":Unknown Loader|media
-"http://2.57.122.129:7070/mark":Unknown Loader|media
-"http://2.57.122.129:5050/mark":Unknown Loader|media
-"http://45.146.90.223:8080/Tax_Documents_2025_v2.pdf.lnk":Unknown Loader|media
-"http://45.146.90.223:8080/xwtest/XClient2.exe":Unknown Loader|media
-"http://38.76.197.25:11903/beacon_windows_amd64_p_662fd88dae454a.exe":Unknown Loader|media
-"http://38.76.197.25:11903/2025%E5%B9%B4%E5%BA%A6%E9%98%B2%E7%88%86%E8%AE%BE%E5%A4%87%E9%94%80%E5%94%AE%E6%8A%A5%E8%A1%A8.xlsx.lnk":Unknown Loader|media
-"http://2.57.122.129:9099/w.exe":Unknown Loader|media
-"http://45.86.68.64/1.ps1":Unknown Loader|media
-"http://124.29.221.34:47655/Mozi.m":Mozi|media
-"http://36.255.33.212:59861/Mozi.m":Mozi|media
-"http://123.14.236.48:39111/bin.sh":Mozi|media
-"http://223.123.34.183:41595/Mozi.m":Mozi|media
-"http://83.219.1.198:35032/Mozi.m":Mozi|media
-"http://123.14.236.48:39111/i":Mozi|media
-"http://182.113.26.204:44364/i":Mozi|media
-"http://202.141.230.214:33960/Mozi.m":Mozi|media
-"http://45.152.167.167:8081/api/install.sh":Unknown Loader|media
-"http://111.90.143.21/l64?rig=282b966b761b":Unknown malware|media
-"http://45.152.167.167:8081/api/install.sh?v=1796957151":Unknown Loader|media
-"http://45.152.167.167:8081/api/install.sh?v=1796957177":Unknown Loader|media
-"http://45.152.167.167:8081/api/download/amd64?v=1":Unknown malware|media
-"http://45.152.167.167:8081/api/download/amd64?v=777":Unknown malware|media
-"https://zarikalois.website/":WARDENStealer|media
-"http://8.8.255.156:56250/Mozi.7":Mozi|media
-"http://39.34.168.67:60478/Mozi.a":Mozi|media
-"http://219.155.202.139:33418/bin.sh":Mozi|media
-"http://219.155.202.139:33418/i":Mozi|media
-"http://182.117.68.110:39468/i":Mozi|media
-"http://27.207.224.164:54386/i":Mozi|media
-"http://202.47.49.145:34184/Mozi.m":Mozi|media
-"http://103.31.100.185:57092/Mozi.m":Mozi|media
-"http://100.10.2.220:47269/Mozi.m":Mozi|media
-"http://115.209.201.16:57428/i":Mirai|media
-"http://115.59.68.135:41959/i":Mozi|media
-"http://38.78.220.218:34927/Mozi.a":Mozi|media
-"http://45.146.90.223:8080/xwtest/version_orig.dll":Unknown Loader|media
-"http://2.57.122.129:9099/inst502592.hta":Unknown Loader|media
-"http://125.47.110.120:40278/bin.sh":Mozi|media
-"http://101.23.120.174:59731/bin.sh":Mirai|media
-"http://101.23.120.174:59731/i":Mirai|media
-"http://115.55.31.207:34652/i":Mirai|media
-"http://210.208.111.74:58091/i":Mirai|media
-"https://1rpc.io/eth":WARDENStealer|media
-"https://rpc.mevblocker.io/":WARDENStealer|media
-"http://64.177.52.4:8940/go":Unknown Loader|media
-"http://14.153.136.77:8000/sssss/authorized_keys":Unknown malware|media
-"http://heybich.duckdns.org/dl.sh":Unknown malware|media
-"http://2.57.122.129:9099/inst985695.hta":Unknown Loader|media
-"http://185.236.25.206/t.arm":Mirai|media
-"http://185.236.25.206/t.mpsl":Mirai|media
-"https://raw.githubusercontent.com/akayasha/tugas_21_css/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/Amansagar1/Chatapp-with-backend.github.io/refs/heads/main/backend/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/Annoor24/Customer-Support-Chatbot/refs/heads/main/public/fonts/fa-solid-500.woff2":malware_download|media
-"https://raw.githubusercontent.com/Annoor24/AltSchool-Assessment-Js/refs/heads/main/public/fonts/fa-solid-500.woff2":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_24_js/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_24_html/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_20_html/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_22_css/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/Annoor24/HNG_Task0/refs/heads/main/public/fonts/fa-solid-500.woff2":malware_download|media
-"https://raw.githubusercontent.com/Annoor24/Portfolio-PLP/refs/heads/main/public/fonts/fa-solid-500.woff2":malware_download|media
-"https://raw.githubusercontent.com/Amansagar1/Assignment2/refs/heads/main/Assignment2/image/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/AlifTalha/Simple-Project/refs/heads/main/Amazon_webpage/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_26_js/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/Amansagar1/Assignment4/refs/heads/main/Assignment4/image/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/Annoor24/AltSchool-Assessment4/refs/heads/main/public/fonts/fa-solid-500.woff2":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_25_html/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_24_css/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_1_css/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_23_html/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_23_js/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_25_css/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/AlifTalha/Responsive-/refs/heads/main/image/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_21_js/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_20_css/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_1_react_js/refs/heads/master/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/AlifTalha/Resume/refs/heads/main/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_19_react_js/refs/heads/master/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/Amansagar1/dsa-assignment2/refs/heads/main/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/Amansagar1/clock.github.io/refs/heads/main/clock-project/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/Amansagar1/admin-panel.github.io/refs/heads/main/Assignment-9-Basic-Admin-Panel/img/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/AlifTalha/QuizXpress-asp.net-/refs/heads/main/Views/Home/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_21_html/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/AlifTalha/Software-Quality-and-Testing-SQT-/refs/heads/main/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/Amansagar1/The-Quiz-App.github.io/refs/heads/main/new2/public/fonts/fa-solid-700.ttf":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_1_js/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"https://raw.githubusercontent.com/akayasha/tugas_23_css/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
-"http://115.48.24.91:45316/i":malware_download|media
-"http://16.5.7.221/zaturash4":malware_download|media
-"http://16.5.7.221/zaturax64":malware_download|media
-"http://16.5.7.221/zaturaarm6":malware_download|media
-"http://16.5.7.221/zaturaarm7":malware_download|media
-"http://16.5.7.221/zaturaarm5":malware_download|media
-"http://16.5.7.221/zaturax86":malware_download|media
-"http://16.5.7.221/zaturampsl":malware_download|media
-"http://16.5.7.221/zaturaarm":malware_download|media
-"http://16.5.7.221/zaturamips":malware_download|media
-"http://16.5.7.221/zaturam68k":malware_download|media
-"http://16.5.7.221/zaturappc":malware_download|media
-"http://16.5.7.221/zaturaspc":malware_download|media
-"http://123.14.195.21:51304/i":malware_download|media
-"http://222.134.162.35:42742/i":malware_download|media
-"http://42.226.217.207:45523/i":malware_download|media
-"http://23.248.230.209:8000/i37916_agent.bin":malware_download|media
-"http://159.195.197.231:8099/kis19.exe":malware_download|media
-"https://kurocat.net/KuroCat.v5.1.0.zip":malware_download|media
-"http://38.60.91.248:8099/svchost_lite.exe":malware_download|media
-"http://144.31.203.154:8099/kis19.exe":malware_download|media
-"https://gitlab.com/global-stash-group/my-project/-/raw/main/package_kitV1.55.rar":malware_download|media
-"http://38.60.91.248:8099/svchost.exe":malware_download|media
-"http://109.71.245.219:8000/excalibur.exe":malware_download|media
-"https://50.232.139.105:8443/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest":malware_download|media
-"http://109.71.245.219:8000/DRPUMSItoEXECreator_2024_signed.msi":malware_download|media
-"http://89.110.111.68:44444/poseidon-val-1k":malware_download|media
-"http://175.107.228.178:33783/Mozi.a":malware_download|media
-"http://159.195.197.231:8099/client.exe":malware_download|media
-"https://home-client-stetament.online/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest":malware_download|media
-"http://23.248.230.209:8000/i23424_linux_x64_gopher_tcp443.elf":malware_download|media
-"http://89.110.111.68:44444/poseidon-val-net":malware_download|media
-"http://42.226.217.207:45523/bin.sh":malware_download|media
-"http://156.234.168.243:8000/i23424_linux_x64_gopher_tcp9002.elf":malware_download|media
-"https://license-gateway.sbs/update/latest":malware_download|media
-"http://111.90.143.21:8080/x86_64?rig=3e740809ea5f":malware_download|media
-"http://193.178.159.128/d/2nrda":malware_download|media
-"http://23.248.230.209:8000/i38150tsp2.dll":malware_download|media
-"http://137.220.219.142:28081/r2.bat":malware_download|media
-"http://23.248.230.209:8000/i23424_win_x64_beacon_https443.exe":malware_download|media
-"http://103.26.82.49:60002/Mozi.m":malware_download|media
-"http://111.90.143.21/l64?rig=3c75634c9857":malware_download|media
-"https://remote.apcsolutions.tech/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest":malware_download|media
-"http://144.31.203.154:8099/synth.ps1":malware_download|media
-"http://137.220.219.142:28081/lib64.dll":malware_download|media
-"http://23.248.230.209:8000/i23365_win_x64_beacon_https443.exe":malware_download|media
-"http://170.205.28.97:8080/sv5.exe":malware_download|media
-"http://156.234.168.243:8000/i36374_tqdb.exe":malware_download|media
-"http://43.133.192.150:6761/linux":malware_download|media
-"http://144.31.203.154:8099/client.exe":malware_download|media
-"http://156.234.168.243:18080/h36c.ps1":malware_download|media
-"http://137.220.219.142:28081/q.ps1":malware_download|media
-"http://137.220.219.142:28081/n7.ps1":malware_download|media
-"http://172.245.137.185:8899/atA.bat":malware_download|media
-"http://193.24.211.232:8383/ps.exe":malware_download|media
-"http://144.31.203.154:8099/audio_probe.exe":malware_download|media
-"http://137.220.219.142:28081/q2.ps1":malware_download|media
-"http://172.245.137.185:8899/at9.bat":malware_download|media
-"http://156.234.168.243:8000/agent.x64.3.exe":malware_download|media
-"http://156.234.168.243:8000/agent.x86.5.exe":malware_download|media
-"http://172.245.137.185:8899/diag.ps1":malware_download|media
-"http://137.220.219.142:28081/pc2.bat":malware_download|media
+"https://stitch15.com/zxc/app.zip":AMOS|media
+"https://stitch15.com/zxc/apptwo.zip":AMOS|media
+"https://stitch15.com/zxc/appex.zip":AMOS|media
+"https://press98.com/zxc/apc":AMOS|media
+"https://stitch15.com/zxc/kito":AMOS|media
+"https://stitch15.com/zxc/mdw":AMOS|media
+"http://188.166.62.87/contact":AMOS|media
+"https://cirrus-rudder.com/api/metrics/run":AMOS|media
+"https://spoo.me/alore-2tfk":Remus|media
+"https://spoo.me/alore-m2-2tfk":Remus|media
+"https://sign-verify-2ff403a16d260ad4.share-docs.workers.dev/":Unknown malware|media
+"https://inchurch.benthibeaux.com/c/campaign-eaaa0650533f41599ee2adbca2ef503d/9755fa752b3281541d18":Unknown malware|media
+"http://85.239.147.42/sosata":Phorpiex|media
+"http://154.197.69.21/bot/x86_64":Unknown malware|media
+"http://31.77.109.223/loader.sh":Unknown malware|media
+"http://182.113.27.233:44082/i":Unknown malware|media
+"http://38.97.254.54:18080":Unknown malware|media
+"http://154.9.26.88:9443":Unknown malware|media
+"http://43.163.227.71:80":Unknown malware|media
+"https://amrohalivebackup.ezmarketingtech.com/":Unknown malware|media
+"https://wpfds.xyz/":Unknown malware|media
+"https://fasnacp.top/":Unknown malware|media
+"https://ko.u3sa.com/":Unknown malware|media
+"https://36.168.178.68.host.secureserver.net/":Unknown malware|media
+"https://echallan.uk/":Unknown malware|media
+"https://6xio05cswqz4dl.s3.ap-south-1.amazonaws.com/e-challan.apk":Unknown malware|media
+"http://217.119.139.117/log":AMOS|media
+"https://api-logistic.com/helxkk/ldes2eFiToQW":Unknown Loader|media
+"https://point.matericofhal.rest/y86ygzdd6mr7s6l/cmake.zip":Unknown Loader|media
+"https://point.matericofhal.rest/y86ygzdd6mr7s6l/runtime.zip":Unknown Loader|media
+"https://48qi31o7wrj9i.s3.ap-south-1.amazonaws.com/e-challan.apk":Unknown malware|media
+"https://gov.echallan.space/":Unknown malware|media
+"https://m.gizabet908.com/":Unknown malware|media
+"http://45.152.167.167:8081/api/download/amd64":Unknown malware|media
+"https://api.telegram.org/bot9163289349:AAHbbtFn4V6JDBhTqgQporcWy1wAzI48HM4/":Unknown Stealer|media
+"https://dw7ibk87023bonus.top/apps/com.diwabonus101.app.apk":Unknown malware|media
+"https://banknagariamp.quest/":Unknown malware|media
+"https://bright.moonlightcodex.us/NAGAHOKI303.apk":Unknown malware|media
+"https://in.echallan.fans/":Unknown malware|media
+"https://0gceg2w8jb4hkgq.s3.ap-south-1.amazonaws.com/e-challan.apk":Unknown malware|media
+"https://nkm9of0zfzkc.s3.ap-south-1.amazonaws.com/e-challan.apk":Unknown malware|media
+"https://surgex.cc/":Unknown malware|media
+"https://982240.com/":Unknown malware|media
+"https://kuai7seo.com/":Unknown malware|media
+"https://982250.com/":Unknown malware|media
+"https://www.h5.phmexx.top/":Unknown malware|media
+"https://ap.fa736.xyz/":Unknown malware|media
+"https://1.btccry.com/":Unknown malware|media
+"http://64.89.163.224/cat.sh":Mirai|media
+"http://36.151.149.193:18080/assets/preview.dat":Unknown Loader|media
+"http://8.211.181.202:8000/windows_amd642.exe":VShell|media
+"http://89.110.111.68:44444/poseidon-val-net":Unknown RAT|media
+"http://my.idspider.net/jquery.js":Unknown malware|media
+"https://www.gbvft.com/api/build/download/svchost.exe-windows-amd64-d660fab8.exe":Unknown RAT|media
+"http://my.idspider.net":Unknown malware|media
+"http://144.31.203.154:8098/report":Unknown Loader|media
+"https://mparivahannxtgen.org/testm/Test_mParivahan.apk":Unknown malware|media
+"https://mparivahannxtgen.org/testm/":Unknown malware|media
+"http://154.83.85.63:47991/s5_armv7":Unknown malware|media
+"https://fjweqfgwef.top/api/ingest-export":Unknown Stealer|media
+"https://zarinnaadon.website/":WARDENStealer|media
+"http://72.255.26.55:51085/Mozi.m":Mozi|media
+"http://115.55.197.102:43436/bin.sh":Mozi|media
+"http://196.190.229.115:36578/bin.sh":Mirai|media
+"http://151.123.149.254:39153/Mozi.a":Mozi|media
+"http://115.53.218.4:36023/bin.sh":Mozi|media
+"http://123.11.181.125:50107/i":Mirai|media
+"http://123.11.181.125:50107/bin.sh":Mirai|media
+"http://115.53.218.4:36023/i":Mozi|media
+"http://79.41.53.182:49342/bin.sh":Mirai|media
+"http://82.96.35.159:36646/bin.sh":Mirai|media
+"http://115.55.197.102:43436/i":Mozi|media
+"http://82.96.35.159:36646/i":Mirai|media
+"http://79.41.53.182:49342/i":Mirai|media
+"http://enjoymemes.com/2b77ed3a3647af23.js":Unknown Loader|media
+"https://2xx2.org/leaks/a":Unknown Loader|media
+"https://download.last-version.com/claude":Unknown Loader|media
+"http://mjusiop.shop:5627/invoices":Remus|media
+"http://103.99.197.121:44889/Mozi.m":Mozi|media
+"http://45.81.252.149/ib.sh":Unknown malware|media
+"https://fjweqfgwef.top/api/artifacts/loader.jar":Unknown Loader|media
+"https://telegra.ph/Trail-fresh-spring-ledger-12-06":Unknown Stealer|media
+"https://rathat.me/lib/":Unknown malware|media
+"https://fjweqfgwef.top/api/artifacts/client-v2.jar":Unknown Loader|media
+"http://202.47.51.69:37369/Mozi.a":Mozi|media
+"http://175.107.0.128:48826/Mozi.m":Mozi|media
+"https://pub-4157d6b33f1a4d178fa891dfa12fa79b.r2.dev/downloads/v3.7/OfflineDJ_3.7_Installer.exe":Unknown malware|media
+"https://pub-4157d6b33f1a4d178fa891dfa12fa79b.r2.dev/downloads/v3.7/OfflineDJ.dmg":Unknown malware|media
+"https://pub-9156483da38d45109355f96a7ae12cc1.r2.dev/sh-v1.txt":Unknown Loader|media
+"https://pub-9156483da38d45109355f96a7ae12cc1.r2.dev/agent-linux-stable":Unknown malware|media
+"http://45.152.167.167:8081/api/install.sh?v=1796992988":Unknown Loader|media
+"http://45.152.167.167:8081/api/install.sh?v=1796993057":Unknown Loader|media
+"http://95.133.161.254/l64?rig=6d80fc0c9ed9":Unknown malware|media
+"http://123.11.73.214:55723/Mozi.m":Mozi|media
+"http://220.130.251.15:50887/Mozi.m":Mozi|media
+"http://103.217.252.152:30112/nzl.png":Unknown malware|media
+"http://103.217.252.152:30112/kj8.png":Unknown malware|media
+"http://103.217.252.152:30112/5sq.png":Unknown malware|media
+"http://115.54.110.154:34605/bin.sh":Mozi|media
+"http://103.98.37.158:41838/Mozi.m":Mozi|media
+"http://115.57.13.158:40475/i":Mozi|media
+"http://182.121.118.171:44187/i":Mozi|media
+"http://153.117.26.60:56024/Mozi.m":Mozi|media
+"http://120.28.194.92:56149/bin.sh":Mirai|media
+"http://115.54.110.154:34605/i":Mozi|media
+"http://120.28.194.92:56149/i":Mirai|media
+"https://aventorix.website/":WARDENStealer|media
+"https://acloudy.website/":WARDENStealer|media
+"http://139.135.46.55:46485/Mozi.m":Mozi|media
+"http://79.31.143.62:17493/bin.sh":Mirai|media
+"http://79.31.143.62:17493/i":Mirai|media
+"http://27.44.147.68:60936/i":Mirai|media
+"http://123.4.205.124:40228/i":Mozi|media
+"http://123.14.26.80:55823/i":Mozi|media
+"http://123.11.77.200:55654/i":Mirai|media
+"http://103.244.172.140:58172/Mozi.m":Mozi|media
+"http://182.121.248.25:54938/bin.sh":Mozi|media
+"http://182.122.240.109:59997/bin.sh":Mirai|media
+"http://110.38.13.60:38908/Mozi.m":Mozi|media
+"http://42.235.92.104:60027/bin.sh":Mozi|media
+"http://182.121.248.25:54938/i":Mozi|media
+"http://42.235.92.104:60027/i":Mozi|media
+"http://182.122.240.109:59997/i":Mirai|media
+"http://182.112.185.246:38890/i":Mozi|media
+"http://125.41.224.16:49179/i":Mozi|media
+"http://210.208.110.221:57040/i":Mozi|media
+"https://github.com/zaf456a/winrust/releases/download/v0.8.1/WinRust.v0.8.1.zip":Unknown Stealer|media
+"http://61.53.93.82:34641/i":malware_download|media
+"http://61.53.119.48:40518/i":malware_download|media
+"http://42.231.104.48:47599/i":malware_download|media
+"http://123.9.242.59:35173/bin.sh":malware_download|media
+"http://61.53.91.224:42391/i":malware_download|media
+"http://219.156.99.46:35095/i":malware_download|media
+"http://61.53.119.48:40518/bin.sh":malware_download|media
+"http://65.31.97.25:2049/i":malware_download|media
+"http://113.254.36.153:50415/bin.sh":malware_download|media
+"http://42.224.68.239:36828/i":malware_download|media
+"http://182.124.16.211:38649/i":malware_download|media
+"http://180.190.203.41:44377/i":malware_download|media
+"http://219.156.99.46:35095/bin.sh":malware_download|media
+"http://27.37.102.232:52695/bin.sh":malware_download|media
+"http://65.31.97.25:2049/bin.sh":malware_download|media
+"http://125.42.237.133:40590/bin.sh":malware_download|media
+"http://119.180.52.5:57535/i":malware_download|media
+"http://113.254.36.153:50415/i":malware_download|media
+"http://159.255.9.156:43867/bin.sh":malware_download|media
+"http://222.141.25.39:35641/i":malware_download|media
+"http://219.155.168.172:55057/i":malware_download|media
+"http://115.48.148.228:38438/i":malware_download|media
+"http://163.142.95.75:44839/i":malware_download|media
+"http://125.47.76.138:58577/i":malware_download|media
+"http://125.47.76.138:58577/bin.sh":malware_download|media
+"http://163.142.95.75:44839/bin.sh":malware_download|media
+"http://222.142.245.235:46570/i":malware_download|media
+"http://182.121.149.110:60612/bin.sh":malware_download|media
+"http://27.37.103.18:49761/bin.sh":malware_download|media
+"http://27.37.103.18:49761/i":malware_download|media
+"http://123.53.111.112:58813/i":malware_download|media
+"http://115.55.8.131:47035/bin.sh":malware_download|media
+"http://125.41.97.2:34195/bin.sh":malware_download|media
+"https://fa736.xyz/pe/pe_main.js":malware_download|media
+"http://201.58.140.197/p2s_bin/p2s_deface.linux.$(uname":malware_download|media
+"https://raw.githubusercontent.com/bimbims125/tugas_2_pemweb/refs/heads/master/components/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/csb-0inwh7/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/dist-1st-nuxt-api/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"https://raw.githubusercontent.com/Craigmindset/Riderapp/refs/heads/main/public/fonts/fa-solid-500.woff2":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/iti/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"http://heybich.duckdns.org/tadashi.arm6":malware_download|media
+"http://heybich.duckdns.org/tadashi.arm5":malware_download|media
+"http://heybich.duckdns.org/tadashi.arm64":malware_download|media
+"http://heybich.duckdns.org/tadashi.android.arm":malware_download|media
+"http://heybich.duckdns.org/tadashi.test":malware_download|media
+"http://heybich.duckdns.org/tadashi.x64":malware_download|media
+"http://heybich.duckdns.org/tadashi.mpsl":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/sofra/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"https://raw.githubusercontent.com/Craigmindset/python_birth_year_check/refs/heads/main/public/fonts/fa-solid-500.woff2":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/Firebase-Composables-/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"https://a.asdwq8.top/gooll/gooll.html":malware_download|media
+"https://raw.githubusercontent.com/azimuddin2/volunteer-network-server/refs/heads/main/data/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/task/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"https://raw.githubusercontent.com/azimuddin2/cricket-match/refs/heads/main/images/public/fonts/fa-solid-700.ttf":malware_download|media
+"http://heybich.duckdns.org/core.apk":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/Market/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/middleware/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"https://raw.githubusercontent.com/azimuddin2/pin-matcher/refs/heads/main/image/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/elrahma/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"http://heybich.duckdns.org/tadashi.arm4":malware_download|media
+"https://raw.githubusercontent.com/Craigmindset/monty/refs/heads/master/public/fonts/fa-solid-500.woff2":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/Second-nuxt-APi/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/media-capture/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"https://raw.githubusercontent.com/azimuddin2/First-Bootstrap_Responsive-website/refs/heads/main/images/bags/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/SquandFree/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/Educational-platform/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/login/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"http://straydogsinmyass.duckdns.org/iranbot-ultimate.mips":malware_download|media
+"http://straydogsinmyass.duckdns.org/sclone.exe":malware_download|media
+"https://raw.githubusercontent.com/Craigmindset/alx-low_level_programming/refs/heads/master/public/fonts/fa-solid-500.woff2":malware_download|media
+"https://raw.githubusercontent.com/BubrakSher/bubrak-portfolio-old-1/refs/heads/main/assets/images/blog/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/firebase/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"http://straydogsinmyass.duckdns.org/iranbot-ultimate.aarch64":malware_download|media
+"http://heybich.duckdns.org/bins.sh":malware_download|media
+"https://raw.githubusercontent.com/Craigmindset/dazemanconsult/refs/heads/main/public/fonts/fa-solid-500.woff2":malware_download|media
+"https://raw.githubusercontent.com/Craigmindset/alx-frontend/refs/heads/main/public/fonts/fa-solid-500.woff2":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/elrahma2/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"http://straydogsinmyass.duckdns.org/iranbot-ultimate.armv4l":malware_download|media
+"https://raw.githubusercontent.com/brewmanandi/go-game/refs/heads/master/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/Market_nuxt/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"http://heybich.duckdns.org/tadashi.x86":malware_download|media
+"https://raw.githubusercontent.com/badhon252/media_controller_extension-firefox/refs/heads/main/media_controller_extension/docs/superpowers/plans/public/fonts/fa-solid-700.ttf":malware_download|media
+"http://heybich.duckdns.org/tadashi.arm8":malware_download|media
+"http://straydogsinmyass.duckdns.org/cat.sh":malware_download|media
+"https://raw.githubusercontent.com/azimuddin2/Responsive_Website/refs/heads/main/images/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/Craigmindset/alx-system_engineering-devops/refs/heads/master/public/fonts/fa-solid-500.woff2":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/fontmohamed/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"http://heybich.duckdns.org/arm4":malware_download|media
+"https://raw.githubusercontent.com/Craigmindset/alx-interview/refs/heads/main/public/fonts/fa-solid-500.woff2":malware_download|media
+"http://heybich.duckdns.org/tadashi.mips":malware_download|media
+"http://heybich.duckdns.org/tadashi.android.arm64":malware_download|media
+"http://heybich.duckdns.org/tadashi.arm7":malware_download|media
+"https://raw.githubusercontent.com/azimuddin2/ema-john-server-side/refs/heads/main/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/azimuddin2/Responsive-landing-page/refs/heads/main/icons/public/fonts/fa-solid-700.ttf":malware_download|media
+"http://heybich.duckdns.org/tadashi.ppc":malware_download|media
+"https://raw.githubusercontent.com/brewmanandi/brewmanandi/refs/heads/main/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://devicespaceguide.com/sw20/mon.php?code=Azbw2rUY70xx&subid=m2b6q51i51t39&_subid=m2b6q51i51t39&_token=uuid_m2b6q51i51t39_m2b6q51i51t396b1d3c05a0dab4.68068594":malware_download|media
+"https://raw.githubusercontent.com/azimuddin2/career-hub-server/refs/heads/main/data/public/fonts/fa-solid-700.ttf":malware_download|media
+"https://raw.githubusercontent.com/AhmedNiazy309/ramadan_Kareem/refs/heads/main/public/fonts/fa-solid-400.woff2":malware_download|media
+"https://raw.githubusercontent.com/Craigmindset/alx-higher_level_programming/refs/heads/master/public/fonts/fa-solid-500.woff2":malware_download|media
