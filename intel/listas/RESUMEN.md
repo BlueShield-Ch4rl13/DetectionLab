@@ -3,19 +3,19 @@
 <!-- Generado por tools/sync_cti.py desde ScriptNewsCTI - no editar a mano -->
 
 **Origen:** [ScriptNewsCTI](https://github.com/BlueShield-Ch4rl13/ScriptNewsCTI)  
-**Feed generado:** 2026-12-14 18:33 UTC  
-**Listas generadas:** 2026-12-15T00:04:14Z  
+**Feed generado:** 2026-12-15 15:25 UTC  
+**Listas generadas:** 2026-12-16T01:47:00Z  
 **Filtro aplicado:** nivel minimo `media`, maximo `30` dias de antiguedad
 
 ## Que hay en cada lista
 
 | Indicador | Entradas | Uso previsto |
 |---|---:|---|
-| IP | 930 | Caza programada, no alerta directa |
-| Dominio | 239 | Caza programada, no alerta directa |
-| URL | 202 | Caza programada, no alerta directa |
-| Hash | 1421 | **Alerta directa**: un hash coincide o no |
-| CVE en KEV | 18 | Priorizacion de parcheo y caza de explotacion |
+| IP | 728 | Caza programada, no alerta directa |
+| Dominio | 368 | Caza programada, no alerta directa |
+| URL | 295 | Caza programada, no alerta directa |
+| Hash | 712 | **Alerta directa**: un hash coincide o no |
+| CVE en KEV | 16 | Priorizacion de parcheo y caza de explotacion |
 
 ## Por que las IP y los dominios no alertan
 
@@ -29,51 +29,52 @@ mirar. Se despliegan como **consultas de caza programadas con umbral**, en
 El hash es distinto: no comparte infraestructura con nada legitimo, asi que
 va como alerta y ademas sin caducidad.
 
-## Que se descarto del feed (38 de 2830)
+## Que se descarto del feed (103 de 2206)
 
 | Motivo | Descartados |
 |---|---:|
-| nivel bajo | 38 |
+| nivel bajo | 101 |
+| tipo no usado | 2 |
 
 ## Familias mas presentes
 
 | Amenaza | Indicadores |
 |---|---:|
-| Unknown malware | 1703 |
+| Unknown malware | 1034 |
 | ZStealer | 228 |
-| Vidar | 120 |
 | malware_download | 100 |
-| Mirai | 67 |
-| AMOS | 59 |
-| From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework | 54 |
-| ClearFake | 34 |
-| StrelaStealer | 30 |
-| NemesIIS: widespread exploitation within 24 hours of disclosure | 28 |
-| Mozi | 25 |
-| Gunra Ransomware Group: Victims  Leak Site  TTPs & IOCs | 22 |
+| Mirai | 98 |
+| ClearFake | 86 |
+| Vidar | 58 |
+| AMOS | 52 |
+| NemesIIS Exploited in the Wild - CVE-2026-142748 | 46 |
+| Mozi | 31 |
+| Unknown Loader | 25 |
+| Bashlite | 21 |
+| Agentic offensive framework used in software supply chain attack affecting hundreds | 21 |
 
 ## Ficheros generados
 
 | Fichero | Entradas |
 |---|---:|
-| `wazuh/cti_ip` | 930 |
-| `wazuh/cti_dominio` | 239 |
-| `wazuh/cti_url` | 202 |
-| `wazuh/cti_hash` | 1421 |
-| `wazuh/cti_cve_kev` | 18 |
-| `splunk/cti_ip.csv` | 930 |
-| `splunk/cti_dominio.csv` | 239 |
-| `splunk/cti_url.csv` | 202 |
-| `splunk/cti_hash.csv` | 1421 |
-| `splunk/cti_cve_kev.csv` | 18 |
-| `sentinel/CTI_Ip.csv` | 930 |
-| `sentinel/CTI_Dominio.csv` | 239 |
-| `sentinel/CTI_Url.csv` | 202 |
-| `sentinel/CTI_Hash.csv` | 1421 |
-| `elastic/cti_ip.ndjson` | 930 |
-| `elastic/cti_dominio.ndjson` | 239 |
-| `elastic/cti_url.ndjson` | 202 |
-| `elastic/cti_hash.ndjson` | 1421 |
+| `wazuh/cti_ip` | 728 |
+| `wazuh/cti_dominio` | 368 |
+| `wazuh/cti_url` | 295 |
+| `wazuh/cti_hash` | 712 |
+| `wazuh/cti_cve_kev` | 16 |
+| `splunk/cti_ip.csv` | 728 |
+| `splunk/cti_dominio.csv` | 368 |
+| `splunk/cti_url.csv` | 295 |
+| `splunk/cti_hash.csv` | 712 |
+| `splunk/cti_cve_kev.csv` | 16 |
+| `sentinel/CTI_Ip.csv` | 728 |
+| `sentinel/CTI_Dominio.csv` | 368 |
+| `sentinel/CTI_Url.csv` | 295 |
+| `sentinel/CTI_Hash.csv` | 712 |
+| `elastic/cti_ip.ndjson` | 728 |
+| `elastic/cti_dominio.ndjson` | 368 |
+| `elastic/cti_url.ndjson` | 295 |
+| `elastic/cti_hash.ndjson` | 712 |
 
 ## Como se instala cada una
 
