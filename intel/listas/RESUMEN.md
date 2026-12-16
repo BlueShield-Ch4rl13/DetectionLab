@@ -3,19 +3,19 @@
 <!-- Generado por tools/sync_cti.py desde ScriptNewsCTI - no editar a mano -->
 
 **Origen:** [ScriptNewsCTI](https://github.com/BlueShield-Ch4rl13/ScriptNewsCTI)  
-**Feed generado:** 2026-12-15 15:25 UTC  
-**Listas generadas:** 2026-12-16T01:47:00Z  
+**Feed generado:** 2026-12-16 08:31 UTC  
+**Listas generadas:** 2026-12-16T16:32:46Z  
 **Filtro aplicado:** nivel minimo `media`, maximo `30` dias de antiguedad
 
 ## Que hay en cada lista
 
 | Indicador | Entradas | Uso previsto |
 |---|---:|---|
-| IP | 728 | Caza programada, no alerta directa |
-| Dominio | 368 | Caza programada, no alerta directa |
-| URL | 295 | Caza programada, no alerta directa |
-| Hash | 712 | **Alerta directa**: un hash coincide o no |
-| CVE en KEV | 16 | Priorizacion de parcheo y caza de explotacion |
+| IP | 839 | Caza programada, no alerta directa |
+| Dominio | 393 | Caza programada, no alerta directa |
+| URL | 383 | Caza programada, no alerta directa |
+| Hash | 711 | **Alerta directa**: un hash coincide o no |
+| CVE en KEV | 18 | Priorizacion de parcheo y caza de explotacion |
 
 ## Por que las IP y los dominios no alertan
 
@@ -29,52 +29,51 @@ mirar. Se despliegan como **consultas de caza programadas con umbral**, en
 El hash es distinto: no comparte infraestructura con nada legitimo, asi que
 va como alerta y ademas sin caducidad.
 
-## Que se descarto del feed (103 de 2206)
+## Que se descarto del feed (41 de 2367)
 
 | Motivo | Descartados |
 |---|---:|
-| nivel bajo | 101 |
-| tipo no usado | 2 |
+| nivel bajo | 41 |
 
 ## Familias mas presentes
 
 | Amenaza | Indicadores |
 |---|---:|
-| Unknown malware | 1034 |
-| ZStealer | 228 |
+| Unknown malware | 1226 |
+| Machine Speed: AI-Assisted Attacks in the Wild - How attackers are using AI to run intrusions  build malware  and go after AI tools and credentials | 141 |
 | malware_download | 100 |
-| Mirai | 98 |
-| ClearFake | 86 |
-| Vidar | 58 |
-| AMOS | 52 |
-| NemesIIS Exploited in the Wild - CVE-2026-142748 | 46 |
-| Mozi | 31 |
-| Unknown Loader | 25 |
-| Bashlite | 21 |
-| Agentic offensive framework used in software supply chain attack affecting hundreds | 21 |
+| ClearFake | 84 |
+| Bashlite | 64 |
+| Vidar | 63 |
+| Unknown Loader | 49 |
+| WARDENStealer | 46 |
+| Unknown Stealer | 44 |
+| Mirai | 42 |
+| DanaBot | 32 |
+| AsyncRAT | 31 |
 
 ## Ficheros generados
 
 | Fichero | Entradas |
 |---|---:|
-| `wazuh/cti_ip` | 728 |
-| `wazuh/cti_dominio` | 368 |
-| `wazuh/cti_url` | 295 |
-| `wazuh/cti_hash` | 712 |
-| `wazuh/cti_cve_kev` | 16 |
-| `splunk/cti_ip.csv` | 728 |
-| `splunk/cti_dominio.csv` | 368 |
-| `splunk/cti_url.csv` | 295 |
-| `splunk/cti_hash.csv` | 712 |
-| `splunk/cti_cve_kev.csv` | 16 |
-| `sentinel/CTI_Ip.csv` | 728 |
-| `sentinel/CTI_Dominio.csv` | 368 |
-| `sentinel/CTI_Url.csv` | 295 |
-| `sentinel/CTI_Hash.csv` | 712 |
-| `elastic/cti_ip.ndjson` | 728 |
-| `elastic/cti_dominio.ndjson` | 368 |
-| `elastic/cti_url.ndjson` | 295 |
-| `elastic/cti_hash.ndjson` | 712 |
+| `wazuh/cti_ip` | 839 |
+| `wazuh/cti_dominio` | 393 |
+| `wazuh/cti_url` | 383 |
+| `wazuh/cti_hash` | 711 |
+| `wazuh/cti_cve_kev` | 18 |
+| `splunk/cti_ip.csv` | 839 |
+| `splunk/cti_dominio.csv` | 393 |
+| `splunk/cti_url.csv` | 383 |
+| `splunk/cti_hash.csv` | 711 |
+| `splunk/cti_cve_kev.csv` | 18 |
+| `sentinel/CTI_Ip.csv` | 839 |
+| `sentinel/CTI_Dominio.csv` | 393 |
+| `sentinel/CTI_Url.csv` | 383 |
+| `sentinel/CTI_Hash.csv` | 711 |
+| `elastic/cti_ip.ndjson` | 839 |
+| `elastic/cti_dominio.ndjson` | 393 |
+| `elastic/cti_url.ndjson` | 383 |
+| `elastic/cti_hash.ndjson` | 711 |
 
 ## Como se instala cada una
 
