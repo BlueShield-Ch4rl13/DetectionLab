@@ -1,4 +1,26 @@
 cve,vendor,product,name,date_added,ransomware
+CVE-2022-32793,Apple,Multiple Products,Apple Multiple Products Out-of-Bounds Write Vulnerability,2026-12-16,Unknown
+CVE-2022-26771,Apple,Multiple Products,Apple Multiple Products Out-of-Bounds Write Vulnerability,2026-12-16,Unknown
+CVE-2024-3157,Google,Chromium,Google Chromium Out-of-Bounds Write Vulnerability,2026-12-16,Unknown
+CVE-2026-120017,SAP,NetWeaver AS ABAP and ABAP Platform,SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability,2026-12-16,Unknown
+CVE-2025-29927,Vercel,Next.js,Vercel Next.js Improper Authorization Vulnerability,2026-12-16,Unknown
+CVE-2026-86934,Claris,FileMaker Server,Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability,2026-12-16,Unknown
+CVE-2026-58072,Veeam,Service Provider Console,Veeam Service Provider Console Path Traversal Vulnerability,2026-12-16,Unknown
+CVE-2026-58073,Veeam,Service Provider Console,Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability,2026-12-16,Unknown
+CVE-2026-41225,F5,BIG-IP,F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability,2026-12-16,Unknown
+CVE-2025-54249,Adobe,Experience Manager,Adobe Experience Manager Server-Side Request Forgery Vulnerability,2026-12-16,Unknown
+CVE-2025-4576,Liferay,Portal and DXP,Liferay Portal and DXP Cross-Site Scripting Vulnerability,2026-12-16,Unknown
+CVE-2025-4123,Grafana,Grafana,Grafana Cross-Site Scripting and Open Redirect Vulnerability,2026-12-16,Unknown
+CVE-2025-4388,Liferay,Portal and DXP,Liferay Portal and DXP Cross-Site Scripting Vulnerability,2026-12-16,Unknown
+CVE-2025-46337,ADOdb,ADOdb,ADOdb SQL Injection Vulnerability,2026-12-16,Unknown
+CVE-2024-38474,Apache,HTTP Server,Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability,2026-12-16,Unknown
+CVE-2024-25608,Liferay,Portal and DXP,Liferay Portal and DXP Open Redirect Vulnerability,2026-12-16,Unknown
+CVE-2024-37152,Argo Project,Argo CD,Argo Project Argo CD Improper Authentication Vulnerability,2026-12-16,Unknown
+CVE-2023-45648,Apache,Tomcat,Apache Tomcat Improper Input Validation Vulnerability,2026-12-16,Unknown
+CVE-2022-0342,Zyxel,Multiple Firewalls,Zyxel Multiple Firewalls Improper Authentication Vulnerability,2026-12-16,Unknown
+CVE-2026-142383,Fortinet,FortiWeb,Fortinet FortiWeb Path Traversal Vulnerability,2026-12-16,Unknown
+CVE-2026-131524,Cisco,Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software,Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability,2026-12-16,Unknown
+CVE-2026-145705,Microsoft,Windows,Microsoft Windows Out-of-bounds Read Vulnerability,2026-12-16,Unknown
 CVE-2026-142119,ONLYOFFICE,Workspace,ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability,2026-12-15,Unknown
 CVE-2026-123903,Broadcom,VMware vCenter Server,Broadcom VMware vCenter Server Improper Authentication Vulnerability,2026-12-15,Unknown
 CVE-2026-140097,Vite,Vite,Vite Improper Encoding or Escaping of Output Vulnerability,2026-12-11,Unknown

@@ -3,19 +3,19 @@
 <!-- Generado por tools/sync_cti.py desde ScriptNewsCTI - no editar a mano -->
 
 **Origen:** [ScriptNewsCTI](https://github.com/BlueShield-Ch4rl13/ScriptNewsCTI)  
-**Feed generado:** 2026-12-16 08:31 UTC  
-**Listas generadas:** 2026-12-16T16:32:46Z  
+**Feed generado:** 2026-12-17 09:22 UTC  
+**Listas generadas:** 2026-12-17T12:10:44Z  
 **Filtro aplicado:** nivel minimo `media`, maximo `30` dias de antiguedad
 
 ## Que hay en cada lista
 
 | Indicador | Entradas | Uso previsto |
 |---|---:|---|
-| IP | 839 | Caza programada, no alerta directa |
-| Dominio | 393 | Caza programada, no alerta directa |
-| URL | 383 | Caza programada, no alerta directa |
-| Hash | 711 | **Alerta directa**: un hash coincide o no |
-| CVE en KEV | 18 | Priorizacion de parcheo y caza de explotacion |
+| IP | 1144 | Caza programada, no alerta directa |
+| Dominio | 261 | Caza programada, no alerta directa |
+| URL | 443 | Caza programada, no alerta directa |
+| Hash | 253 | **Alerta directa**: un hash coincide o no |
+| CVE en KEV | 40 | Priorizacion de parcheo y caza de explotacion |
 
 ## Por que las IP y los dominios no alertan
 
@@ -29,51 +29,51 @@ mirar. Se despliegan como **consultas de caza programadas con umbral**, en
 El hash es distinto: no comparte infraestructura con nada legitimo, asi que
 va como alerta y ademas sin caducidad.
 
-## Que se descarto del feed (41 de 2367)
+## Que se descarto del feed (70 de 2171)
 
 | Motivo | Descartados |
 |---|---:|
-| nivel bajo | 41 |
+| nivel bajo | 70 |
 
 ## Familias mas presentes
 
 | Amenaza | Indicadores |
 |---|---:|
-| Unknown malware | 1226 |
-| Machine Speed: AI-Assisted Attacks in the Wild - How attackers are using AI to run intrusions  build malware  and go after AI tools and credentials | 141 |
-| malware_download | 100 |
-| ClearFake | 84 |
-| Bashlite | 64 |
-| Vidar | 63 |
-| Unknown Loader | 49 |
-| WARDENStealer | 46 |
-| Unknown Stealer | 44 |
-| Mirai | 42 |
-| DanaBot | 32 |
-| AsyncRAT | 31 |
+| Unknown malware | 1144 |
+| Remus | 139 |
+| Mirai | 107 |
+| malware_download | 99 |
+| QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments | 78 |
+| ClearFake | 58 |
+| Vidar | 42 |
+| Mozi | 38 |
+| Sliver | 36 |
+| Unknown Stealer | 34 |
+| IClickFix | 26 |
+| VShell | 25 |
 
 ## Ficheros generados
 
 | Fichero | Entradas |
 |---|---:|
-| `wazuh/cti_ip` | 839 |
-| `wazuh/cti_dominio` | 393 |
-| `wazuh/cti_url` | 383 |
-| `wazuh/cti_hash` | 711 |
-| `wazuh/cti_cve_kev` | 18 |
-| `splunk/cti_ip.csv` | 839 |
-| `splunk/cti_dominio.csv` | 393 |
-| `splunk/cti_url.csv` | 383 |
-| `splunk/cti_hash.csv` | 711 |
-| `splunk/cti_cve_kev.csv` | 18 |
-| `sentinel/CTI_Ip.csv` | 839 |
-| `sentinel/CTI_Dominio.csv` | 393 |
-| `sentinel/CTI_Url.csv` | 383 |
-| `sentinel/CTI_Hash.csv` | 711 |
-| `elastic/cti_ip.ndjson` | 839 |
-| `elastic/cti_dominio.ndjson` | 393 |
-| `elastic/cti_url.ndjson` | 383 |
-| `elastic/cti_hash.ndjson` | 711 |
+| `wazuh/cti_ip` | 1144 |
+| `wazuh/cti_dominio` | 261 |
+| `wazuh/cti_url` | 443 |
+| `wazuh/cti_hash` | 253 |
+| `wazuh/cti_cve_kev` | 40 |
+| `splunk/cti_ip.csv` | 1144 |
+| `splunk/cti_dominio.csv` | 261 |
+| `splunk/cti_url.csv` | 443 |
+| `splunk/cti_hash.csv` | 253 |
+| `splunk/cti_cve_kev.csv` | 40 |
+| `sentinel/CTI_Ip.csv` | 1144 |
+| `sentinel/CTI_Dominio.csv` | 261 |
+| `sentinel/CTI_Url.csv` | 443 |
+| `sentinel/CTI_Hash.csv` | 253 |
+| `elastic/cti_ip.ndjson` | 1144 |
+| `elastic/cti_dominio.ndjson` | 261 |
+| `elastic/cti_url.ndjson` | 443 |
+| `elastic/cti_hash.ndjson` | 253 |
 
 ## Como se instala cada una
 
