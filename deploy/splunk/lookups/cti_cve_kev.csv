@@ -1,4 +1,7 @@
 cve,vendor,product,name,date_added,ransomware
+CVE-2026-151754,Barracuda Networks,Email Security Gateway (ESG),Barracuda Email Security Gateway OS Command Injection Vulnerability,2026-12-17,Unknown
+CVE-2026-154269,Drupal,Core,Drupal Core Missing Authorization Vulnerability,2026-12-17,Unknown
+CVE-2026-133146,Ping Identity,PingAM,Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability,2026-12-17,Unknown
 CVE-2022-32793,Apple,Multiple Products,Apple Multiple Products Out-of-Bounds Write Vulnerability,2026-12-16,Unknown
 CVE-2022-26771,Apple,Multiple Products,Apple Multiple Products Out-of-Bounds Write Vulnerability,2026-12-16,Unknown
 CVE-2024-3157,Google,Chromium,Google Chromium Out-of-Bounds Write Vulnerability,2026-12-16,Unknown
@@ -38,4 +41,3 @@ CVE-2026-145693,Microsoft,Exchange Server,Microsoft Exchange Server Improper Neu
 CVE-2026-139934,Microsoft,Azure API Management (APIM),Microsoft Azure API Management Incorrect Authorization Vulnerability,2026-12-04,Unknown
 CVE-2026-80325,Ping Identity,PingIDM,Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability,2026-12-04,Unknown
 CVE-2026-80326,Ping Identity,PingIDM,Ping Identity PingIDM Improper Preservation of Permissions Vulnerability,2026-12-04,Unknown
-CVE-2026-87887,Acronis,Acronis Backup,Acronis Acronis Backup Incorrect Authorization Vulnerability,2026-12-03,Unknown

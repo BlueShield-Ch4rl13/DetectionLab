@@ -3,19 +3,19 @@
 <!-- Generado por tools/sync_cti.py desde ScriptNewsCTI - no editar a mano -->
 
 **Origen:** [ScriptNewsCTI](https://github.com/BlueShield-Ch4rl13/ScriptNewsCTI)  
-**Feed generado:** 2026-12-17 09:22 UTC  
-**Listas generadas:** 2026-12-17T12:10:44Z  
+**Feed generado:** 2026-12-18 03:47 UTC  
+**Listas generadas:** 2026-12-18T11:50:15Z  
 **Filtro aplicado:** nivel minimo `media`, maximo `30` dias de antiguedad
 
 ## Que hay en cada lista
 
 | Indicador | Entradas | Uso previsto |
 |---|---:|---|
-| IP | 1144 | Caza programada, no alerta directa |
-| Dominio | 261 | Caza programada, no alerta directa |
-| URL | 443 | Caza programada, no alerta directa |
-| Hash | 253 | **Alerta directa**: un hash coincide o no |
-| CVE en KEV | 40 | Priorizacion de parcheo y caza de explotacion |
+| IP | 1453 | Caza programada, no alerta directa |
+| Dominio | 1245 | Caza programada, no alerta directa |
+| URL | 899 | Caza programada, no alerta directa |
+| Hash | 786 | **Alerta directa**: un hash coincide o no |
+| CVE en KEV | 42 | Priorizacion de parcheo y caza de explotacion |
 
 ## Por que las IP y los dominios no alertan
 
@@ -29,51 +29,51 @@ mirar. Se despliegan como **consultas de caza programadas con umbral**, en
 El hash es distinto: no comparte infraestructura con nada legitimo, asi que
 va como alerta y ademas sin caducidad.
 
-## Que se descarto del feed (70 de 2171)
+## Que se descarto del feed (136 de 4519)
 
 | Motivo | Descartados |
 |---|---:|
-| nivel bajo | 70 |
+| nivel bajo | 136 |
 
 ## Familias mas presentes
 
 | Amenaza | Indicadores |
 |---|---:|
-| Unknown malware | 1144 |
-| Remus | 139 |
-| Mirai | 107 |
-| malware_download | 99 |
-| QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments | 78 |
-| ClearFake | 58 |
-| Vidar | 42 |
-| Mozi | 38 |
-| Sliver | 36 |
-| Unknown Stealer | 34 |
-| IClickFix | 26 |
-| VShell | 25 |
+| Unknown malware | 1736 |
+| Cobalt Strike | 510 |
+| IClickFix | 505 |
+| AsyncRAT | 501 |
+| DarkComet | 162 |
+| malware_download | 100 |
+| Mirai | 98 |
+| ClearFake | 66 |
+| GhostWaves and GHOSTBLADE: How Coruna and DarkSword Evolved into Multi-Chain iOS Delivery Hubs | 64 |
+| Vidar | 59 |
+| Unknown RAT | 49 |
+| Unknown Loader | 48 |
 
 ## Ficheros generados
 
 | Fichero | Entradas |
 |---|---:|
-| `wazuh/cti_ip` | 1144 |
-| `wazuh/cti_dominio` | 261 |
-| `wazuh/cti_url` | 443 |
-| `wazuh/cti_hash` | 253 |
-| `wazuh/cti_cve_kev` | 40 |
-| `splunk/cti_ip.csv` | 1144 |
-| `splunk/cti_dominio.csv` | 261 |
-| `splunk/cti_url.csv` | 443 |
-| `splunk/cti_hash.csv` | 253 |
-| `splunk/cti_cve_kev.csv` | 40 |
-| `sentinel/CTI_Ip.csv` | 1144 |
-| `sentinel/CTI_Dominio.csv` | 261 |
-| `sentinel/CTI_Url.csv` | 443 |
-| `sentinel/CTI_Hash.csv` | 253 |
-| `elastic/cti_ip.ndjson` | 1144 |
-| `elastic/cti_dominio.ndjson` | 261 |
-| `elastic/cti_url.ndjson` | 443 |
-| `elastic/cti_hash.ndjson` | 253 |
+| `wazuh/cti_ip` | 1453 |
+| `wazuh/cti_dominio` | 1245 |
+| `wazuh/cti_url` | 899 |
+| `wazuh/cti_hash` | 786 |
+| `wazuh/cti_cve_kev` | 42 |
+| `splunk/cti_ip.csv` | 1453 |
+| `splunk/cti_dominio.csv` | 1245 |
+| `splunk/cti_url.csv` | 899 |
+| `splunk/cti_hash.csv` | 786 |
+| `splunk/cti_cve_kev.csv` | 42 |
+| `sentinel/CTI_Ip.csv` | 1453 |
+| `sentinel/CTI_Dominio.csv` | 1245 |
+| `sentinel/CTI_Url.csv` | 899 |
+| `sentinel/CTI_Hash.csv` | 786 |
+| `elastic/cti_ip.ndjson` | 1453 |
+| `elastic/cti_dominio.ndjson` | 1245 |
+| `elastic/cti_url.ndjson` | 899 |
+| `elastic/cti_hash.ndjson` | 786 |
 
 ## Como se instala cada una
 
