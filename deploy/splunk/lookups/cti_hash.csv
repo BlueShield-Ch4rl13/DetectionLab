@@ -1,487 +1,289 @@
 valor,tipo,amenaza,nivel,score,confianza,pais,fuente,visto,edad_dias
-e339ee6dc7c2d6201b57c06934a550431701bcb29602f6d7a22377f11ba8728c,filehash-sha256,Mirai,media,63,75,,ThreatFox,2026-12-20 11:27:42 UTC,1
-f47ea6956e0fdf4d078e297c0a8346596a601d2b35447317156eaf35826cef45,filehash-sha256,Unknown Stealer,media,61,100,,ThreatFox,2026-12-20 16:22:24 UTC,0
-9dad14e8411488aad82e95fdfae6f6733f2bbd6dc5a3705b4ce843c8cf0a3ebd,filehash-sha256,Unknown malware,media,60,100,,ThreatFox,2026-12-20 23:48:14 UTC,0
-25e5d5b73081a8cb4ed47f083f012da609a266ec193488e9a71757a2cd61d17c,filehash-sha256,Unknown Stealer,media,60,100,,ThreatFox,2026-12-20 16:22:36 UTC,0
-f8f7d66e0234972f2c17618f546a56105d47cd78d597de0984ff62f4544e93f9,filehash-sha256,Unknown Stealer,media,60,100,,ThreatFox,2026-12-20 16:22:26 UTC,0
-487685a0adea4bfe6d5e6e53412e9a39fd34ac950607f2103d112b6b75088b5f,filehash-sha256,Unknown Stealer,media,59,100,,ThreatFox,2026-12-20 16:22:30 UTC,0
-1125A2C04CA729FA0C53787F22FE28B561D7EA72E479806F1C99E775B8DD833D,filehash-sha256,Mirai,media,58,75,,ThreatFox,2026-12-21 07:49:26 UTC,0
-52616ed2459e01a8ef93aac103f1f38ce533171536f27e6d30f4cef7b6954101,filehash-sha256,Unknown malware,media,57,75,,ThreatFox,2026-12-21 09:36:27 UTC,0
-b488595615b8ccab623e9f4903ab0cb616bc6d40b2ed4142dc3659eeda657a1d,filehash-sha256,Unknown malware,media,57,75,,ThreatFox,2026-12-21 09:36:26 UTC,0
-013a13a33ba16e7ee238c8133d7973ce80d295dd09384916b3d93b9685d5e672,filehash-sha256,Unknown Stealer,media,57,100,,ThreatFox,2026-12-20 16:22:31 UTC,0
-1fbeed0549aaf6ead58009d4981f0813c794de40db35416dd056d95a7c4fe60f,filehash-sha256,Unknown Stealer,media,57,93,,ThreatFox,2026-12-20 16:22:29 UTC,0
-a58e0a431510bca9215c7f1e2ab6b6b16d8b098ac04aacade1a7c0dc943c09f1,filehash-sha256,Unknown Loader,media,56,95,,ThreatFox,2026-12-21 07:49:23 UTC,0
-9d1041f5389d760499338c05407930171fcc59f4e1b7b45e740369e629350ba3,filehash-sha256,Unknown Stealer,media,56,100,,ThreatFox,2026-12-20 16:22:33 UTC,0
-ee11d4c942d00814008f15882ddadecf205df84f0aedc9a42867c8723262fea7,filehash-sha256,Unknown Stealer,media,56,100,,ThreatFox,2026-12-20 16:22:30 UTC,0
-2992a67c21955118b738d7d9baf48c042e87924aeac4374c37f4ab55d18ff77a,filehash-sha256,Unknown Stealer,media,56,100,,ThreatFox,2026-12-20 16:22:21 UTC,0
-4d76d45a1a82a0bb94a08f4091b96c5b49cbdec53450411a5ff2cdd910804e09,filehash-sha256,Unknown Stealer,media,56,100,,ThreatFox,2026-12-20 16:22:20 UTC,0
-a133e86c6323f60cd497f0f35638d08ecea7f1eba65ed85b4c4a247716eb3e4a,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 09:45:42 UTC,0
-2ed58052ecdba417e28aa400b1326b64f2d1a2096134db7e39a7fd7a3c3f1be4,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 09:45:36 UTC,0
-7d6b7246d32e86574b1a92317fd89f42193a0d359f9c79088dc6273e5b3964a1,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 08:42:25 UTC,0
-21b79708a3adde9ddd22b7c65cc0e4aed350d81216ab9da3578ab4886290574c,filehash-sha256,RevStealer,media,55,100,,ThreatFox,2026-12-21 08:22:24 UTC,0
-6972c001909abe80b87917359573da74533f6b3f8aba758d6f2607afc576454c,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 07:48:24 UTC,0
-0ee008ebe2f0573b583c124642fe939a8d0784beb6c5ef1f1715324333fd6f54,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 07:48:23 UTC,0
-355e468a0dc10b13c7f6b5ffa82b8e6795cd5018d71e0fc57402c1ea6f5e3e09,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 07:48:22 UTC,0
-eb0d696151e1c1b7a36c3707e4212e2a4c550a6c56162c6797bd0a031b9d2d94,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 07:48:21 UTC,0
-a97cb29c0b06032747da312455e334e269f6efc1b5d228d7000aa0e377d7a5fd,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 07:48:21 UTC,0
-e90c48c49713187fc99564947a6e4680d161da0f0653348ccafb537e037fa3e7,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 07:48:20 UTC,0
-06e3491cc827696b2502099050a6911b887b4e3665db3bc85af2768df6941b67,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 07:48:19 UTC,0
-d507f60bb5ccfa375f13755df7b899eea2f8ca861448063c4b6b35f115bf6abd,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 07:48:18 UTC,0
-1a4ec34e433ce36d6d369fbde6d1ac84b5287c2e4a977239a9992cf99f549c33,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 07:48:17 UTC,0
-d3e564aeaa8b3944664a4d2edb8291914d6ec60ac66088fee322a9842261b39e,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 07:22:00 UTC,0
-2fa84eff0507268cbd1138e1b128c86cdd9c129d24ee14d167a59442fb278921,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 07:17:31 UTC,0
-89cb5a02f9f2224b4b8cfd9f419c1f6e84997eb3a1e170cbc2ef2c6776729d70,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 07:16:18 UTC,0
-bced4e40f4e2207f47343e02e3567520db780754ff32344e76ebba5293fb7c54,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 07:15:04 UTC,0
-46f8a1a6bba31313c5e33bd54bea8fa21368e595ea88fcd4375c3a4d240d7fe5,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 06:39:22 UTC,0
-ce2ccc15f0ac6ef2d70e30729b5b41c8c5e6ccecca28e6212d33d6138a36ea1c,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 06:38:08 UTC,0
-52aa31b585ba7269704ce4eef9d487cc4363ae3e5b8a8c0a69e3c299aedba68f,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 06:36:55 UTC,0
-c03688c6eaffe14005e31c22fbf9e0078916278450215af058dd201d58b9037d,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 06:35:41 UTC,0
-f42853b12ad5dd7fde96925f93470d8ef683ac3e986267555dee6aa788c952bb,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 06:34:28 UTC,0
-47d35524066664a8b09bcc910bbc59d3c369ae3fd93486834918baa853039a0d,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 06:33:14 UTC,0
-e0c8a1e7237dbda88721ee99963c8675b317fa4a8ebe1561b99dda0a2853bc07,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 06:32:00 UTC,0
-fee0c9935fa417b83e747938ff7e7db425c719594ae26d1dd766d5a4da443f57,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 06:30:45 UTC,0
-7af143e02471f3c6adfe51492feadb06731a4300517b32dacaad56f20f385148,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 06:29:29 UTC,0
-6b29aaa9538f3379cd73e711f1f7599cd471f6335f1e95fa7bd2552be13f468c,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 06:28:11 UTC,0
-3985823dc9c2a78df4c184f3369047a1b41f21a72406574c2e4b93be5577ba7a,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 06:26:58 UTC,0
-78213ec7a8080987976d721433b373ae4a7f6240349057e9ec8d5ce87dde6d90,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 06:25:43 UTC,0
-dc0cab4cc0ae807d5ef24fa4c1d56163f60fa11a4fe0b77813b5a69c5f504f59,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 06:24:28 UTC,0
-4ac510e44a31233274ba179a4d7e8136cf0e64e2b000e5192d4e133eee3310ef,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-21 06:23:14 UTC,0
-02e5b85bccd3c0c15c4d5e4e11258e7f23e19a2263c4e25d2a76154d777a3461,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 02:40:12 UTC,0
-09b0cbf68b5f4b58434f27ec9b5480b974b6aafddb3092be29db97bf35b323fd,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-20 23:48:10 UTC,0
-b24b1c2c8cb0be414a50f3c0db64dbdaa115a9f98d10f0b12630967f5ae8deb8,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 16:22:19 UTC,0
-0e88f1e4059001a77ae997a1c7b3517bb0e5a178155298cb68ae8b3f3079d70c,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 16:22:19 UTC,0
-dbd423acdf133291a93d6261da373c742552409cd2f0ad7ff2b7685be986123d,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 16:22:18 UTC,0
-876be0b7628e8c43df5cb5acea770ec8e7a2d6bb841644587021ae261f17f865,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 16:22:18 UTC,0
-20c776bc93b9c35033fa66e5c86ec93a86db3638f2f083f95d101303c9db4201,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 16:22:17 UTC,0
-21bfdb523a33c60ce49ab0822e04a0caa271bb14baccee3217f2a6ceabbfd882,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 15:12:24 UTC,0
-7d3011fd7710574496750f02936ee912cf8f42a9258ce3a33a3a5ffe2392bc56,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 15:04:31 UTC,0
-0a9c869a54062d8a82b9528bd5a7f1ba5d84aa579e5e7f5dda7f41fd3ef86234,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 15:04:30 UTC,0
-7047ee5004034b5639cca0b4eb7cbf6dbb32e3a5e1eeb8c191b15101cc2f5bf8,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 15:04:30 UTC,0
-31a6dddcdf9591b57b99c3d7f13ea169710efff03093bbbe96a53a006e5f1716,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 15:04:27 UTC,0
-10ceaf85b9e0b08eeb6933b0282a56c888c338f1e7dcd5676f22a3f0230333ea,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 15:04:27 UTC,0
-672fbbfe20247b54947544ea382826b5b221d45c9911247a32bb5d07afc0bb9e,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 15:04:26 UTC,0
-666cc209e19375c81c5887b4b5039b1af5d8a378da462b6691c4d5cb5adc30c2,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 15:04:26 UTC,0
-daf335db2891fe208bdafe595bb0ff592beafce0ffa393c872c37a14ead8c6a9,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:47 UTC,0
-e9bb1af51112cf30dee538289ba7f6fa6228d57742099173aeaa2804d2103fb3,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:45 UTC,0
-81f5354084966865bb3a21ad62b1b7762155c642e5d910cadb4c900a00e94909,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:44 UTC,0
-532d0ce142857a22fcff498dff179c42e59ff1a44482a5da8ffb9534ebd4b936,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:39 UTC,0
-3f796aa93fa7f65c72c1927310d07248ad189d8a322469534dffad72ee08f098,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:36 UTC,0
-09273f235313df4c39ca874a2b0180865d92c7c1d2ce74b7cf9204ce85e29183,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:36 UTC,0
-8b82b1f34a72e20f452c48a4a2f51b600e5fe076353ed025d47fcc3962712c0d,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:36 UTC,0
-bf1b621bf71e8c7480115314291c02c81fe3bdf3f169a4095681eb133d65f5a0,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:35 UTC,0
-a7802e47cf0ab12ec7a9e905547c6237c779f5adad574c4fbdfc3eac80af1380,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:34 UTC,0
-1074a339e295b39789446c56f2e1fb680081147310990e2e55ddae382b0f05a0,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:32 UTC,0
-70781836aee352870c8624699d2dfaeed4db8e16070a241d98ca2a9fe68c5836,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:27 UTC,0
-5cef3f5ac48841f60b343fbb176cef339a99e25323668e8c51efc804bfe3cc9f,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:27 UTC,0
-107857b19ae4b107a2f495ffeef787339965277b352c18422a07a10cbe162f6b,filehash-sha256,Unknown Loader,media,55,100,,ThreatFox,2026-12-20 14:38:22 UTC,0
-b9d8fda6850e9fe1862c5a63f7437fd5bf5e2d66da501b309acda2c8db24aea3,filehash-sha256,Unknown Loader,media,55,100,,ThreatFox,2026-12-20 14:38:22 UTC,0
-5f2372cf2bfdfe89ac6c2f684bac9f5603cfabd51fc9884ceb5acc4ac0966531,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:13 UTC,0
-08b54179c5928aacf3df4b1a0c45de05a572e701defcb8545f9b0bc8cb9738d1,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:10 UTC,0
-29a8afadb874328689e6508e6761900e2b3190e8f7742f7bc6bd59050fe5d1d5,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:09 UTC,0
-00d822be2a878d72122f46fab4dcf2bece4113a065193b530582a1bc03a8c08a,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:08 UTC,0
-04bbf47048e6fd9f11433748f86c5f95e45a636808ec3d4222304faa0132e3ff,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:07 UTC,0
-c21ca9912fbd6b3d87183400bfc1bff7817f8c159657bec8a9c9e321acd152da,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:07 UTC,0
-c5eb1390a385cc2255cae4314c373412eb9ab76c68d5f9658ba97e81105dae0c,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:07 UTC,0
-638409b61bf9bf99597410f4f0c301fb207de29969d2f054df7c7c3b1e41248d,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:06 UTC,0
-c2ec709d11a9ecc0257b10955d1078b31548fef3c3fbccde2cb853100362c2cb,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:06 UTC,0
-f79adaa51e45a8c7e2c28741836c843ff43731676581bdfe982c4e63dc872d1f,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:06 UTC,0
-2a85217c18da17cfd5aba39775b80ca5791b6725e75f2f431a9ecf2ed6e69c54,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:05 UTC,0
-159225b292e4250a1c8e92e89ae66541f6b82aaab9a68c2add998913c29245c0,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:05 UTC,0
-2499a37d0c4edc148a048065d11fd209f772c740d28ce0ccbaaaf2104a271384,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:05 UTC,0
-5af3cfe3362e10acf71ce3fbe8d4ab14524ebf3c1521d7f7d2f5dad6d653600f,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:04 UTC,0
-5fed3ba8016aeca6e04c32a230d2e32a51f2e0ef0218d9f307c3280373f699e9,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:04 UTC,0
-e2d1c2a0bb84a404c21d1f4247e7ca820dc43756a098041303381dd8a03297be,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:04 UTC,0
-809dea2eaef8c77a9c0696d539231020397a328cba864c3638cc251f3df464a5,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:03 UTC,0
-b6c46ba175531ad1037f41d53ccd9e8e50077c855f281ef5ff33258aa0d9d508,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:02 UTC,0
-afdb29b227a9d139d8666d8227d1ef99aa4680b64e5146ca04debea15b5289f3,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:02 UTC,0
-29e8fda7cbfabe4b8d26b5111b33bb4f46a8e15f6b7df0dfb744351ce520c73e,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:01 UTC,0
-b4591aa33f686f287a8ef15bd1492839c859bc32d96411ac6a447d1aae524a7d,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:01 UTC,0
-f1bba9b941a10842ae14a3e12aed17b15826b12c288665799a1b96612878fd75,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:00 UTC,0
-f72d7910147859336a5e176bc62e49243b0e3d8bae3d555dcd496b30a2b0169d,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:00 UTC,0
-358ba68480938c28598f652b05c74f583c5d28836acc90381009959706337bb6,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:38:00 UTC,0
-1b78ba460c1a42abfa19864ef349f72f70241b707afc6703ad69111503b2e935,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:59 UTC,0
-826e611c5080fba8960184f4f9f0decdfc37da69ec26668153386dd5c26207cf,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:59 UTC,0
-4942c09432a580896718e45090c73c412ba5f8807b567083e487a19ffeb1286d,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:59 UTC,0
-22052650f1c3a75d20081d75afbd1c5dfd45817aa438f21ba1c13e39d94057c8,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:58 UTC,0
-84ead5eaa7e98ef2367916b5d84473c8e6d65707252ce2e7e0844db051360f02,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:58 UTC,0
-e673fffa6708031ba20705f4f0e298949281b899a733a1c7ae1aa537f2e63cef,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:58 UTC,0
-8a5d12585fa26cb9ae20c9b865bb29a6da68c83a0388e7e85eede3dcefda4cde,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:56 UTC,0
-aadccc8e25fcd2cc4f17e705aaea690d92e211c7b75005671d5b040d2680d2e7,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:55 UTC,0
-8643adce864cefd793f6ffdc266a6fd66099847a52ab14409a63e31a4c157310,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:55 UTC,0
-dabe0cc04c548a9f0626f9bd509819a1da4626eb0ce4388baa94ad70e94af700,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:54 UTC,0
-85efb1a05208bf05c7a1d543dd8d3c1a279bdb749b5caef41bec22d65e4d20f6,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:54 UTC,0
-1b6aa08c03bb67958190ee102ba94918b6b2aac739704190f1248b24ed8d2e4b,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:53 UTC,0
-9f37bcadba85d08107b610c6af29820b7f43d18e6b587afaee214c92a13fc36f,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:52 UTC,0
-67edc34f5a1b93c152fd37a0d577f241d7deb57683ee3d134fe4691cb449661e,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:52 UTC,0
-3c6fdc06620dd00e2dba8bdd4bbc0364b53c19bef2fde1db5baed9fb7457b889,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:51 UTC,0
-8e3aee64c47cc125abab892e896361024212e6e3c7d26808aa45a7aee73359a1,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-20 14:37:50 UTC,0
-fda4864f49b676b88d6d2a95741a878d53470f9ac6b352a346d0c6729b043185,filehash-sha256,XMRIG,media,54,95,,ThreatFox,2026-12-21 09:36:28 UTC,0
-6a0fe8eb22ade54faaced56d8e3cb8315dd6f242215d261fecb233c9e7af55fb,filehash-sha256,Mirai,media,54,95,,ThreatFox,2026-12-21 09:36:17 UTC,0
-864cfe7e20071a73e891bcece15e8d7f00a31ced11d8bda7b2033ecb37f6d3ef,filehash-sha256,Mirai,media,54,95,,ThreatFox,2026-12-21 09:36:16 UTC,0
-8247d4a2e5e6ef1ba6a3c8a79a71375fd20756bda7672a5e7a1be37216aa2dac,filehash-sha256,Mirai,media,54,93,,ThreatFox,2026-12-21 09:36:15 UTC,0
-a6e94b6484b715c3550004d1fc45a47e8e41cd115d6ec9a870e116604c5f2cd7,filehash-sha256,Mirai,media,54,93,,ThreatFox,2026-12-21 09:36:14 UTC,0
-deba588c379b6657429e945920d876ccdf64b2aa2457bbeeecf6b4a7d049f053,filehash-sha256,Unknown Loader,media,54,95,,ThreatFox,2026-12-21 08:23:15 UTC,0
-cc62a789dac997db15799d5e324e7eecd2034040fb4e0dfc6e74ff10a61d74f7,filehash-sha256,Mirai,media,54,94,,ThreatFox,2026-12-21 08:23:13 UTC,0
-a00f56f59e9cce16cbb2b1693f55286333cfa9e20ff76a41adddc0cfcf32748e,filehash-sha256,Unknown Loader,media,54,90,,ThreatFox,2026-12-21 08:22:54 UTC,0
-533b3987c34319dedb77f5eab15badb4a8fb1f55f9c826ce09e78804dd860a7a,filehash-sha256,Unknown Loader,media,54,90,,ThreatFox,2026-12-21 08:22:54 UTC,0
-bb362a207561565280fefe0676185bd80e48b0ff6779af06d778fa96e4c2430b,filehash-sha256,Unknown Loader,media,54,90,,ThreatFox,2026-12-21 08:22:53 UTC,0
-1f92fe427af350448430980b497793cc5c5de9c0196142dc475251e6c14c6e2f,filehash-sha256,Unknown Loader,media,54,90,,ThreatFox,2026-12-21 08:22:53 UTC,0
-49ebde365694456a28c7d15611a24cafa284637d45c34b4b61d0aee1f333364f,filehash-sha256,Unknown Loader,media,54,90,,ThreatFox,2026-12-21 08:22:52 UTC,0
-4a8002080f0c045d774aabe960d858d1cb034ecd9a6d895d2c500d713be12e04,filehash-sha256,Unknown malware,media,54,90,,ThreatFox,2026-12-21 08:22:51 UTC,0
-487fb9113d11a7fb17c9c44373ffa338536c4a8a414788525466f8933454bada,filehash-sha256,Unknown Loader,media,54,90,,ThreatFox,2026-12-21 08:22:51 UTC,0
-ee149a058f0bfc8c926888de0c80efe6ce600138437f60b26ef5ea8aa46de0d7,filehash-sha256,Unknown malware,media,54,90,,ThreatFox,2026-12-21 08:22:50 UTC,0
-60b276d248446fed6cd457d15786b2a1ac04c49df25f1e48512e308e7383261c,filehash-sha256,xmrig,media,54,90,,ThreatFox,2026-12-21 08:22:50 UTC,0
-65a74d23fb2b6f0d58f78fea7dc3310c289775aa71da3dd08ae494fc737c7d99,filehash-sha256,Mirai,media,54,95,,ThreatFox,2026-12-21 08:22:26 UTC,0
-4deb652566fdd4f5fb0e20ade5c8bc3aba20bb3403e3a13ceb9b500242d1894e,filehash-sha256,Mirai,media,54,95,,ThreatFox,2026-12-21 08:22:25 UTC,0
-78de45b57420104f0787e0dd1ddfb3c0e838b5ebc4f9b95d1a9af0d34ca3a238,filehash-sha256,RevStealer,media,54,90,,ThreatFox,2026-12-21 08:22:24 UTC,0
-5dd7dcb1992fc942afb67d1250abb270d8b61398404255a5fec8d1abdca1ddde,filehash-sha256,Unknown Stealer,media,54,92,,ThreatFox,2026-12-21 07:48:59 UTC,0
-47c18f5379c278de7bf8c765b853a8386e69f5c9a735bf1673bbd0cc7728b76c,filehash-sha256,Mirai,media,54,95,,ThreatFox,2026-12-21 07:48:58 UTC,0
-6edd49c722052d59a3bc2581e8e2e89a301f8c2cc71653cac83caf7b0e34f716,filehash-sha256,Mirai,media,54,95,,ThreatFox,2026-12-21 07:48:56 UTC,0
-636999ffffeb73a7c65184f668fcb375dbfe0a2be0cff25889a2e4b28ed46a04,filehash-sha256,Unknown RAT,media,54,93,,ThreatFox,2026-12-21 07:48:47 UTC,0
-de9a9d6cc5895f11503c79c641258096666f953016f946b2c2e171fdd27d77b7,filehash-sha256,Mirai,media,54,95,,ThreatFox,2026-12-21 07:48:46 UTC,0
-66ab92eec7808cf8fb52b5b5f12acc567b6f474cdaad76f4d9dc9a11e8fa683c,filehash-sha256,Mirai,media,54,95,,ThreatFox,2026-12-21 07:48:42 UTC,0
-da907bbe165e9db37332dd85304fa5716c809feede8ad1ab0f4671fc06153dcf,filehash-sha256,Unknown Loader,media,54,92,,ThreatFox,2026-12-21 07:48:41 UTC,0
-bd588e6666e52406efe73c37de7318cc08a0dc9fba887a2e944d96dedde5225c,filehash-sha256,Mirai,media,54,95,,ThreatFox,2026-12-21 07:48:40 UTC,0
-851dff22f7adc1eea54973c7526ae7a0b98bd216133b91227fef5c9992906c0f,filehash-sha256,XMRIG,media,54,95,,ThreatFox,2026-12-21 07:48:07 UTC,0
-7f36434ffd28cfbe9d8edc88a6baf1cae22af5408f9c272a0790fc11ed5f5af4,filehash-sha256,Unknown Stealer,media,54,91,,ThreatFox,2026-12-21 07:48:06 UTC,0
-143b55e82bd887462006a5c3c933a4c6efd83259a6a41024c5b9884c8dbd2a32,filehash-sha256,XMRIG,media,54,92,,ThreatFox,2026-12-21 07:48:03 UTC,0
-ff294f6be5f4527b53733fc315c34f1389c4180121682798ac86564ee7bd4f4a,filehash-sha256,XMRIG,media,54,92,,ThreatFox,2026-12-21 07:48:02 UTC,0
-84aa683bdb6cfb314958572e98adb9e40e1415f30cbe4876c0d78d78b26f832e,filehash-sha256,Mirai,media,54,94,,ThreatFox,2026-12-21 07:47:53 UTC,0
-cf31f93e2f4dfb39497addd77890c70ce29f18e4656aca7f4c5f4841119c967a,filehash-sha256,Mirai,media,54,95,,ThreatFox,2026-12-20 19:06:04 UTC,0
-7e20da3c2102e6b98153b310de929916cdfcbe631e071e59bb63e934245e9f76,filehash-sha256,Mirai,media,54,95,,ThreatFox,2026-12-20 19:06:03 UTC,0
-9ac27ebd19ab76fafc35e1e3fcb06b2eb4c5baa07597ee9834e1cf86cead64e2,filehash-sha256,Unknown Loader,media,54,95,,ThreatFox,2026-12-20 19:06:01 UTC,0
-835ce2e6c14a79a5cbf2112ba3a355d93c83e6620eec8d557425fd6e660e9546,filehash-sha256,Mirai,media,54,95,,ThreatFox,2026-12-20 19:05:59 UTC,0
-c92e730ad3dbfe37110a339ebef27a58,filehash-md5,Vidar,media,54,95,,ThreatFox,2026-12-20 18:33:36 UTC,0
-a230c7328c97b93eca9ddcd552c3d1f510386646,filehash-sha1,Vidar,media,54,95,,ThreatFox,2026-12-20 18:33:35 UTC,0
-e8ea1f088f39052cd5659e64e42ea3f2bcfee92133deeb79ba2ddc092ced2a92,filehash-sha256,Vidar,media,54,95,,ThreatFox,2026-12-20 18:33:35 UTC,0
-6d60cbdfc5314d8c0d6a8d557e1a8829,filehash-md5,Coinminer,media,54,95,,ThreatFox,2026-12-20 18:33:34 UTC,0
-cc3b1078b05ae69d258f3f34541b640200d8682e,filehash-sha1,Coinminer,media,54,95,,ThreatFox,2026-12-20 18:33:34 UTC,0
-e9aade700c02820d48c016c4a78e6c8f7569d48a710352d8984156f7bf679ba2,filehash-sha256,Coinminer,media,54,95,,ThreatFox,2026-12-20 18:33:34 UTC,0
-b94e54f58f2e0b7839d8cdccbeea0940,filehash-md5,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:33:34 UTC,0
-f8b8089cf4b4100fb7fba6d6a2ce9dacd30d284d,filehash-sha1,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:33:33 UTC,0
-6f623425980d0d249cc61972bbb92d729954217818f01540ac08511072be9e90,filehash-sha256,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:33:33 UTC,0
-1a5399eeb1caacaaf61f7c760879cbb8,filehash-md5,DCRat,media,54,95,,ThreatFox,2026-12-20 18:33:33 UTC,0
-1f5a1e7d64f4520bec68b6c0d4a9e05f82ddad5b,filehash-sha1,DCRat,media,54,95,,ThreatFox,2026-12-20 18:33:32 UTC,0
-9592649cf08cec665a3515e1f7c988f22751cce90222310d2dd8f09399dd3af9,filehash-sha256,DCRat,media,54,95,,ThreatFox,2026-12-20 18:33:32 UTC,0
-c5b09504e45d81765cd3090e71eff3e7,filehash-md5,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:33:32 UTC,0
-eeb8ff616e81ccae9ecbb33052c021a40d453312,filehash-sha1,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:33:31 UTC,0
-22c4156eac8694346fde7a034d4823e2aa21204d7020a9801a41a3210f2b545d,filehash-sha256,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:33:31 UTC,0
-e2cb8a56b09b191ac5eac761ab9125f2,filehash-md5,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:33:31 UTC,0
-7f8bffe5fe6d86ffc8cad354e83d290ac020c617,filehash-sha1,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:33:31 UTC,0
-905bd211a99cf423867f6e5bc177072760b4775461302e29f8c9237b156df0d6,filehash-sha256,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:33:30 UTC,0
-1a4298f94f2429e7ca0927ec96946cfc,filehash-md5,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:33:30 UTC,0
-d120e1b7cfe0bf075528d6ea43105d1e8f08c405,filehash-sha1,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:33:30 UTC,0
-c534201958c8c7b811498b52c7ffd726d2cff37e49a4ec8eeaaf2cd29006efdf,filehash-sha256,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:33:29 UTC,0
-3fdb2016f85dd7cbcfe52cdb3b1ff59b,filehash-md5,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:29 UTC,0
-0ac56d8a1ef9208ae33a61e1a102dad3bc89e77a,filehash-sha1,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:29 UTC,0
-ecdebb8610337e0242a61bfc36d1cfc248bcceccf13e96a530a2c64daefcba09,filehash-sha256,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:28 UTC,0
-aed0f2a8cbe7456281118db4084b8d92,filehash-md5,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:28 UTC,0
-19096f95b8b687c29c65ee8a5683c98b4174a3ba,filehash-sha1,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:28 UTC,0
-97bdd4854f99b0f632c725fb4a28461973b70c856a18eaf4db32ac4225a437e0,filehash-sha256,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:27 UTC,0
-ded7b82f9c32f93a1c7130286a3000dc,filehash-md5,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:33:27 UTC,0
-3f3baeca64b17b4c97aa65cd96e468bb2d1469bd,filehash-sha1,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:33:27 UTC,0
-6cadb805f360d2b79a2ace1aa2273723db61c5cd2ddd721ebdc03f226c24a110,filehash-sha256,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:33:27 UTC,0
-8ef2dcc082ceba928be9984c5cd7747a,filehash-md5,GOLDBACKDOOR,media,54,95,,ThreatFox,2026-12-20 18:33:26 UTC,0
-4bb104635f08606b8e2d4eea30a4ffb9edb6a19b,filehash-sha1,GOLDBACKDOOR,media,54,95,,ThreatFox,2026-12-20 18:33:26 UTC,0
-bdffcb9beb2ea60385ffff20502d11dd,filehash-md5,BlankGrabber,media,54,95,,ThreatFox,2026-12-20 18:33:25 UTC,0
-acdf1a0922abdf80c2a38a38195d088ae1c653aa,filehash-sha1,BlankGrabber,media,54,95,,ThreatFox,2026-12-20 18:33:25 UTC,0
-8d6465d02a393f975bd3a44c7e5f7a08b1c62bd573a09a3a98afe889229ab49e,filehash-sha256,BlankGrabber,media,54,95,,ThreatFox,2026-12-20 18:33:25 UTC,0
-f9a85a9d035a9d85894cdc343b4b17d7,filehash-md5,Venus Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:24 UTC,0
-f260156d070c7467b420ca1bc934f512079c2f2f,filehash-sha1,Venus Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:24 UTC,0
-2ccc3753ce9f49b6b82b3d2b53b3141bb184fc5a6f9eb51255a033d4bc40dc20,filehash-sha256,Venus Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:24 UTC,0
-809363363fc52e26c57c623001c5ab51,filehash-md5,Supper,media,54,95,,ThreatFox,2026-12-20 18:33:23 UTC,0
-18f197d5dcd5a8bde92776a134f296f9f5d1e2b6,filehash-sha1,Supper,media,54,95,,ThreatFox,2026-12-20 18:33:23 UTC,0
-93e090d4b9ebfb125f826ed92e704942c19f4d5a4cad10521e15ad4954c211cd,filehash-sha256,Supper,media,54,95,,ThreatFox,2026-12-20 18:33:23 UTC,0
-850c9fc1346650140cd2a02802b0862a,filehash-md5,Venus Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:23 UTC,0
-6b30897ee217f803715623701a7793a522440ad7,filehash-sha1,Venus Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:22 UTC,0
-858d00e84208b4c203055920052f211431de89eb0d3a827252d8f52015029333,filehash-sha256,Venus Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:22 UTC,0
-07732648285c68839446f219a323b80c,filehash-md5,Venus Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:21 UTC,0
-13a2c95b38cd70339187394ded35c9fa373c68e4,filehash-sha1,Venus Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:21 UTC,0
-fb8229883a8d917dcf9ebc387cc8e63e519ed83d44b7d267aeb6e5475008eea6,filehash-sha256,Venus Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:21 UTC,0
-c0062443e4aebac345df671b9e36228c,filehash-md5,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:21 UTC,0
-ec5478a174277966e94af0bccacd6a13ca4f5a4b,filehash-sha1,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:20 UTC,0
-5e59b9a8bf03175439a58c9ee6b0ae0fcd2e7657bff3a9651a7dae2396f3a387,filehash-sha256,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:20 UTC,0
-67b7965f292d12fd982d89de14f66177,filehash-md5,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:20 UTC,0
-5e618f10d482223b9b9eeb984e1b885308d7471e,filehash-sha1,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:19 UTC,0
-fc4fd4a6fdcab41ea0f89a97e81f47a2a7328cf853abdc1ff4acb057444cc0ed,filehash-sha256,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:19 UTC,0
-14a0b195dd7cf69f5b521d0b65c1bf65,filehash-md5,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:19 UTC,0
-7a5cf777a6897694934d64cef838ad891646afc2,filehash-sha1,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:18 UTC,0
-020c23e10440206d96ce10a578510f743fe4d71b003a2b8fa0c22b5ea7ed5b9c,filehash-sha256,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:18 UTC,0
-58ce42d7efde1987a769dfed6f48f4f5,filehash-md5,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:18 UTC,0
-a04205bc7f8b45ae6abd9b45da8bdc29ae5eb91c,filehash-sha1,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:17 UTC,0
-16516e458dca0dff7560edb86c4494503a3fb6f2a515ca34d0779cc08938359b,filehash-sha256,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:17 UTC,0
-f63f272416c61024be1dcbc342151738,filehash-md5,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:17 UTC,0
-67c6fb04b0ea24486120362b94f52d0045397085,filehash-sha1,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:16 UTC,0
-93842078234755f7816589453636cf60609732b41f0904b91dde07fa8cf5fa19,filehash-sha256,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:16 UTC,0
-091452d705182920d645372278811fd8,filehash-md5,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:33:15 UTC,0
-73809ccb8956a77a24e54e0d12654fec1160a983,filehash-sha1,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:33:15 UTC,0
-08d404f0363aaf19a59fac7895f28d28bfa6972df00cded3cd6f3fa0d400dd1c,filehash-sha256,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:33:15 UTC,0
-b9ca9a0460cfe879ca0f90464b3896dd,filehash-md5,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:33:14 UTC,0
-aad358de808a85b11a53e9538146e0fa1654e187,filehash-sha1,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:33:14 UTC,0
-a2844f902e887daf457229a442c36d18572a4524e5ba67cd55c1ff4312be141d,filehash-sha256,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:33:13 UTC,0
-58a77ffa73b5510ed0e931cef1b1db37,filehash-md5,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:33:13 UTC,0
-f2eff05b82d1fac7928afc50c9773ea7563d1f3b,filehash-sha1,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:33:13 UTC,0
-1aed24b5a7c07b2483504bc67756cec252c5631be490a053b2881e7f587868ef,filehash-sha256,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:33:12 UTC,0
-7d199ac5909261ea9b0899e2ee1230cb,filehash-md5,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:12 UTC,0
-d20eb1e917940403c174226dfba277bd55c8140d,filehash-sha1,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:12 UTC,0
-ce03ca56b4129ac2620aa2a242da9690f2978d82090ed6548911720a0299a1ea,filehash-sha256,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:11 UTC,0
-59d2cd8f3f2aa22b54195560e83667e3,filehash-md5,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:11 UTC,0
-da0387d78c4443bf18b0e0b99534e045f6f77a6c,filehash-sha1,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:10 UTC,0
-9c23d4525775d4c15497bf941849ab6bb677cb073f050403731933f20653ee46,filehash-sha256,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:10 UTC,0
-b5c8189b65ff3081e8eef07ed4914c5d,filehash-md5,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:10 UTC,0
-add34e54075e86ef0154ee186a9b0dce6a080215,filehash-sha1,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:09 UTC,0
-740c82bd570e0c672743eb5ee038167763717ab057a4fba03990970b279356dc,filehash-sha256,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:09 UTC,0
-43830691a076a14c6085e5253a5d71bd,filehash-md5,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:09 UTC,0
-2d5bf71318f3ab248798684823ee8749e464e6e7,filehash-sha1,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:08 UTC,0
-e76650e9db5e36a1f27270fd0d08345ac5412d8e313369f053718fa4ffc25bfb,filehash-sha256,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:08 UTC,0
-b27d6289508bd62fc57c1d2230cd4c8f,filehash-md5,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:08 UTC,0
-ef693a077638c397862931b05445b34b3cc626c8,filehash-sha1,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:07 UTC,0
-cdd46a73c6964c118978165ded38776dead688b4b3203cec54e162bcad440683,filehash-sha256,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:07 UTC,0
-7da0efb31580392c0fb98a9240b5873c,filehash-md5,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:06 UTC,0
-5b44fd4f971fc2dc329051efbeb89bc5a667769f,filehash-sha1,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:06 UTC,0
-2752f9e95675794077a0db3512fbdb7747ad9061775869c77d4acf82923b4812,filehash-sha256,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:06 UTC,0
-b692fabf18290557d30050a08cedd732,filehash-md5,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:05 UTC,0
-04e52fd13be931a5b0dc1612529edd1172c8d02d,filehash-sha1,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:05 UTC,0
-c8a9cce70b689e703c874a7d1d9ac412a86d93891b985b1d6d7d210209ab8894,filehash-sha256,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:04 UTC,0
-19e8957ba7d700b5672f95c15c335c2c,filehash-md5,Ramnit,media,54,95,,ThreatFox,2026-12-20 18:33:04 UTC,0
-f1b596770353747a9cc49b21db698844619142e1,filehash-sha1,Ramnit,media,54,95,,ThreatFox,2026-12-20 18:33:04 UTC,0
-adba8bf5065c5bbe5ff52c8f650218b1a1307493787fc874a5c049f518548042,filehash-sha256,Ramnit,media,54,95,,ThreatFox,2026-12-20 18:33:03 UTC,0
-701dad9662901b610b5e0fe89bdc5da5,filehash-md5,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:03 UTC,0
-99cb48808974a3fca2ca71988ed8cc463393b54b,filehash-sha1,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:03 UTC,0
-5cd07c51e9142fc488d45728fe17295882bcf563a232704f0fd537f0eea9716c,filehash-sha256,Exile RAT,media,54,95,,ThreatFox,2026-12-20 18:33:02 UTC,0
-819e6f057b6b87174c7f34f882172bda,filehash-md5,DarkEye,media,54,95,,ThreatFox,2026-12-20 18:33:02 UTC,0
-b6f3e727c79a6dd3cb005c39ec9d619646e45aa3,filehash-sha1,DarkEye,media,54,95,,ThreatFox,2026-12-20 18:33:02 UTC,0
-64a97e5fccc129ce7a53288f42a72ed70dce95610ad83497603fa035132d94e4,filehash-sha256,DarkEye,media,54,95,,ThreatFox,2026-12-20 18:33:01 UTC,0
-33a1cd735e46e33a400b70351b758b0d,filehash-md5,Ramnit,media,54,95,,ThreatFox,2026-12-20 18:33:01 UTC,0
-f844877c7cb1336ab8751775399d36cd47bb392e,filehash-sha1,Ramnit,media,54,95,,ThreatFox,2026-12-20 18:33:01 UTC,0
-57f61680a95d6db6bf914208e1cb978bbee6cf499601739812603e60ef061162,filehash-sha256,Ramnit,media,54,95,,ThreatFox,2026-12-20 18:33:00 UTC,0
-e0e6f758df197ec1cd4a2f07511b1aa7,filehash-md5,Venus Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:00 UTC,0
-d7cf60d1ea92aafe07c18238d3714cf3ae3d8779,filehash-sha1,Venus Stealer,media,54,95,,ThreatFox,2026-12-20 18:33:00 UTC,0
-a2f79dda0350330a0a43f8716c223d5a9886578f0ec731d11803c368182dbf82,filehash-sha256,Venus Stealer,media,54,95,,ThreatFox,2026-12-20 18:32:59 UTC,0
-66b8989ebd289dc1c691af8eddf39f6a,filehash-md5,NetWire RC,media,54,95,,ThreatFox,2026-12-20 18:32:59 UTC,0
-300ad7e33c1327995a2e4b6715fa6e91ec392093,filehash-sha1,NetWire RC,media,54,95,,ThreatFox,2026-12-20 18:32:58 UTC,0
-4524fbcfe684ac18e0cbd30d3d8e73d154297aab4231c51f886bf4822aba9ed7,filehash-sha256,NetWire RC,media,54,95,,ThreatFox,2026-12-20 18:32:58 UTC,0
-77984e336a90115278429ae33cf834b2,filehash-md5,NetWire RC,media,54,95,,ThreatFox,2026-12-20 18:32:58 UTC,0
-f1dd3bd4fc5d16534bf12139befb1a6bb0dcaf38,filehash-sha1,NetWire RC,media,54,95,,ThreatFox,2026-12-20 18:32:57 UTC,0
-0eedb4028f039ab831c8d11c99471d853b1472dd7b01e5f188735aeb9859804f,filehash-sha256,NetWire RC,media,54,95,,ThreatFox,2026-12-20 18:32:57 UTC,0
-841b2fed574e487d3794b1bf5eddaf96,filehash-md5,Coinminer,media,54,95,,ThreatFox,2026-12-20 18:32:57 UTC,0
-a4e3c0df46436620b15bca34e282c7a750357f23,filehash-sha1,Coinminer,media,54,95,,ThreatFox,2026-12-20 18:32:56 UTC,0
-75038d32f7a4e1db5d5b8099b5f947b4d3f4a9efe3f83c24083a07873aab72f6,filehash-sha256,Coinminer,media,54,95,,ThreatFox,2026-12-20 18:32:56 UTC,0
-c4ceae1f368fad1a98370e8c3a90cdd6,filehash-md5,stealler,media,54,95,,ThreatFox,2026-12-20 18:32:56 UTC,0
-9afdaf9303c3311045e31412b246afbd62d8b808,filehash-sha1,stealler,media,54,95,,ThreatFox,2026-12-20 18:32:55 UTC,0
-894c349484b38243a73a9b487856e6ff7b1b23e47471eccd7db6583351f38da8,filehash-sha256,stealler,media,54,95,,ThreatFox,2026-12-20 18:32:55 UTC,0
-d9d4e7dbc6058e228f0d1ce52f0c5395,filehash-md5,Coinminer,media,54,95,,ThreatFox,2026-12-20 18:32:55 UTC,0
-b0b59a0478174d1bd193903d4bded627af6391c6,filehash-sha1,Coinminer,media,54,95,,ThreatFox,2026-12-20 18:32:54 UTC,0
-9d5ded8952e0a330128a38777963a6257be31bbf5ee5f2bf8e6cba858435296a,filehash-sha256,Coinminer,media,54,95,,ThreatFox,2026-12-20 18:32:54 UTC,0
-592f73ec1b39d8e8914a0083efaa44ce,filehash-md5,stealler,media,54,95,,ThreatFox,2026-12-20 18:32:54 UTC,0
-69de33f9052c0e736b565099bab37f2e70c6d515,filehash-sha1,stealler,media,54,95,,ThreatFox,2026-12-20 18:32:53 UTC,0
-0b429556744572a1491791aa9639645a27ffa87ce264fc95601ef2fd6f00e88f,filehash-sha256,stealler,media,54,95,,ThreatFox,2026-12-20 18:32:53 UTC,0
-f6c7db43a48a1768d0218f811669b824,filehash-md5,RN Stealer,media,54,95,,ThreatFox,2026-12-20 18:32:53 UTC,0
-76499d737396789bf2b4c6e2f571582d0abc49d7,filehash-sha1,RN Stealer,media,54,95,,ThreatFox,2026-12-20 18:32:52 UTC,0
-14514ee4be9831c4928a1a9e90a21b150936b9f14b0b16043b156c2dbae20991,filehash-sha256,RN Stealer,media,54,95,,ThreatFox,2026-12-20 18:32:52 UTC,0
-396c5d25b6e3851571e1d86fdba53026,filehash-md5,Sliver,media,54,95,,ThreatFox,2026-12-20 18:32:52 UTC,0
-c5ae52419a23526e8526d667c84ddbc32876b318,filehash-sha1,Sliver,media,54,95,,ThreatFox,2026-12-20 18:32:51 UTC,0
-2181a6107ce30f8108a7b332884721bccbf9e6fb9d1dd02a73401bce73a198d1,filehash-sha256,Sliver,media,54,95,,ThreatFox,2026-12-20 18:32:51 UTC,0
-c0ee4f57cc8e5294422555e3dc7c1a2e,filehash-md5,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:32:50 UTC,0
-4f7c4d8cda754a8c3aee05d5d134e8646892e908,filehash-sha1,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:32:50 UTC,0
-4bc504cdc73cd0d4bc3f48a7160851725317f8fb4be3e74e69a774610ff98a34,filehash-sha256,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:32:50 UTC,0
-1b002c67a6670b7758e54482f07cdce2,filehash-md5,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:32:50 UTC,0
-d202c60e4bf992d505bc25d4f5c65b87e28ae7bd,filehash-sha1,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:32:49 UTC,0
-cef03c890c1149d177ebf0ef0a621b5e0b0bc18f12fdb976c099dfb0b66e31cd,filehash-sha256,SalatStealer,media,54,95,,ThreatFox,2026-12-20 18:32:49 UTC,0
-6775c705be5c77bfcee56d0440a0bfc1,filehash-md5,Sliver,media,54,95,,ThreatFox,2026-12-20 18:32:49 UTC,0
-5b5a6dcf6ec20ee9332f81b2be7623d3d25ef8ae,filehash-sha1,Sliver,media,54,95,,ThreatFox,2026-12-20 18:32:48 UTC,0
-e361678d8972e9c7c281f84f348370a47388f1fb6ea9e5532ad407b7f11edf37,filehash-sha256,Sliver,media,54,95,,ThreatFox,2026-12-20 18:32:48 UTC,0
-3c6107730aeab9999352d834fe201e8f,filehash-md5,Sliver,media,54,95,,ThreatFox,2026-12-20 18:32:48 UTC,0
-1b85e0bec32e03ec115667497f6f3c125e474c86,filehash-sha1,Sliver,media,54,95,,ThreatFox,2026-12-20 18:32:48 UTC,0
-43cc24f5f3e1ce6b06b74c99c9dc638a9b3ae3473ae705416ab8d496b0b1581a,filehash-sha256,Sliver,media,54,95,,ThreatFox,2026-12-20 18:32:47 UTC,0
-b8ae9f346b192a1e8fc19424bd985860,filehash-md5,ValleyRAT,media,54,95,,ThreatFox,2026-12-20 18:32:47 UTC,0
-3189bf1e52924889702539b7e64ce76b4044fe7a,filehash-sha1,ValleyRAT,media,54,95,,ThreatFox,2026-12-20 18:32:46 UTC,0
-3079b9997120833e642cb5bb34d4fe2239e272824701c70aca988c09ec1a5c5e,filehash-sha256,ValleyRAT,media,54,95,,ThreatFox,2026-12-20 18:32:46 UTC,0
-48406b4379fac2c5887b9fefb163ccd5,filehash-md5,Nanocore RAT,media,54,95,,ThreatFox,2026-12-20 18:32:46 UTC,0
-e37c0a925c9410527a4bb3b2cb48504d28169d66,filehash-sha1,Nanocore RAT,media,54,95,,ThreatFox,2026-12-20 18:32:46 UTC,0
-ac5051f287c87056b9016c7c5b59d60070f61fc76a2a2f250d0cd168cacab6c0,filehash-sha256,Nanocore RAT,media,54,95,,ThreatFox,2026-12-20 18:32:45 UTC,0
-53346bd0f1b91571ccdfe4b7cb51f11f,filehash-md5,ValleyRAT,media,54,95,,ThreatFox,2026-12-20 18:32:45 UTC,0
-08ed67dc3452142d415be15520d750ed87976b4c,filehash-sha1,ValleyRAT,media,54,95,,ThreatFox,2026-12-20 18:32:45 UTC,0
-06d1c94140c605a78fa65842048cf2bac8b3eec7fc0904b1e1d0b76ece5b2583,filehash-sha256,ValleyRAT,media,54,95,,ThreatFox,2026-12-20 18:32:44 UTC,0
-7609c2a1da5f1ed9b5beae434d69963d,filehash-md5,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:32:44 UTC,0
-e52c7532c7eb9239881a77c07200344816d6a134,filehash-sha1,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:32:44 UTC,0
-98ed10e7e91b5f75e70eb484717579d782bec88da9eb9d884dad164cbf010091,filehash-sha256,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:32:43 UTC,0
-133e6aef76ca274130cbecc37a44d80c,filehash-md5,Ghost RAT,media,54,95,,ThreatFox,2026-12-20 18:32:43 UTC,0
-eb8ceba1b4705d59ad6da28c85e064d74d8ca8df,filehash-sha1,Ghost RAT,media,54,95,,ThreatFox,2026-12-20 18:32:43 UTC,0
-e0958f74d6d1a255218b1cc20f2cb3fb29c1f6a511f06a30edf0c1f4756f883c,filehash-sha256,Ghost RAT,media,54,95,,ThreatFox,2026-12-20 18:32:42 UTC,0
-01c383c675c1f2d3f0ff4223a07a30e2,filehash-md5,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:32:42 UTC,0
-428a40e9e2ba775cd48dcf4f89c3329dd4a25c70,filehash-sha1,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:32:42 UTC,0
-294112c183efc89718fdb77671da1f95e58e533494f72650f867f403c3c432b0,filehash-sha256,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:32:41 UTC,0
-50526f7f26e09976388527dc840eae73,filehash-md5,ValleyRAT,media,54,95,,ThreatFox,2026-12-20 18:32:41 UTC,0
-2e4a0bb5fe6920be41b79fa63c149466e4789429,filehash-sha1,ValleyRAT,media,54,95,,ThreatFox,2026-12-20 18:32:41 UTC,0
-b138eb7466ad0a22f8f5ecc315d71a3ed47cebf5b3cbcb0bc14d3466bc61d2c4,filehash-sha256,ValleyRAT,media,54,95,,ThreatFox,2026-12-20 18:32:40 UTC,0
-a1a359132418b98be7c21ac5f78009e6,filehash-md5,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:32:40 UTC,0
-864da7b9310a7c928e98ccbf01064411b3622f25,filehash-sha1,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:32:40 UTC,0
-3425eb676f0119e49e58d3413939ec4013fafa8d644e2c0c2e6e7f31966ed7b6,filehash-sha256,Raven Stealer,media,54,95,,ThreatFox,2026-12-20 18:32:39 UTC,0
-05b476f7504a8d013b2da5cc2369d5aa,filehash-md5,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:32:39 UTC,0
-f439260479abca6e2edcb3ad69f458e41d709355,filehash-sha1,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:32:39 UTC,0
-019a625e0c65ff349ca2f1b199013c602c88ce1bca61e9ff27f17de38ca93284,filehash-sha256,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:32:38 UTC,0
-0e461a8f4b88cf76fa2d9143ecf2f7ae,filehash-md5,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:32:38 UTC,0
-49221293f00abe745639491cd2627c63f387d36f,filehash-sha1,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:32:37 UTC,0
-dfda86a2cf2735d4a1febb919e0048daca40b6ccd1e1d2a225bcbd98f240326a,filehash-sha256,NjRAT,media,54,95,,ThreatFox,2026-12-20 18:32:37 UTC,0
-879061c6e9b0b15672c6c0dfb5eba811,filehash-md5,ValleyRAT,media,54,95,,ThreatFox,2026-12-20 18:32:37 UTC,0
-faebf21a4e07cf9ff45b544f355333f7b3755e7e,filehash-sha1,ValleyRAT,media,54,95,,ThreatFox,2026-12-20 18:32:36 UTC,0
-06536c79f9e86459c40305217642389d8b71c682e3479abb7363ac31ba10bf2d,filehash-sha256,ValleyRAT,media,54,95,,ThreatFox,2026-12-20 18:32:36 UTC,0
-78e472bd4017c28bab8ba0196e072818,filehash-md5,AsyncRAT,media,54,95,,ThreatFox,2026-12-20 18:32:36 UTC,0
-0796df235dbf16bf1b1d3003afe56f292f04b322,filehash-sha1,AsyncRAT,media,54,95,,ThreatFox,2026-12-20 18:32:35 UTC,0
-be512dd07adf9e3207582545c6b33ecb00b0a7987c11424609f53464aa57b170,filehash-sha256,AsyncRAT,media,54,95,,ThreatFox,2026-12-20 18:32:35 UTC,0
-f306d1e25e214e4f79980a9895908a2c,filehash-md5,Coinminer,media,54,95,,ThreatFox,2026-12-20 18:32:35 UTC,0
-52f19d45a98e7c7c9eeabfb76ae3c7a3b82c9474,filehash-sha1,Coinminer,media,54,95,,ThreatFox,2026-12-20 18:32:34 UTC,0
-606b8c73643c59829a0af4e77b67b5ea3c9f19e71c4efa2369762a6ca970d984,filehash-sha256,Coinminer,media,54,95,,ThreatFox,2026-12-20 18:32:34 UTC,0
-a2a4c35d2aa342f9a36fdf0c0c4a7c81,filehash-md5,GoldenEye,media,54,95,,ThreatFox,2026-12-20 18:32:34 UTC,0
-b2b13069c7a18917a3aeb0aa4b5df371da4662c9,filehash-sha1,GoldenEye,media,54,95,,ThreatFox,2026-12-20 18:32:33 UTC,0
-90cd9aa72ec477e27069b5b0ad239c664f4f718e424d24efbb669cb5c57952aa,filehash-sha256,GoldenEye,media,54,95,,ThreatFox,2026-12-20 18:32:33 UTC,0
-76044fecd4a26119edb2daccf7eae57a,filehash-md5,Coinminer,media,54,95,,ThreatFox,2026-12-20 18:32:32 UTC,0
-b1a38b2b44dd595c8f482e18fc4615b1fc9df130,filehash-sha1,Coinminer,media,54,95,,ThreatFox,2026-12-20 18:32:32 UTC,0
-232e9c80008bc3ee87185f55f8ede6057a76310b64955fc00e1dc35e56c97f6b,filehash-sha256,Coinminer,media,54,95,,ThreatFox,2026-12-20 18:32:32 UTC,0
-ca298095e874ad46e9465dcfb6d9c9aa,filehash-md5,ValleyRAT,media,54,95,,ThreatFox,2026-12-20 18:32:31 UTC,0
-790d0a4db2afd2801d976a52a37016f5881256cc,filehash-sha1,ValleyRAT,media,54,95,,ThreatFox,2026-12-20 18:32:31 UTC,0
-688f2c6309be5c9d7a62d21a3c3037c63b0282c043e60d7c34e5c13ebbd98914,filehash-sha256,ValleyRAT,media,54,95,,ThreatFox,2026-12-20 18:32:30 UTC,0
-d3e03bd8dae2e2ab2bdea706b688dc84,filehash-md5,WannaCryptor,media,54,95,,ThreatFox,2026-12-20 18:32:30 UTC,0
-c86624f353e832f752e0f80a34ec58c9148c98f2,filehash-sha1,WannaCryptor,media,54,95,,ThreatFox,2026-12-20 18:32:30 UTC,0
-5a57025bba3a5d733396e304ae16294b96e544bf437809197b8292b5c540a923,filehash-sha256,WannaCryptor,media,54,95,,ThreatFox,2026-12-20 18:32:29 UTC,0
-7488801d785f31a0f5e5a42382d48a73d87c350ec15ea7e007890227f5d885ba,filehash-sha256,ClearFake,media,54,90,,ThreatFox,2026-12-20 17:31:37 UTC,0
-f877bcc08aab0edf92d67165f7bac23bf6b43c3c2c4de1ebd14e1998740a09a0,filehash-sha256,Unknown RAT,media,54,95,,ThreatFox,2026-12-20 14:38:43 UTC,0
-c679d4af03bd40cc3852692e586481ab7c4373ef02d0815260d79e774d45c654,filehash-sha256,Unknown Loader,media,54,93,,ThreatFox,2026-12-20 14:38:43 UTC,0
-ef08f2d28f6ee63fbc285f9961a37b3df2e1107c711b1c635317725208f25cd3,filehash-sha256,Unknown RAT,media,54,95,,ThreatFox,2026-12-20 14:38:42 UTC,0
-d0e881c244d998af593518c55c1f0d291d54c79de284305add264692f3b22a9d,filehash-sha256,Unknown RAT,media,54,92,,ThreatFox,2026-12-20 14:38:41 UTC,0
-9cd2371c68645f728b433ad9c1796fe2ff53ed52dbe7be478c13c053219f93da,filehash-sha256,Unknown Loader,media,54,92,,ThreatFox,2026-12-20 14:38:15 UTC,0
-10b81328f214c25913b417378749f774bd3f454ac036c3b6a519e36490513272,filehash-sha256,RevStealer,media,54,90,,ThreatFox,2026-12-20 11:27:55 UTC,1
-39b1042a5b02f3925141733c0f78b64f9fae71a37041c6acc9a9a4e70723a0f1,filehash-sha256,Prometei,media,52,80,,ThreatFox,2026-12-21 08:22:38 UTC,0
-48fe0244b4148e880cf7fdba54411d74e8ae201cf41164e6a9d81e94e3d264df,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 09:36:28 UTC,0
-b34dc6f21a5254c24029356e1129ad3d50ee670937d9d2f4c3107f4b05455745,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 09:36:25 UTC,0
-a6824f05db8589a49ff78a27cbe0042fdba1ceac6e2201f77cffa2a9096499a3,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 09:36:24 UTC,0
-1126190d75619d27a2046c481d6c9f4a8c69b055c50c07a2bd06055d6e474116,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 09:36:23 UTC,0
-0d8dfe76fbd3ae0443c75bd7e51b415d30c68544e012af14de0ad1c01ec49614,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 09:36:20 UTC,0
-4369e01a66f96fd55645ac796fcaa8fbb5f17afc284825937ec5d5cb18d084ae,filehash-sha256,Mirai,media,51,75,,ThreatFox,2026-12-21 08:23:14 UTC,0
-d59264c0e6df968e52e05ab829dbb7ca23079d8c36f543f12d1e30aaf95b5b29,filehash-sha256,Mirai,media,51,75,,ThreatFox,2026-12-21 07:49:18 UTC,0
-65f3cee0dd426e9cc42f0ad13e4e1e5421ac326680ccf40c85694be4777458b1,filehash-sha256,Mirai,media,51,75,,ThreatFox,2026-12-21 07:48:39 UTC,0
-cb952af830ac5f27df691f43a923fb762df88b2cfcb181ca332658f3f74f1cb6,filehash-sha256,Unknown Stealer,media,51,75,,ThreatFox,2026-12-21 07:48:29 UTC,0
-70211e633a378f4c81e53890a2c6a1c166399c637810d4d24441c16f1028b22c,filehash-sha256,Unknown Stealer,media,51,75,,ThreatFox,2026-12-21 07:48:28 UTC,0
-2a5ef0d7a18b3068c3a497c87b60ed9d4d2c8d57f9b0b61e8908004214cb2520,filehash-sha256,Unknown Stealer,media,51,75,,ThreatFox,2026-12-21 07:48:28 UTC,0
-5024d8c66b071a772ee93557ad1b3cf95c9af093b73cd09a428bea2415669a7a,filehash-sha256,Unknown Stealer,media,51,75,,ThreatFox,2026-12-21 07:48:27 UTC,0
-4b63dd92d529beb6fc17b76b004af78f951b3e02ef011c9b57a70dd0a149a045,filehash-sha256,Unknown Stealer,media,51,75,,ThreatFox,2026-12-21 07:48:27 UTC,0
-39cff9d16ab1786bb6f4b9ee32854e4e3bc8c4f3fb1eae8b48c4a6467054e2c4,filehash-sha256,Unknown Stealer,media,51,75,,ThreatFox,2026-12-21 07:48:26 UTC,0
-d0f39d5206a1cf19a41ed73a46f1c46d2ac9198daf5143831ace5b2086fe8ef6,filehash-sha256,Mirai,media,51,75,,ThreatFox,2026-12-21 07:48:11 UTC,0
-6a47ec2760e8984be11038e2ef76224215c839a11468a7dae459049eac7d94e1,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-20 19:06:06 UTC,0
-d2a442be9df41be25b2b471719568e22043d91c04720d1f2de8b7e2747743e80,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-20 19:06:05 UTC,0
-ddaf9f4664713b272f78f1d9adc97e0600dd054a04976ae8bcf92081670773cf,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-20 19:06:05 UTC,0
-fa432b5a86561ba890ed919c8b59d2195af371a2af646b46a75abbad64f8d6ee,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-20 19:06:04 UTC,0
-4063f6f482d4f6f075d8301de9d1888628b76e4dceafb63ce07e8c9e4b556fbc,filehash-sha256,Nemesis,media,51,75,,ThreatFox,2026-12-20 14:38:26 UTC,0
-db4fab34020fa72e0793f9ecb34ceb3a756dcbc0aad78054fdc1ff7729d12f8f,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-20 11:27:36 UTC,1
-2363e797dd449d577c7377ba5daf5c3f0e3dd6427688417b67f6ea42b15af24c,filehash-sha256,Aberebot,media,48,50,,ThreatFox,2026-12-21 09:36:18 UTC,0
-597b4234e656f3ae715839bb5796e17a,filehash-md5,Aberebot,media,48,50,,ThreatFox,2026-12-21 09:36:12 UTC,0
-fbc9bf5cc173929b3a34a242be2f82f34f8ca1cf048c51c4b24e879acc22ba4a,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:23:11 UTC,0
-3b007a720c207a9cd54feaf9773bbc275aeb36a065746ee1051d7719c0aea770,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:23:11 UTC,0
-b1bdf582cfb8e1bb24437f3ee088bb1a80542313c5d091d48122ed904b9c98ff,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:23:08 UTC,0
-19d4cccf2b8b3b02d61cedd89fa966243154f9a01470c198525e922683cfe599,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:23:07 UTC,0
-43f58685bb50f4ce7bbd0f415ad68dada9ef68b05d84303c3d51d64a649e5f4b,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:22:39 UTC,0
-0d3c687ffc30e185b836b99bd07fa2b0d460a090626f6bbbd40a95b98ea70257,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:22:38 UTC,0
-3cffe41a87588267544506e3067eadc35a07775061988bf4cf009d64fd8d8388,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:22:38 UTC,0
-71ecfb7bbc015b2b192c05f726468b6f08fcc804c093c718b950e688cc414af5,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:22:37 UTC,0
-3258c34d4606d08291c98071798c41bcfec3395e340652bd859fbeaefe950011,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:22:36 UTC,0
-4678a1cb38257a85f1d9e3d27a0b7af06206b361c5400b05a695bcc8bf3ecb23,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:22:36 UTC,0
-ab5ea6651fa00f33f10de1069c377904acf6d99cc0fabe349b31eeba491f836b,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:22:35 UTC,0
-7a48c93c5cb63a09505a009260d1cca8203285e0c1c6ff5b0df9cbb470820865,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:22:34 UTC,0
-2c94a0882b9fd843646f3b664a6474e9fc7c8112d0c6ba735f1f37105522c16f,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:22:34 UTC,0
-931adaa3c865434597d9380d19910325a28993545b98b436654db8fc6d358cc5,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:22:32 UTC,0
-40e611972fc96288cc0356bd6f980e27addc767f7bfb97940069666f4e8524d5,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:22:32 UTC,0
-d4d4494dc86c3787abbd8a671ac4b449faba9a38b44a486335d974c0d059ca9d,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:22:31 UTC,0
-f60c7f837c837802938f979cb10bc5ed641212c81a0c84e0e55f295218d5055f,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:22:29 UTC,0
-04578a2ad4a28328e95f6986db60a100c6a6ef62d51ce6e09d3af1aaafaa08b5,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 08:22:29 UTC,0
-a071eb9fa658dd13c990346a1b143fa4edc9e1240ee6d185eb7ad11af5f1bbf0,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-20 14:38:14 UTC,0
-ead90362e3f9feb4fd6dbc186a2f7a4d79c84b63416b1140fba5a135c429ddd2,filehash-sha256,WebRTC card skimmer targets furniture stores through RenCommerce's CDN,baja,25,,,OTX,2026-12-19T01:03:22,0
-e62495e1e7195c1dbcec684d15e62944d4986fb2d1d05e1523c3f723ec7f3038,filehash-sha256,WebRTC card skimmer targets furniture stores through RenCommerce's CDN,baja,25,,,OTX,2026-12-19T01:03:22,0
-d75cbe861f66224023c73af9d8173b02f554eee52b7979953869d99aa56c31d0,filehash-sha256,WebRTC card skimmer targets furniture stores through RenCommerce's CDN,baja,25,,,OTX,2026-12-19T01:03:22,0
-ed3c5de5a9a9a3082b3e66d3138e866d26435b3a9eb518ebc05d4242ea77cfa0,filehash-sha256,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-eaf2d843dc23f62130e16e24eeb9025b11bcacb951e8b06e69864aa316e6bd5a,filehash-sha256,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-dea7885448e9a75ab45bd0b08a01f548c37e7d012cd519c4b8a85941d359e26b,filehash-sha256,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-cc35a8c69dec2140c8df50c95ba3b0faa2b83e794846c067265f619966086372,filehash-sha256,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-aa0507d4629f1d74a13bc9b78d486322b9ede87c48d925bff6c4044589e8d43a,filehash-sha256,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-8b2658a47e119be434d91ef43784de82426265541f871adf2d28f03a1f3418ce,filehash-sha256,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-84b732858159de26ba44b079870cdea0e90583c0165e85a840108ec8039ed775,filehash-sha256,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-8232e7c54717dd64532a0942a2e16d59c9713ba73ad4028922b039527515d0b1,filehash-sha256,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-705127c9730dcdebfa0f30103952107098d164d1941c400ea1f3ff454951c225,filehash-sha256,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-2e6d1fbb7b63f4f284931d61a4fe8d7ca796812d14350289e5cab82e9862b48f,filehash-sha256,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-182464195b349309998c3eb07ae16e5fcaa12867f16089c6d946880c9a3ea87c,filehash-sha256,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-101415ccdb892b1d2b567fc719afc063f7844ca517a919a2452989b74f138b1e,filehash-sha256,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-0fa6f0913269fa1390ec1ee288d023b336c2d87ba0b1c06cc5806ae39931ed81,filehash-sha256,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-0a24f3799389010ffe3dccbca13fa9d4a91c429d1e7db5f25a9293263d546dc5,filehash-sha256,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-a67a1ef50ffbd674a20c635c110b5e46d0a5735c,filehash-sha1,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-9dac36d3d735d66539287338691d217bc34937f3,filehash-sha1,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-ce629bdbf4af58f6057efd24a5cece59,filehash-md5,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-c4091f8f3752d06947c9f1ccbca9e5e7,filehash-md5,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-bea2310036b9258dde41df42300ee4ba,filehash-md5,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-3a96d529ea67bc69bc71fbfb5059e5c4,filehash-md5,SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities,baja,25,,,OTX,2026-12-18T20:49:06,0
-e1b8f23f390256f5e162c99a579c871cf2d215d932943fe4096e60c9e200a21f,filehash-sha256,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-afa276e9e3539bf0ba3f946b837fff9013911693b70be4da7118b92f08c7e357,filehash-sha256,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-a161b00ecc60e4c53924921336d394f2fc44b2f8f5929738b3015e420ab0b03b,filehash-sha256,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-a10f2262f00dbabd45ef9c0646537175515b4a11abd6bcb919bca59d1c2bcd3e,filehash-sha256,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-8a21ce8b7448f7fae8e1a4122b581d1c0f91952f32c3c83a313fe9123b139930,filehash-sha256,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-4fea302b4c2c150aa42e2779d15c2101501d0748a5c934d3db225ffd91f320db,filehash-sha256,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-49ae6615e50973ea7775182aa821fa662cf60de79eebb18c6555d93b90040180,filehash-sha256,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-493b20635496708c38c68b2d923fca8816235f7a818d1d81506112515cd2d68e,filehash-sha256,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-29b0b72430d0acdce3e367b80fed4e7b5bc22608aba64fbba071997c3c48f14e,filehash-sha256,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-27c6ce5b3dc4ebda91a54c067542bca3e030572f440dda9a0f28141fa43581e5,filehash-sha256,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-27413dc144e9440717b59f5bd97d973addfb2a82ea6850067bd9f7a04a5bf4c5,filehash-sha256,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-224e1ac4867f1639dbe6c002aab0bf34d6a997fc4dffb020d362dcf85618176a,filehash-sha256,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-6f7c98c071df65bef8af794e30e8933e46c4ea59,filehash-sha1,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-20f65535e993d83411e3a272d8deecea51880da1,filehash-sha1,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-9a0f66df80e178ec2695aeeed7d54365,filehash-md5,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-7159483a5bfa1f5a1b16a439cfc46b03,filehash-md5,Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors,baja,25,,,OTX,2026-12-18T15:15:01,0
-c7513c97463246e693424e64943983bd49e6d8aa86b1e8fb4a98a437ae8bfef1,filehash-sha256,Inside a Gentlemen Ransomware-Linked Intrusion,baja,21,,,OTX,2026-11-21T03:49:51,0
-1b9badb1c646a19cdf101ac4f6fdd23bc61eaab8c9f925eb41848cea9fd0738e,filehash-sha256,Inside a Gentlemen Ransomware-Linked Intrusion,baja,21,,,OTX,2026-11-21T03:49:51,0
-f6cb1b634e69b2f1dda725051df0d93f5c2d60e0,filehash-sha1,Inside a Gentlemen Ransomware-Linked Intrusion,baja,21,,,OTX,2026-11-21T03:49:51,0
-6410edbfa1ac3723650b20b6176f55abf5c621aa,filehash-sha1,Inside a Gentlemen Ransomware-Linked Intrusion,baja,21,,,OTX,2026-11-21T03:49:51,0
-0e67c37e46fd0b0ee2b761e120694cec5ea80a98,filehash-sha1,Inside a Gentlemen Ransomware-Linked Intrusion,baja,21,,,OTX,2026-11-21T03:49:51,0
-0600c2f5b7ec59d2c97f15d39cb0820b,filehash-md5,October 2026 APT Attack Trends Report (Domestic),baja,21,,,OTX,2026-11-20T14:13:38,0
-04e916be70a41dafc11e5719ee237b13,filehash-md5,October 2026 APT Attack Trends Report (Domestic),baja,21,,,OTX,2026-11-20T14:13:38,0
-0258676e0a3ca7eaa2002fbb546c34b8,filehash-md5,October 2026 APT Attack Trends Report (Domestic),baja,21,,,OTX,2026-11-20T14:13:38,0
-0121013a2620f58f26cf153da49002df,filehash-md5,October 2026 APT Attack Trends Report (Domestic),baja,21,,,OTX,2026-11-20T14:13:38,0
-00fb5037e6a111c55f9d6673a103bf0a,filehash-md5,October 2026 APT Attack Trends Report (Domestic),baja,21,,,OTX,2026-11-20T14:13:38,0
-f7951b11be06d59a3e8fdd9bde4f19869978de8385c9107129c635b2cdba5082,filehash-sha256,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-f1e5174084bfded283b9dcf081615478e6941d12b652793197556beb72cc7588,filehash-sha256,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-eb5730784e7d63e1fe38a0bc28be8f2210666662e9a660efcc3282f0489ef870,filehash-sha256,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-c8f9ce4b58acec3ce5640041cbc6d4802e30b2dded4a88766ee2de2cefde45f7,filehash-sha256,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-b7dfd524b305f476eebf5fc05c4689ed105df44e66353b0d21212a2192c9c26c,filehash-sha256,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-b0b636f5c7e40af94aacf9ebd9a696dac57debcd628127414248908562380d33,filehash-sha256,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-68786345f67152eb0d52bb198b5904924cfbdbf50c078432e5329e5d02fc6659,filehash-sha256,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-5a52d6773840fd5ab45d781d572d9fbd6a8dacb08dcda65036ce8b28548a5224,filehash-sha256,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-1b268a08e83839f6e89acf0987657776398de2ba5a323b04b1dd3925ce3a5b45,filehash-sha256,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-19ca4e0e8e7dd62d130afbfed49646f1566dce2633cf937b848d990da3e3e9a2,filehash-sha256,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-16622bb8df60403217ccf8e326e2e9e718e01c85d7b52fe5c5e1cf44d62d25c8,filehash-sha256,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-d8d10d525cfeafb41ee0e6c07c216d65ac13791f,filehash-sha1,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-d8af95050ff9db385adebe7e221870749b095f0f,filehash-sha1,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-ba25b21632128de51ecf2da0070fdf861cfe7437,filehash-sha1,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-f875cf40202e7e02bcaf6a8ff625ba5a,filehash-md5,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-8141103bb8686748ddeb68cf223f79fd,filehash-md5,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-05ee98c97bdd4e362b68effc6ccbb4fb,filehash-md5,UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing,baja,21,,,OTX,2026-11-20T12:48:54,0
-fffe4911159946ef25dc3cf3dd0fe5a02f078c2d9921df2036efdf49ebd202df,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-ffb2791e0e14ce7490b68b17b47a1e7594c98afbba5dafa3a7f8960865a21f13,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-fcbe044ab9dd8e6756346e246eb64d7fda1f1bbc92a49d9bb7331d4d03b10723,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-fbac2c74305c3afc7e81859d53d4bd09869598f7295d73aaabc1c8c53e1e8ad6,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-d1fd3a8ac4ada74b8ccbcdf5134797acff401b7fb50e16549b337781dfe1a486,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-a167d98730cb12904bc6c63d6d7177d16467162b063841d2e7c6e841f3fbdf2c,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-886b3608d05069d314fa6300404de6627f96b13a95c5633f6c91dfc2a545ac87,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-8161292bb577af863ce83f281b9455d7e6746b6e0c64cf6eafb87e5ebdfdc653,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-71c6feeef9ac59d418b2139c421d400f5e0b61a523386fd4d2a802a689f5619b,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-6b7a5f29217e429d1050cb028ad5f375dfe880fc23981dfe5c8e2f29d63988a2,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-585e8a65ae549e62bbd665c3d1ae775f7cb3dc6a6c733c682f66a19825452df4,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-37fdd43074644ec16bd125799bcbf889fa3e5b46a86befad00261a2b6d710583,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-340172627cdf40927784956be784bd2b3f5d1584cb79cf31064f387bbe9acb28,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-274e54a515d5ee3748fa9091b22e44c934c36c4a9afb4391bc934e43b86a630b,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-23cc8eb7ee2a5fb1184d5918fd726af1903effbe841b25c9627ad3ee61cc6006,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-02923d33715e20cf48580a2138d508f9caed730cc7ef4d0d9a49e401509605c8,filehash-sha256,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-dc82e9c22c4a06c6bc03701fce2b55f4f490c651,filehash-sha1,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-bd1e6b647118ba810beb16c105ab02e3c4348425,filehash-sha1,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-b0aac4c9fec08cdcd20c41d5bd3e9a2b927ed79a,filehash-sha1,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-91ee68f83077df2e1679f34723e95d2f,filehash-md5,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-51a6356664c85bd6c2a44414c4bc4367,filehash-md5,N0N Ransomware Group: Victims  Leak Site  TTPs & IOCs,baja,21,,,OTX,2026-11-20T12:37:39,0
-66b51246f648a25aca8150d82900e37568dc67712ea4341afb7929638368acd7,filehash-sha256,Inside the 'Party' Panel: How Fraudsters Rent Android Banking Trojans to Target Indian Bank Customers,baja,21,,,OTX,2026-11-20T10:16:21,1
-5fcd3ff3c0a07651041eb79bd8b04aee37d6848f6b77bbad567b6fa9852215ff,filehash-sha256,Inside the 'Party' Panel: How Fraudsters Rent Android Banking Trojans to Target Indian Bank Customers,baja,21,,,OTX,2026-11-20T10:16:21,1
-927ca44949d7788aa86f9d7f04d7fdacecd1dfb9,filehash-sha1,Inside the 'Party' Panel: How Fraudsters Rent Android Banking Trojans to Target Indian Bank Customers,baja,21,,,OTX,2026-11-20T10:16:21,1
+33390d038a90aed7bcf7f5729e72c6b5a9db3c4d11cdd141216df9e3b9180eb7,filehash-sha256,AMOS,media,60,100,,ThreatFox,2026-12-22 02:28:52 UTC,0
+369c9896d6a3004615de8f12da686ef90bc5f9d70391baafa2385a03a14a1314,filehash-sha256,AMOS,media,60,100,,ThreatFox,2026-12-22 02:27:36 UTC,0
+f76b48ea57bff40ccca8f09dd64dd2d2fb47b5fe59b408ad894b65b198050900,filehash-sha256,AMOS,media,60,100,,ThreatFox,2026-12-22 02:26:22 UTC,0
+7f924bc61a335e8bd3a7785ae5faf0fe07e33d4675fdfdab821bc8e00f8067a9,filehash-sha256,AMOS,media,60,100,,ThreatFox,2026-12-22 02:23:52 UTC,0
+b3486b8d22426fd7f201194aa025ecac340a3318f2bde8b5962c2df220a47c67,filehash-sha256,AMOS,media,60,100,,ThreatFox,2026-12-22 02:17:15 UTC,0
+8f6c15540f8ebbd5da32f459c2cb78ef2d47f1c0d2daa8661be17a233bbc3283,filehash-sha256,AMOS,media,60,100,,ThreatFox,2026-12-22 02:13:44 UTC,0
+ce3f22005cbd3e4aeaccd928a07971fa3da4cfcf0f7ef86b9bdca60d1ce52aea,filehash-sha256,AMOS,media,60,100,,ThreatFox,2026-12-22 02:10:22 UTC,0
+aa0b18508a413999e0be21c8c76b8daba66952c562567498affa310cea7988c1,filehash-sha256,AMOS,media,60,100,,ThreatFox,2026-12-22 02:04:57 UTC,0
+83de517530fe80521a32349a5052dd8dd8095e219bbc88816ce7665a68d17672,filehash-sha256,AMOS,media,60,100,,ThreatFox,2026-12-22 02:01:26 UTC,0
+c84615bfca83ebf85c4e48ee2ded23841046f5eaeaab7867d9b601961d6efdf0,filehash-sha256,Unknown malware,media,59,100,,ThreatFox,2026-12-22 05:03:55 UTC,0
+1360f21c13defb6abfb70dc2302a4790443738bb93954924b8b5f6db630f1696,filehash-sha256,AMOS,media,59,100,,ThreatFox,2026-12-22 02:25:07 UTC,0
+3fe0db771a5f010e9f0900ff8e349609d71d87ac2654559ee71c0c576164bfc2,filehash-sha256,Unknown Loader,media,58,95,,ThreatFox,2026-12-22 05:03:17 UTC,0
+989b42a71e0c0f89a5cfe84918886491036f8edbfb54b9a461e118cc70c6f520,filehash-sha256,Unknown Loader,media,55,100,,ThreatFox,2026-12-22 08:41:22 UTC,0
+246359a93a19e01aa6e340a8de4aa7991a92a38b7218824d8c975a28f2cfd211,filehash-sha256,Unknown Loader,media,55,100,,ThreatFox,2026-12-22 08:41:20 UTC,0
+040aa114edb0380dc480867ccd81a762f9547270efa15315a3dba12e35e11a28,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-22 08:37:59 UTC,0
+50f3eae12f8813bfb17040a06f81cd44233e7a8bb219dfbb488f7ce22564c504,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-22 08:09:34 UTC,0
+b8615e053aa14736257f9917b4e3218c1a6af6ff563299a2afbd3fcf1f737890,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-22 06:36:57 UTC,0
+39baee281798c97f278a2073dc6c8a927c3cafa5d59283b9ea5d687f982bab66,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-22 05:46:11 UTC,0
+1299613cd50b2930aa21ed867a4391606be1bcb6fd19fab40965a66ca689f9ca,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-22 05:46:07 UTC,0
+cbbc8001d4d2374e4b15054f9f2f398238482cc6b5f2dff6a458229a3b0a8e23,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:29 UTC,0
+92fba20fa672b02a1597648aae283ea336e93cbe34dc4ce819aab1cdd33dc79c,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:28 UTC,0
+cbcb7eaba2ca205affc8ae3950894548c38c295cfd5e3098d2fcddbf1f2b8a9a,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:28 UTC,0
+3a00d73ec5be73acec021fe7fa166d57cb0343aac7ca2f1dadff75e2556788b7,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:28 UTC,0
+d347a145bf353ea232534bbdfb939aa2ce7e5d9d150027e11dbcbbd38bbe4b3c,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:27 UTC,0
+bf5a87cda27d138c68f3ff5255161b356ac89ae98b0945bc92b472c637bdb26f,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:27 UTC,0
+14856fd5c2a04367a96a2b0a2001406b9d04df9d3ecc6bdde5eb131af52406d5,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:26 UTC,0
+ef7cbce1e6c593f12c939960d674984b4581222562b2b9de30463302edea3197,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:26 UTC,0
+f655d58092bf5b30b39568b6d4c1ae87003c93ceb68043708221fa2796d1c672,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:26 UTC,0
+e1be723b2785c14ed16d66b803ed43c6f9ea6dabb3f664e730fabe1d03b98a5a,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:25 UTC,0
+811fd55d747bfbf40180aae527a6e935f7b074972810c66f7abbb7dd2e2a9b71,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:25 UTC,0
+4565609083ba783f55814e7a73946457a05f85136e564afee500da57e0ccbdc0,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:25 UTC,0
+43e1bfe9e3e7a144e8985012a7d2a6ed939ab2ce062667e0934b0dc03cc9ef24,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:24 UTC,0
+3937fdca2c1edbc75c7679791cd8f6667f15952131ee83034effcd2fa708b09a,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:23 UTC,0
+d7de2bee4c2dc8fb1f83056b5385c4802231471ddf8d17defc2a05c4c6116cd2,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:21 UTC,0
+f883494519f6269abbc703e1e11fffd03966589de3a49a627674770316cd940a,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:21 UTC,0
+e627cbd95bf9a9ecc479137caedd63d240c5a1944b58282e7ef061afe9843c46,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:20 UTC,0
+758af5213a43b486c4b944e143a08b43f3226f3edc16cfb2d898712a69849ab1,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:19 UTC,0
+414d722bf4f5a70de0cb98f1d7f309ac6043b28ea29ecc44f42b9c203a59798a,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:19 UTC,0
+298e250ea6dd41adc69242309d6d88e764cad30474754a5b5ffa26edbf3367e2,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:03:18 UTC,0
+ebdb6f846957bb8ce52aa88bd48e6882f52462699a1433343c0b8acc04083c93,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:02:41 UTC,0
+06308e3e181cbac59c529a47bcb9addf2b6d242389a781cc00551c5dd071ce57,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:02:41 UTC,0
+14c18b78fda52e56d18b06b9f93a8db4b6885c22a9adc386766dc288c0a4eaf2,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-22 05:02:40 UTC,0
+f22b9d214a0be57ee0a7183376610de9679a682dc8488f0957bb90f0e9142999,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-22 04:50:57 UTC,0
+ff32ac4c36b2ee35a6cb617477e4f59e1bbc1e0e0f6598b3fe7d26c549e1311a,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-22 04:34:22 UTC,0
+74853de22684b68f72d40596749756e6fdcc637452d4efaec7b89329d888b207,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-22 02:30:06 UTC,0
+a7b5f759084c1403bfd24db8e8f1e449172fcb5783bfee65cd02f88af5adedf6,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-22 01:58:19 UTC,0
+8a5f8146dd29c6471b88ed7d5ad0dc61940a1115a8fe4a5c3c6beb0f938654e6,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-22 01:54:44 UTC,0
+1fd3cd10da3603253cb94c1a3a82462c9cdbbb67b91da760ecec2e924399b061,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-22 01:49:57 UTC,0
+61c79767aa2fb61c24951a833f0fa1952c022642233f640794be6441675508f8,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-22 01:46:31 UTC,0
+f03b6cfd17f3080cc72a1cf182eb4c703ca7c86bcf3088e4648a0cc121b9f879,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-22 01:43:18 UTC,0
+bef0f592189cd5296528a3bd5696abc68b0a93eb5afe060436ecb07fe69022f5,filehash-sha256,AMOS,media,55,100,,ThreatFox,2026-12-22 01:30:48 UTC,0
+d4d7c2431d0b1a5bd599504f25d819c1a7fd6466c60751e538a3af71c4b5a333,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 23:11:34 UTC,0
+deb6328da3bd22d141dfcc9fdd44baf3652d051d10756e90b89023cdf2b00468,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 23:11:34 UTC,0
+069b47d2cb6400b08927c860d2dcfca6d52c28c5826c29225300b5df0fdbc1ec,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 23:11:34 UTC,0
+bf54a27405515bb204cd0260aafd1f65b7d7a7cfedb1a3de98d24ef01552f033,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 23:04:15 UTC,0
+f17e40441731fc98ae680ab02d4771c0a357b6b10be1d631154965b6e0ded243,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 23:02:37 UTC,0
+77c3fe57bfe7465d4f60e8de8b34e566f0e93ab7d5ab11c3c44fc872fbb5fcad,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 23:02:37 UTC,0
+14cb0e3bffd68613333e84e41e64579e3dfc104c70d4a3076ee6751948b79aea,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:56:15 UTC,0
+0cd1b99fa18edcc46d144adff58bbb24d8faa5ac8de8e014e678d41ad013c031,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:56:15 UTC,0
+828c9d56be0fbb543739f2e861b9f73d72e912e31cc421c8eb28cc6960679b97,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:56:15 UTC,0
+f8be5aff51a357d55c69adc4343a918707cc8737d402d2f534e16a010fd1798b,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:51:59 UTC,0
+19a602500dc348829fc3ce15ca2f00a8b68bb8fdf0636333f5e3ea8aba77df20,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:51:59 UTC,0
+4b42c6f89cb145ef8cc61278042cb2f3173d903c93f9a11f0c60f615d3dcc855,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:51:59 UTC,0
+914c422158169ce9480f8920d3e397c2f41b49ea6204d74372341e18edb6aa12,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:51:59 UTC,0
+5410b9d9d710cba1507e04680b15aabf6a8d03a5914580e35b6ee500c09dfee6,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:47:16 UTC,0
+8f6a41004367b6d0baba38e8d2d05c554e6693923069dccb18cee1935389f235,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:47:16 UTC,0
+b5d4b3e6ab772d5beaf2b5ca243e47bc07f0e427c89e744843996de97b51f098,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:47:16 UTC,0
+795caa8658c84845741950e79b9096a23cc9151d941be836ccab618d8264f316,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:44:45 UTC,0
+616c569e022a3f31cce5c3abab58f9491c4fe8d09272c1a5770695b6510f00d8,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:44:45 UTC,0
+b8ca9c86bfb6ab98e5083ac5e8c6dc52c309ad68e4b8d1b163c5ee8b570e8054,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:44:45 UTC,0
+27b8a6ce0ce5cd08167b75ab5de3963675265ba6f007174558207753651adf64,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:40:53 UTC,0
+29be40318088827caa6d85e3f9c99fe89ea4551185cee6d222d9047650fb3ae9,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:40:53 UTC,0
+6648b34941a80b2eb0f26930958bbf91ab226ac04bc22ac7cefc1a239e187fac,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:40:53 UTC,0
+847b1783af5a9b6aeebd43b520ed80f704499f75560730f98cd304002863fb53,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:38:27 UTC,0
+903ae8c4bb34dd840f49a9f8d717ca7e4f301c2a005df1f588f8a52e3a6c3c97,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:38:27 UTC,0
+30e4216d8d876f8e2f0acb2f9b156af916677042df7477f9dc5b334b1fb5cca9,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:38:27 UTC,0
+64ebf5472877f808a981af15447ea467378a96236a7f1712a71f7643fc60f907,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:38:27 UTC,0
+77ab0aebc1b92c33de992ef32a97bf3f0c5aebf170a50c4ea1d818cba5e01fb2,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:35:10 UTC,0
+c0fec70b0f3ce0fe793b884093a71ade0c392e22afea6c57ed6f7d3c0325c98a,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:35:10 UTC,0
+5e4ec79897ab46a28bc4da4750107fe9087ad991eeb21710539ff68492d7eb7c,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:35:10 UTC,0
+0d8078fe3972a70bf0ee71ac21f4d10f7fd2665cfa52e4d7279d510bc96c2d0f,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:28:23 UTC,0
+d12846685b64e9fb383aa1b9eda01f291a723efdba861c413365604659287bff,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:28:22 UTC,0
+e98dc17ff229eed0cf3ccc33156194b852c51dbf3eebcbe7c7eb4f2f26c80eb2,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:28:22 UTC,0
+d9d6ed293bc58f8b00a1cab581fe4e02c4699942cf9cc1510a8d4759a1106157,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:22:10 UTC,0
+21154bef0cffaed3980db051bffdd748e65074a9c71762e81c04c4ddc5ba5590,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:22:09 UTC,0
+de34f28bab20343cf334ab2cda7463cf4cdc5bf1998cc88e412ed68ce451f3c7,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:22:09 UTC,0
+4f974ea547cf27d724d6e68ba952d34b4ba74e22c4eadbf32e629c0eb209b1d0,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:17:47 UTC,0
+32cd1c05c09cc0bdb6011af1a028fce4f185d0b166b61c5e7161e2c64467c144,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:17:47 UTC,0
+92ee91f5190afa53ae93743e9a09002b09065a138713da7fd1543dcee9c76cbe,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:17:46 UTC,0
+7730673d79b595a9865ae1493b12b47d09d89381c874bb64019f2d1102aa5fa3,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:14:41 UTC,0
+4de17e547a68015128eb77aa06438966db634c8a38f36bad4cc0e62fc9af3afe,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:14:40 UTC,0
+623731d2dec105d0f81ad6d5800f97f987530be492ffeb88e5989d312346b728,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:14:40 UTC,0
+ea22f4b418fce0f1be848797b5ab3541797499740776ef98d1bd93283812b327,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:10:22 UTC,0
+ddbe890b769dca90ec6791b474881a5178a0672ff5772b248016cc2cea43f44b,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:07:45 UTC,0
+285b2e5a077c5efe96dca7c08b0ee9a937c1ab4fd3da3b5e2055c7703341ca9f,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:07:45 UTC,0
+5b6d92db1bb08995a20ddc469e8d32b8df6ba9685afd4e5ec1c38c7356ae5541,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:05:06 UTC,0
+5774245f29a343587d42b4fcae28c37903756c333e9a604e8412ee5eba516a43,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:02:54 UTC,0
+bf460a0eb92cb40df78bcb226771822c54a98a90da0eeec964275025c18e7ad8,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 22:02:53 UTC,0
+a5792e509437d356bda59ffba7f1ff547215668839cc7387db3e9f480787a797,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:59:09 UTC,0
+6d630116ecb26c4c931c138797de708bdabe76ef67400d6badd678fa8824b090,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:59:09 UTC,0
+8d41489adad186d934f576ac4429e570681f2c9230a52c7a3bf98e1e07dc17e3,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:59:09 UTC,0
+bca67b59b4ec09ad8f7620b6cd045f25135db793ef70ada44aa35f9882ac1892,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:55:11 UTC,0
+738d305d27c6ad726ff9dccc9796cb9767cb5918f541166d5332132a757885ef,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:55:11 UTC,0
+595458e3692756923c738ba9d36c42296ad17ca35ae6dc08030353f15070e8b1,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:55:10 UTC,0
+bc0b32fd1d32908413c11a381ddc05218bdb8e527dfcf4edc651fcd2f7fda695,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:51:54 UTC,0
+d30874bf73ae4a57b0504ed4ca4ee8288708e8efeb2dccc3f863926b522483d0,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:51:54 UTC,0
+fa652696acacca3dbd6c570408590c6523ca32d309db98dd20bfb652ac267cce,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:51:54 UTC,0
+91a9849c2d90f9ab2ab4c027f2d5e0c2401e000679997c1b3c57ebe75f28eeab,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:46:47 UTC,0
+26b53a91b806c98dad919784bbf85ad7b6c77713db2b4173484652a7b34141d8,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:46:47 UTC,0
+4ca517aeb1bcff60c564da0d9be0e763ed8cb53090422a9d45ef39bfd7dfa1f9,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:46:47 UTC,0
+8a99c11f34b1955b19e954369cfd5750c5cc357831187ff942110659fcfac67b,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:46:47 UTC,0
+1ae13b2206db02d3ba7d6061416f03293ec3247a3d069c2470e7d94ea84416f0,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:43:05 UTC,0
+7f8f6268d15d35b676854dbac43f1d1df6823895ee81b13b40334b337027eb69,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:43:05 UTC,0
+8b894e74b0e3c62d748514f98abebeccf5e4dcd21207714dc7eaf05306db3705,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:43:05 UTC,0
+48a1e570787f0e2b36a73be18fb87496af81b49c2fffb361813205c8e04ec467,filehash-sha256,Unknown Stealer,media,55,100,,ThreatFox,2026-12-21 21:43:04 UTC,0
+828088c6a3ff8096518a552b1cb612cf836fd7310a27c765166e405d7188b162,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 20:38:02 UTC,0
+de82a7f2aceb820f44dacd50f0d9b2b922a2ffb41f4d4ae8891c8737036a190b,filehash-sha256,NimBlackout,media,55,100,,ThreatFox,2026-12-21 19:11:24 UTC,0
+35c27676a48d10a48c6e83d35bdb33228d2a4d307b92a5d84bb80ecfaaeb388a,filehash-sha256,Unknown Loader,media,55,100,,ThreatFox,2026-12-21 19:10:42 UTC,0
+508569b8ffd9966f3066dbabbb618db2a69f8e708f7c5e34370684995fa01442,filehash-sha256,Unknown Loader,media,55,100,,ThreatFox,2026-12-21 19:10:42 UTC,0
+4d7cdc4df8dd70cec442749d6d9979c3f557f045ac72130766ca6847d64d9b01,filehash-sha256,Unknown Loader,media,55,100,,ThreatFox,2026-12-21 19:10:41 UTC,0
+8c56e2e69fc805ce2a13c7a4708c934c6f697184e15489e6f56d0b51352c77a9,filehash-sha256,XWorm,media,55,100,,ThreatFox,2026-12-21 15:47:31 UTC,0
+1244443ba50ae5f84d9833140476ab7bf2e8ef33efbe14240c8125a18034bd45,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 13:44:08 UTC,0
+131a34030c2ea214a3d5892ef40eebd8bca59dc91183ab79f1e428aff7943abe,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 12:42:59 UTC,1
+40cfde103896510de1d4251e50595e88d60cd6026fe283304190ab8938c6b875,filehash-sha256,Bundestrojaner,media,55,100,,ThreatFox,2026-12-21 10:49:05 UTC,1
+a133e86c6323f60cd497f0f35638d08ecea7f1eba65ed85b4c4a247716eb3e4a,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 09:45:42 UTC,1
+2ed58052ecdba417e28aa400b1326b64f2d1a2096134db7e39a7fd7a3c3f1be4,filehash-sha256,Unknown malware,media,55,100,,ThreatFox,2026-12-21 09:45:36 UTC,1
+83ace6f5dc94fa4795116d8ca9abddc3b8977048f0f70c828f99c9b7235ef389,filehash-sha256,Unknown Loader,media,54,91,,ThreatFox,2026-12-22 08:41:26 UTC,0
+c49e17ec4a507655ed5d1fee38d19a6c2792150d0bf55e39d28d48e811016211,filehash-sha256,Unknown RAT,media,54,92,,ThreatFox,2026-12-22 05:47:25 UTC,0
+869af4c6a9d85741f7720265ec0f6547a3d9078cc432b9c7dfdb2ba1c4a65a6d,filehash-sha256,Unknown RAT,media,54,92,,ThreatFox,2026-12-22 05:47:23 UTC,0
+39b0603c96f27ddf3f5a715947513fd4dc411679ac0b373466eeec6fbf65363d,filehash-sha256,Unknown Loader,media,54,92,,ThreatFox,2026-12-22 05:04:04 UTC,0
+84a9b1c2ce3df2654a6bf05b82c1e9a640d39514e9f093c8793ac9d33b8125de,filehash-sha256,Unknown RAT,media,54,95,,ThreatFox,2026-12-22 05:03:51 UTC,0
+bb4fd317e25647d1f0ee34436876dfc78096a3dfca4ce9606db359e9db5d4bb9,filehash-sha256,XMRIG,media,54,95,,ThreatFox,2026-12-22 05:02:57 UTC,0
+453686a83b25ef3c89b4fabe9edf1a06e9cee8fb56e25852643842b7b5e0d089,filehash-sha256,ClearFake,media,54,90,,ThreatFox,2026-12-21 21:11:11 UTC,0
+e86e78f63d013a521dfa71b51a1f677df9d94a2846c2c72a916f5180e2c6d2c3,filehash-sha256,XMRIG,media,54,95,,ThreatFox,2026-12-21 19:10:51 UTC,0
+d1b6c040721b0818a295d3857294b24693bacdcaaea4bdbf95dd7a4d88f34a46,filehash-sha256,XMRIG,media,54,95,,ThreatFox,2026-12-21 19:10:50 UTC,0
+b23de3290b31f6dce1196a7d1224b430f4da2d5124e965b80a8dbc1202dc685d,filehash-sha256,XMRIG,media,54,95,,ThreatFox,2026-12-21 19:10:49 UTC,0
+726d72543203b8a3a83826099b28b426b6be636ab5f6cb43225d77c2d1692712,filehash-sha256,XMRIG,media,54,95,,ThreatFox,2026-12-21 19:10:49 UTC,0
+e9d5fc3b532666222b53e4035f041ea555fd73895a4a6aa10a158f3140bdd179,filehash-sha256,PerlBot,media,54,95,,ThreatFox,2026-12-21 19:10:48 UTC,0
+361580e8b7e99ef00b1392c109ad66cc93c13f63a34ae39d1cbff1510d4cca98,filehash-sha256,Unknown Loader,media,54,91,,ThreatFox,2026-12-21 15:15:09 UTC,0
+0d1e424b753629f73f9edc98cd9631b6f9af99d4f331442082f42edce4a47d3b,filehash-sha256,Unknown RAT,media,54,95,,ThreatFox,2026-12-21 13:01:58 UTC,1
+a4778d50307de4ab13e48de90d72b7c5e19b4f9356a611a9faf95cfda0523c46,filehash-sha256,Unknown Loader,media,54,95,,ThreatFox,2026-12-21 13:01:54 UTC,1
+069263bcaa219b5732d1c9e70753afd38e14e10c95e79808ff21fc8e238c47cb,filehash-sha256,Unknown Loader,media,54,91,,ThreatFox,2026-12-21 13:01:54 UTC,1
+8b1e3cc2bc48500b4170d83c8de9a5b3f9fe6ab1ea54a6ccf831e2dac0eee30f,filehash-sha256,Mirai,media,54,96,,ThreatFox,2026-12-21 13:01:52 UTC,1
+7afbfd4430aac85cbb9ce38fd930811be56a4e720eff61f200de044076a47edc,filehash-sha256,Mirai,media,54,96,,ThreatFox,2026-12-21 13:01:51 UTC,1
+1c21bc660bdc3255d51d693f8b02065661e3564bbf70176391084318d6addb8d,filehash-sha256,Unknown Loader,media,54,92,,ThreatFox,2026-12-21 13:01:50 UTC,1
+1bef98fc6561f4223ce9b9e67ea7b72e540ccae767429be7cd7b5d4daa62359a,filehash-sha256,Unknown RAT,media,54,95,,ThreatFox,2026-12-21 13:01:49 UTC,1
+e51477115f82e0e9dc733dd9ceaba10615f0bf2485c151b1a8950397b1b42bcd,filehash-sha256,Unknown RAT,media,54,96,,ThreatFox,2026-12-21 13:01:49 UTC,1
+5377cc9549230022768bfdc682d04e47b6ab03c933c7ae72564fdfbfaded4383,filehash-sha256,Mirai,media,54,96,,ThreatFox,2026-12-21 12:08:39 UTC,1
+e8aadde9e4f51497b79667ce3624fc7815d661a49829ef7a18aecac707fdce23,filehash-sha256,Unknown Loader,media,54,94,,ThreatFox,2026-12-21 12:08:38 UTC,1
+71258f983a7515f2eec17326411e3b92152fc12a2a56d39042868fa599319376,filehash-sha256,Unknown Loader,media,54,93,,ThreatFox,2026-12-21 12:08:37 UTC,1
+1fa3b1a0780fc3a77495b7a02bee178a0887917bab570701575659d46d4dbf60,filehash-sha256,Unknown RAT,media,54,95,,ThreatFox,2026-12-21 12:08:36 UTC,1
+6ca88b01d345464c7991ec3541add896a87e1791bbdb4704dc07ab5ade0f7dee,filehash-sha256,Unknown Loader,media,54,95,,ThreatFox,2026-12-21 10:49:09 UTC,1
+d812284a73bf4c6d2a51c87b192e6dea5181ebf40458ff53391026826c90714e,filehash-sha256,Unknown Loader,media,54,95,,ThreatFox,2026-12-21 10:49:09 UTC,1
+8a5264d5fa794315d5318e298e2166a5c3db1cffb3c5fab95ef8fb7df821103d,filehash-sha256,AdaptixC2,media,52,80,,ThreatFox,2026-12-21 15:15:11 UTC,0
+259290bdf6747509c47e79fa4162e72299dda09fe09aaa213fa510c665bac0b7,filehash-sha256,WannaCryptor,media,51,75,,ThreatFox,2026-12-22 06:22:42 UTC,0
+187d4767c1492c66d24388ebad24bb21401b6188693363114c80de198f8abc2b,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-22 05:04:12 UTC,0
+6ad46cf47e607149a5fd96c0eb5907e1783927b47067afebeddaf1db22204374,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-22 05:04:09 UTC,0
+222111fe853fe1fbf9d04ee11edd7c9e2520bb1c1eac44c67c2a2ff03951faaa,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-22 05:03:22 UTC,0
+5262c0b710af816e7dd0ef46e8cc7559fba5b3afe02aa415b0ceb911e6f1dfd1,filehash-sha256,NimBlackout,media,51,75,,ThreatFox,2026-12-21 19:11:23 UTC,0
+993703dff874d689a2adfaa294c4ab7e210a5c7a7675004a1872e7f920c4da77,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 19:10:53 UTC,0
+a67d3ef1d1ffa4a0d1fc0973611299190acfbbaeac496d4b32accec24847dc1f,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 19:10:52 UTC,0
+b12d5a1e29f21bbbf24b00b23e1e6877b23b0d4cf067ff05aaf7409a6d69d3d5,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 19:10:52 UTC,0
+d13a9719a6c79b07d6c03c8a6cc8e02c2af096ba5e4bb4f63848a90d2fb485c0,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 19:10:47 UTC,0
+3d957123d4b08f46981754003b8af4815552b4b81f8d4132e271201f23c72996,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 19:10:44 UTC,0
+217963b2244460bb91bf0855c91d5c31cae99b7b7051d4dfc8bd42196cf6f932,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 19:10:40 UTC,0
+1d884446e1f95aca785b980195b9fdc2ba59165397d275152236f58e7edb047b,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 19:10:35 UTC,0
+3758233e42fdcded0c774e7ab1f9173ed31692f7c1ac7e74aee63110bde98d0e,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 19:10:33 UTC,0
+b98d295a6c5acdef4b2c7089611c4d1a93bec9e2038f246ea768bd450d9e8002,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 19:10:31 UTC,0
+614dd85f62276dc4e12a77d182755487a17fdb465bfe5535f17081b0d784a09f,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 19:10:30 UTC,0
+d87763f318b551af04d35a2c431280d16822dffc469e918eacfaef726f927ca1,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 19:10:30 UTC,0
+ec3e5fafc13b9593ce242926495cdf44eda268df183a55a99edb150adbd4c5af,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:41 UTC,0
+63a441cdc58eaf69eeb9b294b096349b1b18f992fcef207c8669a7e13aacc7eb,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:40 UTC,0
+f78eee64134aa2fca1d6eecaa8ad2c3bf9e54c232554525ac4783768daa677e1,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:40 UTC,0
+abc0da03c59f60c7f99d40effda14c05057134082b681e776f18d2bbf21cf459,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:39 UTC,0
+36d8620e207adf2f59772cf1835698e925db5f6de9fb213549a836912cb4a4dd,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:38 UTC,0
+367656f18cb56209c5b6bd96bd965bf512939d10f3193d80db0f7f4b4610fb34,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:38 UTC,0
+ebe911d8eb2d2989becc8d9a965749e512914ff2bb42f1199e33c2550da46c56,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:37 UTC,0
+4273a865aef3520d780f3e7de1cb3162d7bd6a0764e9425945e29e5fee437528,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:37 UTC,0
+8dfe6d11d58a6cb2815d280b7c2f96041be593b6d972347838f549c60dc1e7c0,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:37 UTC,0
+2bff74b83dc66fc74df2f527071c1ca80a992ba2b887f6043b09564d1b814213,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:36 UTC,0
+e700cc33025eff1942d3560e7be11bb0a3bdacf4ce5e06a6b5cea9568c602d01,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:36 UTC,0
+538ff6eb626c921a19575b177654cf388bc786174fb3ad43f54060ad1ba87525,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:35 UTC,0
+f2009682ab5f90120505e4dfbeb0aac7e16457a6d97ec3f6bbf3c79e34f789f2,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:35 UTC,0
+192b065887382e2755b2223b6a956ff1670b78d561012e0b1cbf862d90b46559,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:34 UTC,0
+65c0eecf2434144bf74b4c28dcf58f8cc350740e6eb42f4be3c3e5dbd18b68b1,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:34 UTC,0
+20585c00320391b7c13a163a8d86cbe4ca7619ab51fbbd5f9577fea447ae7584,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:33 UTC,0
+1eeb43c8c58b1f765b5c8d7584b7be363112ff8695e6aa1007d90eb17ba171bc,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:32 UTC,0
+b7a991425c6a167d554735396349daf4ce8d43f63f2e80d04e5da754c37357c9,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:32 UTC,0
+5802196b3754817199b22df1c62c8a228f65245c01d0ce009407934db0bd8219,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:32 UTC,0
+d3e92ccb3d89c6402f7f4069ecb9f79198b126787abd1bca7c321d0ad8d8f400,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:31 UTC,0
+d98f8c34d862feada8ea71396b3f37ea2eee486764abc45744123a84252b9d75,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:31 UTC,0
+f0470877320edc1d7ea054b86c9aa2290eb1ef375a0bfd0e205a07a257d5bd3d,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:30 UTC,0
+de9d09f0e26cb4541f5d6788aee22183c6a380a1460f0955171316bbcac5dcb7,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:30 UTC,0
+bf15021cbeba5858a32623e48a0f9110066a947555da3d517acbcba556c4e1df,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:29 UTC,0
+a628b37df526093026862a1180484beece436b5dfba83648551fe57ce9a5dd75,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:28 UTC,0
+c0a3500df2d050acf23a66965915457ad808e91f9a4d7db9f82835fb3ea173af,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:28 UTC,0
+2e0a56efe0d518bb871efd4a37188ee83ced5d5d320bddbc72f4da0b6848d580,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:28 UTC,0
+481140e6c3a8146bb39465f0771ab45fb67a335928aa8f74765c3475734879ff,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:27 UTC,0
+983bdef4ba8564f3eb8ff8c47b7194e21b127371cce6d93e01c28b535d523722,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:27 UTC,0
+6abf63fc1fba859a13d0b4f29e9ca0ac2ce545b3a7a3323e46f0791d23d53cad,filehash-sha256,Bundestrojaner,media,51,75,,ThreatFox,2026-12-21 15:55:27 UTC,0
+b82b727955851ff500ce6e72ee1aff32fdd6566248bf3ce6c4b0eff636b03f7f,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 15:47:28 UTC,0
+81cbe2ffbc6096c0aa689e98799bbaf1abe813103110ebf94042e27420941aaa,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 15:47:28 UTC,0
+fb3221bdfaf9eec3551082a9c2a1f9b56ae798656f93821c232c21712501e8b8,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 15:47:28 UTC,0
+9f7a14b34eb814228bf4e89e2a7b1a4b6a06b11f8217c40e0d3f83ffab268eab,filehash-sha256,Unknown malware,media,51,75,,ThreatFox,2026-12-21 15:47:27 UTC,0
+15b397e53613f7fc721eff1e9a91e73b8421a640428f8e4737f9d2f635066a12,filehash-sha256,Mirai,media,51,75,,ThreatFox,2026-12-21 10:54:53 UTC,1
+c73a434064deacf2e51a13667f853a22b94620f192fc322f512ae745a9dc83da,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-22 06:44:17 UTC,0
+4a83e8d79e80564be2c1082a427016b94e115cef6aec335b9015cca79a5d7456,filehash-sha256,Phantom Stealer,media,48,50,,ThreatFox,2026-12-22 06:22:39 UTC,0
+0fcc726272f5acd84cf5e23b426ad16a1ccefff3aaff762045c37a4ee3487445,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-22 05:04:08 UTC,0
+047789a2bfe09197bc3b8023d0ac23f932fe20d7d4db49cfd3f39a96988348ac,filehash-sha256,AsyncRAT,media,48,50,,ThreatFox,2026-12-22 05:03:51 UTC,0
+c48104caf420b760048570b9d525b5ab2fb07c00c7c7bd83c6fca527004f94af,filehash-sha256,AsyncRAT,media,48,50,,ThreatFox,2026-12-22 05:03:50 UTC,0
+445cf4157b6aea8618ef93b449f0821c3b24732973f26c915c86026782988ee3,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-22 05:03:38 UTC,0
+5af945d36a1ee05a1cbae2875a635e6c95e6ed9f94d8740b0d6fbcb540d00269,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 19:11:26 UTC,0
+c81d3a03c2ed3eb45ef6b3dc068a83d34ec240cedb503c202eaeb5048a4f1c49,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 15:47:30 UTC,0
+aaebec4ee190370a5beda710254bbac2cbadca053084e9ff72dc0b0ccef2eae0,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 13:12:46 UTC,1
+fbe8c9ca858c35c0e0fea0129930134a6392f32239a592e8fa2b165249fd54da,filehash-sha256,Unknown malware,media,48,50,,ThreatFox,2026-12-21 13:01:58 UTC,1
+f796f77d41fe7c2f07e6fcc1ffedd492870733c803ece66b16dfb59bc8113de6,filehash-sha256,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+b5517a2213d4ea9095011717025bf6e6c75976887bb07428e08f4ad896f729c2,filehash-sha256,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+b281406876c7d90d97b6ee19ba812d7a7a6f184207ff50b26ee8ca0e5173c4c1,filehash-sha256,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+9ad082d9e788f6d7870c72f45e64b789a0e44423927ee6a7a04838bc06fec13d,filehash-sha256,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+8c98e2473b551bd169d9348818c84375415d0373352b7baf549e31fe7201abd8,filehash-sha256,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+89c82948859923d17747ff8f6104dfb6add4596995ff6882d403d46f6a7648c9,filehash-sha256,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+5713f05de876d75384eb51c41dfbecaa65725582d89d96e8b878ecb5f8194227,filehash-sha256,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+5550e0862b85a329c07a7011506aa2bf46fb7bf641f68ac66b971ff92a458c97,filehash-sha256,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+35a7f15a14d9b3898a24ae8662f648050e60ed14abf9d8e5eb07b4e6c1e677a5,filehash-sha256,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+2d453e6bb605a42dd8e96265b57b20033a08f623ae81a0c1ccab0dd973e91b2f,filehash-sha256,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+2d0f3b843af70d8a8e9a52bd6fbc98c25d7a4130702d04974ea85fc501c98dcb,filehash-sha256,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+27c9fbf820ef5ce042eea3d5a06c7ec63b3a92b93b4762a71f84f599788680a2,filehash-sha256,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+260d30a876963024d3a0a481b354ca6d9dac002515dbefed5087160111d39153,filehash-sha256,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+1ec69ff66addfeea9f59e602e8bd16c90175505996e52e7feebbef9239c5bf82,filehash-sha256,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+08028c9f9b93be24124569b325d4c63aa22f49b0e1fd4eecbdab57c012874d66,filehash-sha256,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+1f0e89d8530e9f934dba86287d8f40c0e2365231,filehash-sha1,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+c79dfa77d29dc7bd88f6a39efeb5c11a,filehash-md5,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+09b7c60c84c24472572e8d00990194c8,filehash-md5,CryRaster: A Four-Stage npm Attack That Drops a Windows RAT,baja,25,,,OTX,2026-12-21T13:58:54,0
+6f17461b5ac0cc0d59a996eb8f6bd5960ba216dc421791d9ad8fd29160fd43de,filehash-sha256,Inside a new InstallFix campaign delivered via Bing search,baja,25,,,OTX,2026-12-21T13:58:53,0
+6b62b9e6bbbbdbae48a8ffcc3b90ab5da3dac9c7c327009c738db54a21dc0a8e,filehash-sha256,Inside a new InstallFix campaign delivered via Bing search,baja,25,,,OTX,2026-12-21T13:58:53,0
+1cf0b466bf51e19650cc84d393f4d45549e306743865e5eaeb8c0990018273f8,filehash-sha256,Inside a new InstallFix campaign delivered via Bing search,baja,25,,,OTX,2026-12-21T13:58:53,0
+feda5a2697206747694c47dfafc47187460d53122b6918e4d047670a6e6fc185,filehash-sha256,Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS,baja,25,,,OTX,2026-12-21T09:44:26,0
+f9c9daa466d4e45414bb95130d0931ec80b2750c8093f19ab0e4988a71245a75,filehash-sha256,Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS,baja,25,,,OTX,2026-12-21T09:44:26,0
+f6c6e0973ac0fa1ba93c7976b85ef52a8a4bfbf11d17954b34bf5dc73cd0be46,filehash-sha256,Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS,baja,25,,,OTX,2026-12-21T09:44:26,0
+e4b7a0bdd7fd1892bc85e025b6dfd80fedeb8ac5ec080005cb02671db68c55d2,filehash-sha256,Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS,baja,25,,,OTX,2026-12-21T09:44:26,0
+d53079317ca87a4d617e2590192c1acc522ac364f8a8bad690b7eaf79a68c722,filehash-sha256,Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS,baja,25,,,OTX,2026-12-21T09:44:26,0
+d23897cf40167c05f713689b408d0235e0623887a722aaed54cb66a8d85049c5,filehash-sha256,Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS,baja,25,,,OTX,2026-12-21T09:44:26,0
+cc3eba161ec50fead5ed633a259ba5faba92df1bff3aae86d7474376374d315a,filehash-sha256,Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS,baja,25,,,OTX,2026-12-21T09:44:26,0
+ba1014dc121b23081a10fd94cdd97471f86c963d45a62d88faeefb0103db5a3e,filehash-sha256,Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS,baja,25,,,OTX,2026-12-21T09:44:26,0
+af80e8d26f1a6ef3d8662ca79e7db2d80232119ee2adf1752c97c6829f5b164e,filehash-sha256,Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS,baja,25,,,OTX,2026-12-21T09:44:26,0
+9fb5d2f7b0e6fa176cc34dee77706d51126128f9b03291baf31fd834a3b1d63c,filehash-sha256,Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS,baja,25,,,OTX,2026-12-21T09:44:26,0
+9320afe66c18375ed34127874ab1ea7cbaf0e4cd845281da5cb40b515ff05533,filehash-sha256,Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS,baja,25,,,OTX,2026-12-21T09:44:26,0
+8ddf797dfa004354e920a7576c8dd04a032519036a9065c4c6fde12f0163ea72,filehash-sha256,Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS,baja,25,,,OTX,2026-12-21T09:44:26,0
+79b3b8b1760bb33a4040d6c4c7d23937492cc8805c0ed0d65bd0e942ebfe633d,filehash-sha256,Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS,baja,25,,,OTX,2026-12-21T09:44:26,0
+fc200686175559f4544a5de826905f09a68476d889690a3be40ac32356790cb8,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+f8d4142a94269b4258f370ef2292d22a49cd6dee8266a7122f4531e9cc5d9a2f,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+e727d0753d2cd0b2f6eeba4cea53aa10b3ff3ed2afeb78f545fcf6d840f85c3e,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+e69b882218fa2a19fd351741874bfcd10a6ae91076e6a8483795e0e357f8d026,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+cde8dbeaf15250337a03e07a7e257b12b03e5e951885cc69a578545f44425bdd,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+cd1e68583b8b984a9bb5b9f7067077c0e0d8f79da4455c326319e5e5fc6e9c5f,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+ad9575a9ef2dcc9d2fd2a24376c418549d4b3db5564c22b20081d33cf7629e43,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+aa779d811e00a30dfb56b994bdd63424cbf97617af737a218b6aff9f7c3a50f5,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+962be6983f3ed4f1dc4ce117e135cc0a5ab8fc6b5f5aa0284eff8a9def66e338,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+9058388d05d984ca691a23ee70fcdbd3266c5cdc68ebc5aed95c67f1c502bc75,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+854c3e76beb200243ccf6af260e9a2089c2fc545f8f1b34d34c6fe86f2d056c3,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+83eff3e51b69968a4ddd503b0b1dccfa8829d638f2dc00cc69640a29aea814f1,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+72d0b5615b996cbb01b1ca139e627079094f734da48a0435ffd8480a25d0a258,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+67dee1d52189460b88f8ce5ffa76a5c22f86ffd67f8e689118019fce0863c321,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+6543ee9f89d80b2bcf08e98fb8e9e73a4b144a93c7b2a3f28e35de8f7e7a8a80,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+5fcd2c954764ac0888c8ba72fc1cf54db64e8f23f83aeb0786ae5b80438ba926,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+5d2dd9caf2ae4a5083dbec16e688040456cdbc31eaeecbab78188e322ed0415b,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+5abe477517f51d81061d2e69a9adebdcda80d36667d0afabe103fda4802d33db,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+5a2082162852984ffe7e7c501faa6cf473129fcba29406ffb98d55198de4b3a5,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+588887e709459f1d1a8109b089cb3462c6f796d30b6297a1a0fdb3419a3ccbce,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+47a864736764112d7897c76e56d51111ce75b3e46fdbac6933df8a5b29507d17,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+2fdfdd13a0c548bb68c9d5aa8599a9265d4659da3e237fe7a42ac6ac06b9a06a,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+28357d9666a9be36b2ea9ac6007bb8bfbe7e2438e095c1ec40720c4001f47c62,filehash-sha256,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+e674c507ca0c61854c61e316acdf711c790f5d24,filehash-sha1,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+bc61ef6d7ad9ee878028f24d50e9dcf6d7d88bf2,filehash-sha1,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+bae0195648d290c455edbddb702d6014ee3a5041,filehash-sha1,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+9a35e6dcd9ce05835871e451526e74bc5a6a5052,filehash-sha1,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+64e7874cd7a485a6a8892b87ce2172b742a8e477,filehash-sha1,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+49a133337db273f03855af0c5bb64b71b8b2b7b4,filehash-sha1,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+30c4a3e35ca21735a8970eff675be0bc462b7fc7,filehash-sha1,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+1fa071303fb846308571e64727501fb98b1c2be6,filehash-sha1,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+eef8a950952696b018aa9c6da2f5d7ad,filehash-md5,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+b32a250d1ef99bb62dd66cea60311f43,filehash-md5,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+7730897d23790602fd507f684c831351,filehash-md5,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+73d62b96ce17149124a3b5bfc81dc0b6,filehash-md5,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+26b2da88cb95b98b46bb985f67f76154,filehash-md5,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+23b76012b1e522352e99d15e7cf20d9c,filehash-md5,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+10f2bdb54e4d7aa58bae356fcb1c6c77,filehash-md5,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0
+0f001074c5ee21d456c43ac25381b69a,filehash-md5,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,baja,15,,,OTX,2026-11-05T15:22:23,0

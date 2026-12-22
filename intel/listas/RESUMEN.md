@@ -3,19 +3,19 @@
 <!-- Generado por tools/sync_cti.py desde ScriptNewsCTI - no editar a mano -->
 
 **Origen:** [ScriptNewsCTI](https://github.com/BlueShield-Ch4rl13/ScriptNewsCTI)  
-**Feed generado:** 2026-12-21 10:11 UTC  
-**Listas generadas:** 2026-12-21T13:55:42Z  
+**Feed generado:** 2026-12-22 09:58 UTC  
+**Listas generadas:** 2026-12-22T13:16:19Z  
 **Filtro aplicado:** nivel minimo `media`, maximo `30` dias de antiguedad
 
 ## Que hay en cada lista
 
 | Indicador | Entradas | Uso previsto |
 |---|---:|---|
-| IP | 415 | Caza programada, no alerta directa |
-| Dominio | 248 | Caza programada, no alerta directa |
-| URL | 374 | Caza programada, no alerta directa |
-| Hash | 486 | **Alerta directa**: un hash coincide o no |
-| CVE en KEV | 49 | Priorizacion de parcheo y caza de explotacion |
+| IP | 879 | Caza programada, no alerta directa |
+| Dominio | 366 | Caza programada, no alerta directa |
+| URL | 378 | Caza programada, no alerta directa |
+| Hash | 288 | **Alerta directa**: un hash coincide o no |
+| CVE en KEV | 48 | Priorizacion de parcheo y caza de explotacion |
 
 ## Por que las IP y los dominios no alertan
 
@@ -29,51 +29,51 @@ mirar. Se despliegan como **consultas de caza programadas con umbral**, en
 El hash es distinto: no comparte infraestructura con nada legitimo, asi que
 va como alerta y ademas sin caducidad.
 
-## Que se descarto del feed (65 de 1588)
+## Que se descarto del feed (66 de 1977)
 
 | Motivo | Descartados |
 |---|---:|
-| nivel bajo | 65 |
+| nivel bajo | 66 |
 
 ## Familias mas presentes
 
 | Amenaza | Indicadores |
 |---|---:|
-| Unknown malware | 458 |
-| Unknown Stealer | 127 |
-| malware_download | 99 |
-| Unknown Loader | 85 |
-| Mirai | 72 |
-| Vidar | 67 |
-| WARDENStealer | 66 |
-| ClearFake | 52 |
-| Raven Stealer | 30 |
-| RevStealer | 24 |
-| Exile RAT | 24 |
-| AMOS | 23 |
+| Unknown malware | 1000 |
+| IClickFix | 211 |
+| malware_download | 98 |
+| Unknown Stealer | 90 |
+| Unknown Loader | 54 |
+| ClearFake | 51 |
+| Vidar | 46 |
+| New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org | 39 |
+| Mirai | 37 |
+| Bundestrojaner | 31 |
+| SideWinder | 24 |
+| AMOS | 22 |
 
 ## Ficheros generados
 
 | Fichero | Entradas |
 |---|---:|
-| `wazuh/cti_ip` | 415 |
-| `wazuh/cti_dominio` | 248 |
-| `wazuh/cti_url` | 374 |
-| `wazuh/cti_hash` | 486 |
-| `wazuh/cti_cve_kev` | 49 |
-| `splunk/cti_ip.csv` | 415 |
-| `splunk/cti_dominio.csv` | 248 |
-| `splunk/cti_url.csv` | 374 |
-| `splunk/cti_hash.csv` | 486 |
-| `splunk/cti_cve_kev.csv` | 49 |
-| `sentinel/CTI_Ip.csv` | 415 |
-| `sentinel/CTI_Dominio.csv` | 248 |
-| `sentinel/CTI_Url.csv` | 374 |
-| `sentinel/CTI_Hash.csv` | 486 |
-| `elastic/cti_ip.ndjson` | 415 |
-| `elastic/cti_dominio.ndjson` | 248 |
-| `elastic/cti_url.ndjson` | 374 |
-| `elastic/cti_hash.ndjson` | 486 |
+| `wazuh/cti_ip` | 879 |
+| `wazuh/cti_dominio` | 366 |
+| `wazuh/cti_url` | 378 |
+| `wazuh/cti_hash` | 288 |
+| `wazuh/cti_cve_kev` | 48 |
+| `splunk/cti_ip.csv` | 879 |
+| `splunk/cti_dominio.csv` | 366 |
+| `splunk/cti_url.csv` | 378 |
+| `splunk/cti_hash.csv` | 288 |
+| `splunk/cti_cve_kev.csv` | 48 |
+| `sentinel/CTI_Ip.csv` | 879 |
+| `sentinel/CTI_Dominio.csv` | 366 |
+| `sentinel/CTI_Url.csv` | 378 |
+| `sentinel/CTI_Hash.csv` | 288 |
+| `elastic/cti_ip.ndjson` | 879 |
+| `elastic/cti_dominio.ndjson` | 366 |
+| `elastic/cti_url.ndjson` | 378 |
+| `elastic/cti_hash.ndjson` | 288 |
 
 ## Como se instala cada una
 
