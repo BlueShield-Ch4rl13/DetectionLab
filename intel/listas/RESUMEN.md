@@ -3,19 +3,19 @@
 <!-- Generado por tools/sync_cti.py desde ScriptNewsCTI - no editar a mano -->
 
 **Origen:** [ScriptNewsCTI](https://github.com/BlueShield-Ch4rl13/ScriptNewsCTI)  
-**Feed generado:** 2026-12-22 09:58 UTC  
-**Listas generadas:** 2026-12-22T13:16:19Z  
+**Feed generado:** 2026-12-23 09:40 UTC  
+**Listas generadas:** 2026-12-23T12:56:16Z  
 **Filtro aplicado:** nivel minimo `media`, maximo `30` dias de antiguedad
 
 ## Que hay en cada lista
 
 | Indicador | Entradas | Uso previsto |
 |---|---:|---|
-| IP | 879 | Caza programada, no alerta directa |
-| Dominio | 366 | Caza programada, no alerta directa |
-| URL | 378 | Caza programada, no alerta directa |
-| Hash | 288 | **Alerta directa**: un hash coincide o no |
-| CVE en KEV | 48 | Priorizacion de parcheo y caza de explotacion |
+| IP | 1215 | Caza programada, no alerta directa |
+| Dominio | 172 | Caza programada, no alerta directa |
+| URL | 277 | Caza programada, no alerta directa |
+| Hash | 373 | **Alerta directa**: un hash coincide o no |
+| CVE en KEV | 50 | Priorizacion de parcheo y caza de explotacion |
 
 ## Por que las IP y los dominios no alertan
 
@@ -29,51 +29,51 @@ mirar. Se despliegan como **consultas de caza programadas con umbral**, en
 El hash es distinto: no comparte infraestructura con nada legitimo, asi que
 va como alerta y ademas sin caducidad.
 
-## Que se descarto del feed (66 de 1977)
+## Que se descarto del feed (152 de 2189)
 
 | Motivo | Descartados |
 |---|---:|
-| nivel bajo | 66 |
+| nivel bajo | 152 |
 
 ## Familias mas presentes
 
 | Amenaza | Indicadores |
 |---|---:|
-| Unknown malware | 1000 |
-| IClickFix | 211 |
-| malware_download | 98 |
-| Unknown Stealer | 90 |
-| Unknown Loader | 54 |
-| ClearFake | 51 |
-| Vidar | 46 |
-| New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org | 39 |
-| Mirai | 37 |
-| Bundestrojaner | 31 |
-| SideWinder | 24 |
-| AMOS | 22 |
+| Unknown malware | 1233 |
+| ZStealer | 210 |
+| malware_download | 100 |
+| ValleyRAT | 56 |
+| Vidar | 49 |
+| ClearFake | 36 |
+| Unknown Stealer | 34 |
+| Unknown Loader | 28 |
+| AMOS | 25 |
+| Mirai | 23 |
+| Unknown RAT | 18 |
+| CryRaster: A Four-Stage npm Attack That Drops a Windows RAT | 18 |
 
 ## Ficheros generados
 
 | Fichero | Entradas |
 |---|---:|
-| `wazuh/cti_ip` | 879 |
-| `wazuh/cti_dominio` | 366 |
-| `wazuh/cti_url` | 378 |
-| `wazuh/cti_hash` | 288 |
-| `wazuh/cti_cve_kev` | 48 |
-| `splunk/cti_ip.csv` | 879 |
-| `splunk/cti_dominio.csv` | 366 |
-| `splunk/cti_url.csv` | 378 |
-| `splunk/cti_hash.csv` | 288 |
-| `splunk/cti_cve_kev.csv` | 48 |
-| `sentinel/CTI_Ip.csv` | 879 |
-| `sentinel/CTI_Dominio.csv` | 366 |
-| `sentinel/CTI_Url.csv` | 378 |
-| `sentinel/CTI_Hash.csv` | 288 |
-| `elastic/cti_ip.ndjson` | 879 |
-| `elastic/cti_dominio.ndjson` | 366 |
-| `elastic/cti_url.ndjson` | 378 |
-| `elastic/cti_hash.ndjson` | 288 |
+| `wazuh/cti_ip` | 1215 |
+| `wazuh/cti_dominio` | 172 |
+| `wazuh/cti_url` | 277 |
+| `wazuh/cti_hash` | 373 |
+| `wazuh/cti_cve_kev` | 50 |
+| `splunk/cti_ip.csv` | 1215 |
+| `splunk/cti_dominio.csv` | 172 |
+| `splunk/cti_url.csv` | 277 |
+| `splunk/cti_hash.csv` | 373 |
+| `splunk/cti_cve_kev.csv` | 50 |
+| `sentinel/CTI_Ip.csv` | 1215 |
+| `sentinel/CTI_Dominio.csv` | 172 |
+| `sentinel/CTI_Url.csv` | 277 |
+| `sentinel/CTI_Hash.csv` | 373 |
+| `elastic/cti_ip.ndjson` | 1215 |
+| `elastic/cti_dominio.ndjson` | 172 |
+| `elastic/cti_url.ndjson` | 277 |
+| `elastic/cti_hash.ndjson` | 373 |
 
 ## Como se instala cada una
 
