@@ -1,4 +1,8 @@
 cve,vendor,product,name,date_added,ransomware
+CVE-2026-156442,Quantum,CatDV,Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability,2026-12-23,Unknown
+CVE-2026-156441,Quantum,CatDV,Quantum CatDV Server Missing Authentication for Critical Function Vulnerability,2026-12-23,Unknown
+CVE-2026-125615,Six Apart,Movable Type,Six Apart Movable Type OS Command Injection Vulnerability,2026-12-23,Unknown
+CVE-2026-144980,Six Apart,Movable Type,Six Apart Movable Type Observable Discrepancy Vulnerability,2026-12-23,Unknown
 CVE-2026-138442,ServiceNow,ServiceNow AI Platform,ServiceNow AI Platform Unsafe Reflection Vulnerability,2026-12-22,Unknown
 CVE-2026-145459,Apple,iOS and iPadOS,Apple iOS and iPadOS SQL Injection Vulnerability,2026-12-22,Unknown
 CVE-2026-152070,Acronis,Acronis Backup,Acronis Backup Improper Authorization Vulnerability,2026-12-18,Unknown
@@ -43,9 +47,3 @@ CVE-2026-136858,JetBrains,TeamCity,JetBrains TeamCity Authorization Bypass Throu
 CVE-2026-147577,Fortinet,FortiAnalyzer and FortiManager,Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability,2026-12-10,Unknown
 CVE-2026-0342,Palo Alto Networks,PAN-OS,Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability,2026-12-10,Unknown
 CVE-2026-105519,Microsoft,Windows,Microsoft Windows Improper Resolution of Path Equivalence Vulnerability,2026-12-10,Unknown
-CVE-2026-23871,Meta Platforms,WhatsApp,Meta Platforms WhatsApp Improper Input Validation Vulnerability,2026-12-09,Unknown
-CVE-2026-52910,Linux,Kernel,Linux Kernel BPF Reuseport Race Condition Vulnerability,2026-12-09,Unknown
-CVE-2026-142748,Microsoft,.NET Framework,Microsoft .NET Framework Code Injection Vulnerability,2026-12-09,Known
-CVE-2026-145717,F5,BIG-IP APM,F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability,2026-12-09,Unknown
-CVE-2026-144435,F5,AI Guardrails and Red Team,F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability,2026-12-09,Unknown
-CVE-2026-131530,Cisco,Secure Email Gateway,Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability,2026-12-09,Unknown
