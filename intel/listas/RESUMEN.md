@@ -3,18 +3,18 @@
 <!-- Generado por tools/sync_cti.py desde ScriptNewsCTI - no editar a mano -->
 
 **Origen:** [ScriptNewsCTI](https://github.com/BlueShield-Ch4rl13/ScriptNewsCTI)  
-**Feed generado:** 2026-12-27 04:07 UTC  
-**Listas generadas:** 2026-12-27T12:26:59Z  
+**Feed generado:** 2026-12-28 10:55 UTC  
+**Listas generadas:** 2026-12-28T15:16:09Z  
 **Filtro aplicado:** nivel minimo `media`, maximo `30` dias de antiguedad
 
 ## Que hay en cada lista
 
 | Indicador | Entradas | Uso previsto |
 |---|---:|---|
-| IP | 941 | Caza programada, no alerta directa |
-| Dominio | 2435 | Caza programada, no alerta directa |
-| URL | 331 | Caza programada, no alerta directa |
-| Hash | 492 | **Alerta directa**: un hash coincide o no |
+| IP | 507 | Caza programada, no alerta directa |
+| Dominio | 350 | Caza programada, no alerta directa |
+| URL | 446 | Caza programada, no alerta directa |
+| Hash | 570 | **Alerta directa**: un hash coincide o no |
 | CVE en KEV | 43 | Priorizacion de parcheo y caza de explotacion |
 
 ## Por que las IP y los dominios no alertan
@@ -29,51 +29,51 @@ mirar. Se despliegan como **consultas de caza programadas con umbral**, en
 El hash es distinto: no comparte infraestructura con nada legitimo, asi que
 va como alerta y ademas sin caducidad.
 
-## Que se descarto del feed (46 de 4245)
+## Que se descarto del feed (78 de 1951)
 
 | Motivo | Descartados |
 |---|---:|
-| nivel bajo | 46 |
+| nivel bajo | 78 |
 
 ## Familias mas presentes
 
 | Amenaza | Indicadores |
 |---|---:|
-| Unknown malware | 3324 |
+| Unknown malware | 916 |
+| Mirai | 179 |
 | malware_download | 100 |
-| Unknown Loader | 64 |
-| Volant Manticore: Flying Under the Radar | 64 |
-| Mirai | 57 |
-| magecart | 54 |
-| Unknown Stealer | 45 |
-| ClearFake | 38 |
-| Mozi | 37 |
-| Unknown RAT | 36 |
-| VShell | 35 |
+| Vidar | 99 |
+| Unknown Loader | 92 |
+| Unknown RAT | 64 |
+| Mozi | 59 |
+| ClearFake | 51 |
+| IClickFix | 34 |
+| Remcos | 28 |
 | AMOS | 27 |
+| UAC-0184: Goodbye Remcos  Hello ZR Agent | 25 |
 
 ## Ficheros generados
 
 | Fichero | Entradas |
 |---|---:|
-| `wazuh/cti_ip` | 941 |
-| `wazuh/cti_dominio` | 2435 |
-| `wazuh/cti_url` | 331 |
-| `wazuh/cti_hash` | 492 |
+| `wazuh/cti_ip` | 507 |
+| `wazuh/cti_dominio` | 350 |
+| `wazuh/cti_url` | 446 |
+| `wazuh/cti_hash` | 570 |
 | `wazuh/cti_cve_kev` | 43 |
-| `splunk/cti_ip.csv` | 941 |
-| `splunk/cti_dominio.csv` | 2435 |
-| `splunk/cti_url.csv` | 331 |
-| `splunk/cti_hash.csv` | 492 |
+| `splunk/cti_ip.csv` | 507 |
+| `splunk/cti_dominio.csv` | 350 |
+| `splunk/cti_url.csv` | 446 |
+| `splunk/cti_hash.csv` | 570 |
 | `splunk/cti_cve_kev.csv` | 43 |
-| `sentinel/CTI_Ip.csv` | 941 |
-| `sentinel/CTI_Dominio.csv` | 2435 |
-| `sentinel/CTI_Url.csv` | 331 |
-| `sentinel/CTI_Hash.csv` | 492 |
-| `elastic/cti_ip.ndjson` | 941 |
-| `elastic/cti_dominio.ndjson` | 2435 |
-| `elastic/cti_url.ndjson` | 331 |
-| `elastic/cti_hash.ndjson` | 492 |
+| `sentinel/CTI_Ip.csv` | 507 |
+| `sentinel/CTI_Dominio.csv` | 350 |
+| `sentinel/CTI_Url.csv` | 446 |
+| `sentinel/CTI_Hash.csv` | 570 |
+| `elastic/cti_ip.ndjson` | 507 |
+| `elastic/cti_dominio.ndjson` | 350 |
+| `elastic/cti_url.ndjson` | 446 |
+| `elastic/cti_hash.ndjson` | 570 |
 
 ## Como se instala cada una
 
