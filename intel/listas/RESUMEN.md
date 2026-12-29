@@ -3,19 +3,19 @@
 <!-- Generado por tools/sync_cti.py desde ScriptNewsCTI - no editar a mano -->
 
 **Origen:** [ScriptNewsCTI](https://github.com/BlueShield-Ch4rl13/ScriptNewsCTI)  
-**Feed generado:** 2026-12-28 10:55 UTC  
-**Listas generadas:** 2026-12-28T15:16:09Z  
+**Feed generado:** 2026-12-29 05:45 UTC  
+**Listas generadas:** 2026-12-29T14:20:21Z  
 **Filtro aplicado:** nivel minimo `media`, maximo `30` dias de antiguedad
 
 ## Que hay en cada lista
 
 | Indicador | Entradas | Uso previsto |
 |---|---:|---|
-| IP | 507 | Caza programada, no alerta directa |
-| Dominio | 350 | Caza programada, no alerta directa |
-| URL | 446 | Caza programada, no alerta directa |
-| Hash | 570 | **Alerta directa**: un hash coincide o no |
-| CVE en KEV | 43 | Priorizacion de parcheo y caza de explotacion |
+| IP | 504 | Caza programada, no alerta directa |
+| Dominio | 570 | Caza programada, no alerta directa |
+| URL | 430 | Caza programada, no alerta directa |
+| Hash | 552 | **Alerta directa**: un hash coincide o no |
+| CVE en KEV | 46 | Priorizacion de parcheo y caza de explotacion |
 
 ## Por que las IP y los dominios no alertan
 
@@ -29,51 +29,51 @@ mirar. Se despliegan como **consultas de caza programadas con umbral**, en
 El hash es distinto: no comparte infraestructura con nada legitimo, asi que
 va como alerta y ademas sin caducidad.
 
-## Que se descarto del feed (78 de 1951)
+## Que se descarto del feed (125 de 2181)
 
 | Motivo | Descartados |
 |---|---:|
-| nivel bajo | 78 |
+| nivel bajo | 125 |
 
 ## Familias mas presentes
 
 | Amenaza | Indicadores |
 |---|---:|
-| Unknown malware | 916 |
-| Mirai | 179 |
+| Unknown malware | 921 |
+| Mirai | 184 |
+| Vidar | 122 |
 | malware_download | 100 |
-| Vidar | 99 |
-| Unknown Loader | 92 |
-| Unknown RAT | 64 |
-| Mozi | 59 |
-| ClearFake | 51 |
-| IClickFix | 34 |
-| Remcos | 28 |
-| AMOS | 27 |
-| UAC-0184: Goodbye Remcos  Hello ZR Agent | 25 |
+| Unknown Loader | 94 |
+| Mozi | 73 |
+| AdaptixC2 | 49 |
+| ClearFake | 49 |
+| Unknown Stealer | 32 |
+| Remcos | 30 |
+| AmcaStealer Analysis: Chrome App-Bound Encryption Bypass | 23 |
+| VShell | 21 |
 
 ## Ficheros generados
 
 | Fichero | Entradas |
 |---|---:|
-| `wazuh/cti_ip` | 507 |
-| `wazuh/cti_dominio` | 350 |
-| `wazuh/cti_url` | 446 |
-| `wazuh/cti_hash` | 570 |
-| `wazuh/cti_cve_kev` | 43 |
-| `splunk/cti_ip.csv` | 507 |
-| `splunk/cti_dominio.csv` | 350 |
-| `splunk/cti_url.csv` | 446 |
-| `splunk/cti_hash.csv` | 570 |
-| `splunk/cti_cve_kev.csv` | 43 |
-| `sentinel/CTI_Ip.csv` | 507 |
-| `sentinel/CTI_Dominio.csv` | 350 |
-| `sentinel/CTI_Url.csv` | 446 |
-| `sentinel/CTI_Hash.csv` | 570 |
-| `elastic/cti_ip.ndjson` | 507 |
-| `elastic/cti_dominio.ndjson` | 350 |
-| `elastic/cti_url.ndjson` | 446 |
-| `elastic/cti_hash.ndjson` | 570 |
+| `wazuh/cti_ip` | 504 |
+| `wazuh/cti_dominio` | 570 |
+| `wazuh/cti_url` | 430 |
+| `wazuh/cti_hash` | 552 |
+| `wazuh/cti_cve_kev` | 46 |
+| `splunk/cti_ip.csv` | 504 |
+| `splunk/cti_dominio.csv` | 570 |
+| `splunk/cti_url.csv` | 430 |
+| `splunk/cti_hash.csv` | 552 |
+| `splunk/cti_cve_kev.csv` | 46 |
+| `sentinel/CTI_Ip.csv` | 504 |
+| `sentinel/CTI_Dominio.csv` | 570 |
+| `sentinel/CTI_Url.csv` | 430 |
+| `sentinel/CTI_Hash.csv` | 552 |
+| `elastic/cti_ip.ndjson` | 504 |
+| `elastic/cti_dominio.ndjson` | 570 |
+| `elastic/cti_url.ndjson` | 430 |
+| `elastic/cti_hash.ndjson` | 552 |
 
 ## Como se instala cada una
 

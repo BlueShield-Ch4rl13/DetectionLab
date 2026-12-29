@@ -1,447 +1,431 @@
 valor,tipo,amenaza,nivel,score,confianza,pais,fuente,visto,edad_dias
-http://38.60.91.248:18099/dllite.ps1,url,Unknown Loader,media,58,94,,ThreatFox,2026-12-28 08:22:09 UTC,0
-http://94.249.172.164:18081/linux_install.sh,url,Unknown Loader,media,56,95,,ThreatFox,2026-12-28 08:22:10 UTC,0
-https://pleasephone.oss-ap-northeast-1.aliyuncs.com/AweSun_Setup_x64.zip,url,ValleyRAT,media,56,100,,ThreatFox,2026-12-28 08:15:09 UTC,0
-https://chisel60.com/curl/nvwbflkg8/mac.sh,url,AMOS,media,56,100,,ThreatFox,2026-12-27 18:37:21 UTC,0
-https://chisel60.com/f/g6u0kvvbk3ffiiqwt5p4na/d9umgpsa,url,AMOS,media,56,100,,ThreatFox,2026-12-27 18:37:21 UTC,0
-http://89.167.9.102:8765/bw-agent-mipsel,url,Unknown Loader,media,56,96,,ThreatFox,2026-12-27 11:06:34 UTC,1
-https://strattonoakmonttrading.com/,url,Unknown malware,media,55,90,,ThreatFox,2026-12-28 10:31:00 UTC,0
-https://steamcommunity.com/profiles/76561198580933218,url,Vidar,media,55,100,,ThreatFox,2026-12-28 08:24:20 UTC,0
-https://t.me/m37xs,url,Vidar,media,55,100,,ThreatFox,2026-12-28 08:24:20 UTC,0
-https://165.22.83.247/gate,url,Vidar,media,55,100,,ThreatFox,2026-12-28 08:24:20 UTC,0
-https://164.92.238.75/gate,url,Vidar,media,55,100,,ThreatFox,2026-12-28 08:24:20 UTC,0
-https://138.197.187.227/gate,url,Vidar,media,55,100,,ThreatFox,2026-12-28 08:24:20 UTC,0
-https://rbxmulti.ac/api/sync-state,url,Unknown malware,media,55,100,,ThreatFox,2026-12-28 08:23:42 UTC,0
-https://multirobx.cc/downloads/roblox-shaders.zip,url,Unknown malware,media,55,100,,ThreatFox,2026-12-28 08:23:42 UTC,0
-https://roblotools.lat/submit,url,Unknown malware,media,55,100,,ThreatFox,2026-12-28 08:23:25 UTC,0
-http://117.55.225.125:18080/scripts/deploy.sh?tok=s2t816511,url,XMRIG,media,55,96,,ThreatFox,2026-12-28 08:22:13 UTC,0
-http://185.226.93.147:1001/bins.sh,url,Mirai,media,55,96,,ThreatFox,2026-12-28 08:22:13 UTC,0
-http://45.194.92.101:48280/worker.sparc64,url,XMRIG,media,55,92,,ThreatFox,2026-12-28 08:22:13 UTC,0
-http://205.166.28.194/bins/pi586,url,Mirai,media,55,95,,ThreatFox,2026-12-28 08:22:12 UTC,0
-http://205.166.28.194/bins/qv3-bot.x86_64,url,Mirai,media,55,95,,ThreatFox,2026-12-28 08:22:11 UTC,0
-https://refuge-chisel.com/curl/o7l3ecbg9dy6/bootstrap.sh,url,AMOS,media,55,100,,ThreatFox,2026-12-28 03:39:25 UTC,0
-https://refuge-chisel.com/f/aznqz7jcrwjlq8bzrq77ra/94k6ns9v,url,AMOS,media,55,100,,ThreatFox,2026-12-28 03:39:25 UTC,0
-http://cartlit.com/dean/Panel/gate.php,url,Pony,media,55,100,,ThreatFox,2026-12-28 02:30:08 UTC,0
-https://cornflowersacristy.net/profile/private-thread.js,url,SmartApeSG,media,55,100,,ThreatFox,2026-12-27 19:51:54 UTC,0
-https://mparivahannextgen-m.org/testm/Test_mParivahan.apk,url,Unknown malware,media,55,95,,ThreatFox,2026-12-27 18:58:40 UTC,0
-https://mparivahannextgen-m.org/testm/,url,Unknown malware,media,55,95,,ThreatFox,2026-12-27 18:58:37 UTC,0
-https://verify-js.cc/unlock,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 18:19:01 UTC,0
-https://api.verify-js.cc/api/unlock,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 18:19:01 UTC,0
-https://roshade.io/aurora/ingest,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 18:19:00 UTC,0
-https://rbxvoid.live/downloads/enable-shaders,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 18:18:57 UTC,0
-https://rbxvoid.live/downloads/multiple-roblox,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 18:18:57 UTC,0
-https://rbxvoid.live/downloads/game-copier,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 18:18:56 UTC,0
-http://128.14.230.99/x,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 18:18:54 UTC,0
-http://128.14.230.99/tdx.exe,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 18:18:54 UTC,0
-http://128.14.230.99/agent,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 18:18:54 UTC,0
-https://pub-9156483da38d45109355f96a7ae12cc1.r2.dev/r2s/bundle_v8.tgz,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 18:18:53 UTC,0
-https://pub-9156483da38d45109355f96a7ae12cc1.r2.dev/m-5c823ade4e,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 18:18:53 UTC,0
-https://pub-9156483da38d45109355f96a7ae12cc1.r2.dev/m-2eae9fcde9,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 18:18:53 UTC,0
-https://bot-protect.cc/unlock,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 11:07:02 UTC,1
-https://verify-node.cc/unlock,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 11:07:01 UTC,1
-https://rbxvoid.com/downloads/enable-shaders,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 11:06:43 UTC,1
-https://rbxvoid.com/downloads/game-copier,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 11:06:43 UTC,1
-https://rbxvoid.com/downloads/multiple-roblox,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 11:06:42 UTC,1
-https://144.31.237.36/stats,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 11:03:40 UTC,1
-https://rbxvoid.xyz/downloads/enable-shaders,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 11:03:40 UTC,1
-https://rbxvoid.xyz/downloads/game-copier,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 11:03:38 UTC,1
-https://rbxvoid.xyz/downloads/multiple-roblox,url,Unknown malware,media,55,100,,ThreatFox,2026-12-27 11:03:38 UTC,1
-https://in.challan.trade/,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 10:28:01 UTC,0
-http://160.119.71.127:8081/bins/ppc,url,Unknown Loader,media,54,95,,ThreatFox,2026-12-28 08:48:10 UTC,0
-http://160.119.71.127:8081/bins/arm5,url,Mirai,media,54,94,,ThreatFox,2026-12-28 08:48:09 UTC,0
-http://2.26.125.60/dlr.x86,url,Mirai,media,54,93,,ThreatFox,2026-12-28 08:24:25 UTC,0
-http://2.26.125.60/dlr.mips,url,Mirai,media,54,92,,ThreatFox,2026-12-28 08:24:25 UTC,0
-http://160.119.71.127:8081/bins/i686,url,Mirai,media,54,92,,ThreatFox,2026-12-28 08:24:23 UTC,0
-http://160.119.71.127:8081/bins/arm6,url,Mirai,media,54,94,,ThreatFox,2026-12-28 08:24:22 UTC,0
-http://2.26.125.60/mirai.arm7,url,XMRIG,media,54,96,,ThreatFox,2026-12-28 08:24:22 UTC,0
-http://2.26.125.60/dlr.arm7,url,Mirai,media,54,90,,ThreatFox,2026-12-28 08:24:21 UTC,0
-http://160.119.71.127:8081/bins/mips,url,Mirai,media,54,92,,ThreatFox,2026-12-28 08:24:19 UTC,0
-http://160.119.71.127:8081/bins/m68k,url,Mirai,media,54,92,,ThreatFox,2026-12-28 08:24:18 UTC,0
-http://2.26.125.60/dlr.mpsl,url,Mirai,media,54,92,,ThreatFox,2026-12-28 08:24:17 UTC,0
-http://2.26.125.60/mirai.mips,url,XMRIG,media,54,96,,ThreatFox,2026-12-28 08:24:16 UTC,0
-http://160.119.71.127:8081/loader,url,Mirai,media,54,93,,ThreatFox,2026-12-28 08:24:11 UTC,0
-http://160.119.71.127:8081/bins/i486,url,Mirai,media,54,92,,ThreatFox,2026-12-28 08:24:10 UTC,0
-http://216.203.20.219:18080/artifacts/evil.dll,url,Unknown Loader,media,54,91,,ThreatFox,2026-12-28 08:23:39 UTC,0
-http://46.19.140.50:9080/setup.ps1,url,Unknown Loader,media,54,93,,ThreatFox,2026-12-28 08:23:39 UTC,0
-https://pastebin.com/raw/JJ15jvXK,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 08:22:41 UTC,0
-http://94.249.172.164:18081/j2,url,Unknown Loader,media,54,93,,ThreatFox,2026-12-28 08:22:34 UTC,0
-http://89.169.111.62:18080/v50a/Agent.class,url,Unknown RAT,media,54,92,,ThreatFox,2026-12-28 08:22:34 UTC,0
-http://20.48.57.106:18082/qz_pack.sh,url,Unknown Stealer,media,54,92,,ThreatFox,2026-12-28 08:22:34 UTC,0
-http://2.26.125.60/mirai.arm6,url,XMRIG,media,54,95,,ThreatFox,2026-12-28 08:22:33 UTC,0
-http://104.233.233.97/install_vcsa.sh,url,Unknown RAT,media,54,96,,ThreatFox,2026-12-28 08:22:17 UTC,0
-http://20.48.57.106:18082/t4/_root_bd_81.sh,url,Unknown RAT,media,54,92,,ThreatFox,2026-12-28 08:22:17 UTC,0
-http://38.60.91.248:18099/p.ps1,url,Unknown RAT,media,54,94,,ThreatFox,2026-12-28 08:22:17 UTC,0
-http://38.60.91.248:18099/dlcurl.ps1,url,Unknown Loader,media,54,96,,ThreatFox,2026-12-28 08:22:16 UTC,0
-http://43.165.5.65:9111/wfkeep.bat,url,Unknown Loader,media,54,92,,ThreatFox,2026-12-28 08:22:15 UTC,0
-http://46.151.182.234:8899/a.ps1,url,Unknown RAT,media,54,94,,ThreatFox,2026-12-28 08:22:15 UTC,0
-http://94.249.172.164:18081/n-mipsel,url,Unknown Loader,media,54,94,,ThreatFox,2026-12-28 08:22:09 UTC,0
-http://94.249.172.164:18081/m,url,Unknown Loader,media,54,90,,ThreatFox,2026-12-28 08:22:08 UTC,0
-http://43.228.125.140:8888/RuntimeBroker.exe,url,Unknown RAT,media,54,92,,ThreatFox,2026-12-28 08:22:07 UTC,0
-http://20.48.57.106:18082/www/qz_aarch64.so,url,Unknown Loader,media,54,95,,ThreatFox,2026-12-28 08:22:07 UTC,0
-http://38.60.91.248:18099/dl443.ps1,url,Unknown Loader,media,54,93,,ThreatFox,2026-12-28 08:22:06 UTC,0
-http://43.165.5.65:9100/inject.sh,url,Unknown Loader,media,54,92,,ThreatFox,2026-12-28 08:22:05 UTC,0
-https://neveldigital.com.br/captcha.html,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 07:31:00 UTC,0
-https://sulishibank.xyz/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 06:01:00 UTC,0
-https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798405065,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 04:04:45 UTC,0
-http://notmalwaresite.com:8080/loader.exe,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 03:15:33 UTC,0
-https://hairistry.ca/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 01:31:00 UTC,0
-https://coludsolutions.work/c/2a050433?mode=replace&base=https%3A%2F%2Fcoludsolutions.work&domain=codagames.com&redirect=https%3A%2F%2Fcodagames.com,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 23:31:00 UTC,0
-https://customer-support-official.netlify.app/Customer%20Support.apk,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 23:19:02 UTC,0
-https://customer-support-official.netlify.app/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 23:08:56 UTC,0
-https://harleybagro.com/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 23:01:01 UTC,0
-https://butsuniversity.com/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 22:31:01 UTC,0
-https://avvocatooberti.it/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 22:01:00 UTC,0
-https://www.mechinspectors.com/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 21:31:00 UTC,0
-https://ravisaodeseguranca.com/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 21:31:00 UTC,0
-https://desjoyaux-sud.ma/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 20:01:01 UTC,0
-https://rebelsdencycle.com/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 20:01:01 UTC,0
-https://www.uszytkijustki.pl/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 20:01:01 UTC,0
-https://smartza.org/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 20:01:01 UTC,0
-https://www.teatrul-bibabo.ro/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 20:01:01 UTC,0
-https://ba4l3cgmle52.chunhuawuduhtd.com/UCJTG3t8P?v=1798358828,url,Unknown malware,media,54,95,,ThreatFox,2026-12-27 20:00:22 UTC,0
-https://atmospherekitchen.com/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:31:01 UTC,0
-https://hdpa.in/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:31:01 UTC,0
-https://www.delicioushouses.gr/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:31:01 UTC,0
-https://r3infosolutions.com/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:31:01 UTC,0
-https://examinationpro.com/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:31:01 UTC,0
-https://medica-quarona.it/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:31:01 UTC,0
-https://oprana.pe/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:31:01 UTC,0
-https://pathofdestiny.co.uk/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:31:01 UTC,0
-https://millionrejoicehimachal.com/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:31:01 UTC,0
-https://360diagnostics.eu/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:31:00 UTC,0
-https://badson.com.co/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:31:00 UTC,0
-https://buy--steroids.store/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:31:00 UTC,0
-https://analisaleaming.com/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:31:00 UTC,0
-https://alkhedmaalthahabia.ae/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:31:00 UTC,0
-https://ano-muc.ru/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:31:00 UTC,0
-https://public-app-download.s3.ap-southeast-1.amazonaws.com/ripio/Ripio.apk,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:09:27 UTC,0
-https://ripio-ex.cc/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 19:09:22 UTC,0
-https://nmparivahan-nxtgen.org/testm/Test_mParivahan.apk,url,Unknown malware,media,54,95,,ThreatFox,2026-12-27 18:38:00 UTC,0
-https://nmparivahan-nxtgen.org/testm/,url,Unknown malware,media,54,95,,ThreatFox,2026-12-27 18:37:57 UTC,0
-http://117.55.225.125:18080/scripts/deploy.sh,url,XMRIG,media,54,95,,ThreatFox,2026-12-27 18:19:13 UTC,0
-http://91.92.33.129:8080/agent_20261115_194607.exe,url,Unknown RAT,media,54,95,,ThreatFox,2026-12-27 18:19:13 UTC,0
-http://91.92.33.129:8080/agent_20261115_194350.exe,url,Unknown RAT,media,54,95,,ThreatFox,2026-12-27 18:19:12 UTC,0
-https://woodland-furniture.com/,url,Unknown Loader,media,54,95,,ThreatFox,2026-12-27 18:19:09 UTC,0
-http://216.203.20.219:18080/b75.elf,url,Unknown RAT,media,54,92,,ThreatFox,2026-12-27 18:19:08 UTC,0
-http://160.119.71.127:8081/bins/dlr/dlr.x86,url,Mirai,media,54,92,,ThreatFox,2026-12-27 18:19:07 UTC,0
-http://143.14.75.66:443/w15c.dat,url,Unknown Loader,media,54,93,,ThreatFox,2026-12-27 18:19:06 UTC,0
-http://143.14.75.66:443/w16c.dat,url,Unknown Loader,media,54,93,,ThreatFox,2026-12-27 18:19:05 UTC,0
-http://45.145.166.84:8099/bot.exe,url,Unknown RAT,media,54,90,,ThreatFox,2026-12-27 18:19:02 UTC,0
-http://45.155.69.108:8082/c2_agent.ps1,url,Unknown RAT,media,54,96,,ThreatFox,2026-12-27 18:18:46 UTC,0
-http://91.92.33.129:8080/agent_20261115_021923.exe,url,Unknown RAT,media,54,95,,ThreatFox,2026-12-27 18:18:45 UTC,0
-http://20.48.57.106:18082/qz_p.sh,url,Unknown RAT,media,54,92,,ThreatFox,2026-12-27 18:18:43 UTC,0
-http://38.60.91.248:18099/files/upd,url,Unknown RAT,media,54,93,,ThreatFox,2026-12-27 18:18:43 UTC,0
-https://ba4l3cgmle52.chunhuawuduhtd.com/UCJTG3t8P?v=1798370394,url,Unknown malware,media,54,95,,ThreatFox,2026-12-27 17:04:45 UTC,0
-https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798381319,url,Unknown malware,media,54,95,,ThreatFox,2026-12-27 17:04:41 UTC,0
-https://ba4l3cgmle52.chunhuawuduhtd.com/UCJTG3t8P?v=1798375546,url,Unknown malware,media,54,95,,ThreatFox,2026-12-27 17:04:37 UTC,0
-http://91.92.33.129:8080/agent_20261114_012152.exe,url,Unknown RAT,media,54,96,,ThreatFox,2026-12-27 17:03:45 UTC,0
-http://91.92.33.129:8080/agent_20261115_140356.exe,url,Unknown RAT,media,54,94,,ThreatFox,2026-12-27 17:03:44 UTC,0
-http://8.159.134.48:8888/jspspy3.war,url,Unknown RAT,media,54,96,,ThreatFox,2026-12-27 17:03:43 UTC,0
-http://91.92.33.129:8080/agent_20261129_200137.exe,url,Unknown RAT,media,54,95,,ThreatFox,2026-12-27 17:03:28 UTC,0
-http://91.92.33.129:8080/agent_20261129_200601.exe,url,Unknown RAT,media,54,96,,ThreatFox,2026-12-27 17:03:27 UTC,0
-http://91.92.33.129:8080/agent_20261129_190646.exe,url,Unknown RAT,media,54,95,,ThreatFox,2026-12-27 17:01:25 UTC,0
-http://91.92.33.129:8080/agent_20261129_120341.exe,url,Unknown RAT,media,54,94,,ThreatFox,2026-12-27 17:01:25 UTC,0
-http://164.52.193.95:7001/p,url,Unknown Loader,media,54,95,,ThreatFox,2026-12-27 17:01:16 UTC,0
-http://91.92.33.129:8080/agent_20261115_195220.exe,url,Unknown RAT,media,54,96,,ThreatFox,2026-12-27 17:01:14 UTC,0
-http://91.92.33.129:8080/agent_20261115_194933.exe,url,Unknown RAT,media,54,95,,ThreatFox,2026-12-27 17:01:13 UTC,0
-https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798374896,url,Unknown malware,media,54,95,,ThreatFox,2026-12-27 16:54:07 UTC,0
-https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798369114,url,Unknown malware,media,54,95,,ThreatFox,2026-12-27 16:54:04 UTC,0
-https://nextgen-mparivahan-morth.pages.dev/download,url,Unknown malware,media,54,95,,ThreatFox,2026-12-27 14:16:15 UTC,1
-https://nextgen-mparivahan-morth.pages.dev/,url,Unknown malware,media,54,95,,ThreatFox,2026-12-27 14:16:11 UTC,1
-https://630489.com/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 12:31:00 UTC,1
-https://5323485.com/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-27 11:31:00 UTC,1
-http://89.167.9.102:8765/bw-agent-armv7l,url,Unknown RAT,media,54,95,,ThreatFox,2026-12-27 11:06:50 UTC,1
-http://89.167.9.102:8765/bw-agent-x86_64,url,Unknown Loader,media,54,92,,ThreatFox,2026-12-27 11:06:48 UTC,1
-http://182.126.125.233:36729/i,url,Mozi,media,54,75,,ThreatFox,2026-12-27 11:06:35 UTC,1
-http://89.167.9.102:8765/bw-agent-armv5,url,Unknown Loader,media,54,93,,ThreatFox,2026-12-27 11:04:46 UTC,1
-http://89.167.9.102:8765/bw-agent-mips,url,Unknown RAT,media,54,95,,ThreatFox,2026-12-27 11:04:45 UTC,1
-http://203.194.113.6:18099/s.aspx,url,Unknown RAT,media,54,96,,ThreatFox,2026-12-27 11:03:55 UTC,1
-http://89.167.9.102:8765/bw-agent-i686,url,Unknown RAT,media,54,95,,ThreatFox,2026-12-27 11:03:55 UTC,1
-http://89.167.9.102:8765/bw-agent-aarch64,url,Unknown RAT,media,54,96,,ThreatFox,2026-12-27 11:03:54 UTC,1
-http://8.159.134.48:8888/pwy.war,url,Unknown RAT,media,54,95,,ThreatFox,2026-12-27 11:03:14 UTC,1
-http://115.50.71.168:52328/Mozi.m,url,Mozi,media,53,75,,ThreatFox,2026-12-28 10:28:14 UTC,0
-http://60.24.123.116:38452/Mozi.m,url,Mozi,media,53,75,,ThreatFox,2026-12-28 08:15:13 UTC,0
-http://103.213.112.66:55498/Mozi.7,url,Mozi,media,53,75,,ThreatFox,2026-12-28 00:18:18 UTC,0
-http://hsn3.eu/arch/x86_64,url,Mirai,media,52,75,,ThreatFox,2026-12-28 08:23:32 UTC,0
-http://hsn3.eu/arch/sparc,url,Mirai,media,52,75,,ThreatFox,2026-12-28 08:23:31 UTC,0
-http://hsn3.eu/arch/i586,url,Mirai,media,52,75,,ThreatFox,2026-12-28 08:23:31 UTC,0
-http://hsn3.eu/arch/armv4l,url,Mirai,media,52,75,,ThreatFox,2026-12-28 08:23:30 UTC,0
-http://hsn3.eu/arch/powerpc,url,Mirai,media,52,75,,ThreatFox,2026-12-28 08:23:30 UTC,0
-http://hsn3.eu/arch/mipsel,url,Mirai,media,52,75,,ThreatFox,2026-12-28 08:23:29 UTC,0
-http://124.29.214.233:37635/Mozi.m,url,Mozi,media,52,75,,ThreatFox,2026-12-28 00:18:18 UTC,0
-http://5.180.145.157:8080/bin/mips,url,Unknown malware,media,52,75,,ThreatFox,2026-12-27 11:06:34 UTC,1
-http://96.62.224.113/sizza/pipsa_arm5,url,Mirai,media,52,75,,ThreatFox,2026-12-27 11:03:34 UTC,1
-https://systemnotifier.st/api/static/browserMonster,url,Unknown Loader,media,52,80,,ThreatFox,2026-12-27 11:03:15 UTC,1
-http://120.28.217.230:36756/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:25:51 UTC,0
-http://120.28.217.230:36756/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:23:52 UTC,0
-https://pastebin.com/raw/1BaB8nSp,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 08:23:43 UTC,0
-https://pastefy.app/nKUUe5dO/raw,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 08:23:43 UTC,0
-http://104.105.204.49:8000/shota_x86_64,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:37 UTC,0
-http://hsn3.eu/arch/armv5l,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:34 UTC,0
-http://hsn3.eu/arch/i686,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:34 UTC,0
-http://hsn3.eu/arch/armv7l,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:33 UTC,0
-http://hsn3.eu/arch/armv6l,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:33 UTC,0
-http://hsn3.eu/arch/mips,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:32 UTC,0
-http://14.20.204.132:38187/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:23:25 UTC,0
-http://42.234.245.191:38046/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:23:24 UTC,0
-http://42.234.245.191:38046/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:23:21 UTC,0
-http://61.52.151.218:59011/i,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:23:19 UTC,0
-http://16.5.7.221/zaturaarm5,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:16 UTC,0
-http://16.5.7.221/ok,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:16 UTC,0
-http://16.5.7.221/zaturam68k,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:15 UTC,0
-http://16.5.7.221/zaturaarm7,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:15 UTC,0
-http://16.5.7.221/zaturaarm,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:14 UTC,0
-http://16.5.7.221/zaturappc,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:14 UTC,0
-http://16.5.7.221/zaturaarm6,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:13 UTC,0
-http://16.5.7.221/zaturax86,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:13 UTC,0
-http://16.5.7.221/zaturash4,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:13 UTC,0
-http://16.5.7.221/zaturaspc,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:12 UTC,0
-http://16.5.7.221/zaturax64,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:12 UTC,0
-http://16.5.7.221/zaturampsl,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:12 UTC,0
-http://14.20.204.132:38187/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:23:03 UTC,0
-http://182.116.116.164:40257/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:23:00 UTC,0
-http://182.116.116.164:40257/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:59 UTC,0
-http://120.28.219.129:44703/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:58 UTC,0
-http://124.6.167.16:41026/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:57 UTC,0
-http://124.6.167.16:41026/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:57 UTC,0
-http://60.214.22.181:57109/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:56 UTC,0
-http://182.121.112.37:56428/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:55 UTC,0
-http://182.121.112.37:56428/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:53 UTC,0
-http://60.214.22.181:57109/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:52 UTC,0
-http://45.83.123.29/cleanfda/init.sh,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 08:22:50 UTC,0
-http://en2an.top/cleanfda/init.sh,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 08:22:49 UTC,0
-http://222.139.100.35:46534/i,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:48 UTC,0
-http://61.52.151.218:59011/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:45 UTC,0
-http://123.130.130.14:34284/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:43 UTC,0
-http://61.52.151.218:59011/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:43 UTC,0
-https://pastebin.com/raw/xM0v1wps,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 08:22:41 UTC,0
-http://120.28.219.129:44703/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:39 UTC,0
-http://61.246.21.162:55745/.i,url,Hajime,media,51,75,,ThreatFox,2026-12-28 08:22:30 UTC,0
-http://43.229.72.34/windyloveyou/windy.x86_64,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:29 UTC,0
-http://43.229.72.34/windyloveyou/windy.spc,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:29 UTC,0
-http://43.229.72.34/windyloveyou/windy.mpsl,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:26 UTC,0
-http://43.229.72.34/windyloveyou/windy.sh4,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:25 UTC,0
-http://43.229.72.34/windyloveyou/windy.ppc,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:24 UTC,0
-http://43.229.72.34/windyloveyou/windy.arm,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:23 UTC,0
-http://43.229.72.34/windyloveyou/windy.arm7,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:22 UTC,0
-http://43.229.72.34/windyloveyou/windy.mips,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:21 UTC,0
-http://43.229.72.34/windyloveyou/windy.x86,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:21 UTC,0
-http://43.229.72.34/windyloveyou/windy.arm5,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:20 UTC,0
-http://43.229.72.34/windyloveyou/windy.arm6,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:20 UTC,0
-http://43.229.72.34/windyloveyou/windy.m68k,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:20 UTC,0
-http://27.11.216.207:52225/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:19 UTC,0
-http://36.49.26.72:45589/i,url,Mozi,media,51,75,,ThreatFox,2026-12-27 18:18:57 UTC,0
-https://87.121.52.171/pool,url,Unknown malware,media,51,75,,ThreatFox,2026-12-27 18:18:56 UTC,0
-http://58.98.230.152:50741/i,url,Mozi,media,51,75,,ThreatFox,2026-12-27 18:18:46 UTC,0
-http://87.229.95.202/iranbot-ultimate.armv6l,url,Mirai,media,51,75,,ThreatFox,2026-12-27 17:03:52 UTC,0
-http://87.229.95.202/iranbot-ultimate.armv5l,url,Mirai,media,51,75,,ThreatFox,2026-12-27 17:03:52 UTC,0
-http://87.229.95.202/iranbot-ultimate.i686,url,Mirai,media,51,75,,ThreatFox,2026-12-27 17:03:52 UTC,0
-http://87.229.95.202/iranbot-ultimate.i486,url,Mirai,media,51,75,,ThreatFox,2026-12-27 17:03:52 UTC,0
-http://87.229.95.202/iranbot-ultimate.i586,url,Mirai,media,51,75,,ThreatFox,2026-12-27 17:03:51 UTC,0
-http://87.229.95.202/iranbot-ultimate.aarch64,url,Mirai,media,51,75,,ThreatFox,2026-12-27 17:03:50 UTC,0
-http://87.229.95.202/iranbot-ultimate.armv4l,url,Mirai,media,51,75,,ThreatFox,2026-12-27 17:03:50 UTC,0
-http://87.229.95.202/iranbot-ultimate.x86_64,url,Mirai,media,51,75,,ThreatFox,2026-12-27 17:03:50 UTC,0
-http://87.229.95.202/iranbot-ultimate.armv7l,url,Mirai,media,51,75,,ThreatFox,2026-12-27 17:03:49 UTC,0
-http://87.229.95.202/iranbot-ultimate.mips,url,Mirai,media,51,75,,ThreatFox,2026-12-27 17:03:49 UTC,0
-http://87.229.95.202/iranbot-ultimate.mipsel,url,Mirai,media,51,75,,ThreatFox,2026-12-27 17:03:49 UTC,0
-http://120.28.193.113:49105/i,url,Mozi,media,51,75,,ThreatFox,2026-12-27 17:03:47 UTC,0
-http://175.43.108.190:40475/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-27 17:03:38 UTC,0
-http://180.190.25.5:38226/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-27 17:03:33 UTC,0
-http://180.190.25.5:38226/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-27 17:03:29 UTC,0
-http://222.127.186.27:42580/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-27 17:03:23 UTC,0
-http://222.127.186.27:42580/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-27 17:03:22 UTC,0
-http://27.215.182.4:38927/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-27 17:01:31 UTC,0
-http://217.15.162.38:27182/DT14REn1ylaykdkWBqbML5wf/issue,url,Unknown malware,media,51,75,,ThreatFox,2026-12-27 17:01:30 UTC,0
-http://92.118.112.100/p,url,Mirai,media,51,75,,ThreatFox,2026-12-27 17:01:29 UTC,0
-http://45.74.7.227/collect/p2srun.php,url,Unknown malware,media,51,75,,ThreatFox,2026-12-27 17:01:29 UTC,0
-http://87.251.64.204:7716/i,url,Unknown malware,media,51,75,,ThreatFox,2026-12-27 17:01:28 UTC,0
-http://185.225.191.232/c,url,Unknown malware,media,51,75,,ThreatFox,2026-12-27 17:01:28 UTC,0
-http://191.217.250.227:8081/b.php,url,Unknown malware,media,51,75,,ThreatFox,2026-12-27 17:01:28 UTC,0
-http://45.115.26.26:8000/cCmono,url,Unknown malware,media,51,75,,ThreatFox,2026-12-27 17:01:27 UTC,0
-http://45.115.26.26:8000/cClar,url,Unknown malware,media,51,75,,ThreatFox,2026-12-27 17:01:27 UTC,0
-http://27.215.182.4:38927/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-27 17:01:16 UTC,0
-http://66.205.236.189:33693/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-27 12:34:52 UTC,1
-http://180.191.22.129:48188/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:07:05 UTC,1
-http://5.83.136.110/venta.mips,url,Mirai,media,51,75,,ThreatFox,2026-12-27 11:07:05 UTC,1
-http://180.191.22.129:48188/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:07:03 UTC,1
-https://antimalwarediagnostics.st/files/exe/syshealth4,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-27 11:07:01 UTC,1
-https://antimalwarediagnostics.st/files/zip/xmrig,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-27 11:07:01 UTC,1
-https://antimalwarediagnostics.st/files/exe/syshealth,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-27 11:07:00 UTC,1
-http://mbgb95p9.free.tryportwarp.cc:14675/bot.sh,url,Unknown malware,media,51,75,,ThreatFox,2026-12-27 11:06:51 UTC,1
-http://109.236.46.199:50713/i,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:06:45 UTC,1
-http://193.187.101.227:57569/i,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:06:37 UTC,1
-http://192.176.50.190:42668/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:04:44 UTC,1
-http://192.176.50.190:42668/bin.sh,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:04:44 UTC,1
-http://36.49.26.72:45589/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:04:44 UTC,1
-http://36.49.26.72:45589/bin.sh,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:04:40 UTC,1
-http://192.176.50.190:42668/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:04:39 UTC,1
-http://192.176.50.190:42668/i,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:04:39 UTC,1
-http://36.49.26.72:45589/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:03:53 UTC,1
-http://115.49.72.43:45110/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:03:52 UTC,1
-http://180.191.14.194:33263/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:03:51 UTC,1
-http://123.173.4.27:36535/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:03:50 UTC,1
-http://180.177.57.231:56795/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:03:48 UTC,1
-http://78.154.103.33:14296/filter/kworkerd-blkcg,url,XMRIG,media,51,75,,ThreatFox,2026-12-27 11:03:47 UTC,1
-http://96.62.224.113/sizza/pipsa_mips,url,Mirai,media,51,75,,ThreatFox,2026-12-27 11:03:47 UTC,1
-http://96.62.224.113/sizza/pipsa_arm,url,Mirai,media,51,75,,ThreatFox,2026-12-27 11:03:47 UTC,1
-http://96.62.224.113/sizza/pipsa_x86,url,Mirai,media,51,75,,ThreatFox,2026-12-27 11:03:46 UTC,1
-http://96.62.224.113/sizza/pipsa_arm7,url,Mirai,media,51,75,,ThreatFox,2026-12-27 11:03:43 UTC,1
-http://96.62.224.113/sizza/pipsa_sh4,url,Mirai,media,51,75,,ThreatFox,2026-12-27 11:03:43 UTC,1
-http://96.62.224.113/sizza/pipsa_m68k,url,Mirai,media,51,75,,ThreatFox,2026-12-27 11:03:42 UTC,1
-http://96.62.224.113/sizza/pipsa_ppc,url,Mirai,media,51,75,,ThreatFox,2026-12-27 11:03:41 UTC,1
-http://96.62.224.113/sizza/pipsa_x86_64,url,Mirai,media,51,75,,ThreatFox,2026-12-27 11:03:41 UTC,1
-http://120.28.193.113:49105/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:03:16 UTC,1
-http://120.28.193.113:49105/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:03:15 UTC,1
-http://222.132.254.91:51697/i,url,Mozi,media,51,75,,ThreatFox,2026-12-27 11:03:12 UTC,1
-https://drive.google.com/uc?export=download&id=11NAZslAWBWkK1b4dFviELvvgWl48QHr6,url,CloudEyE,media,49,50,,ThreatFox,2026-12-28 10:35:56 UTC,0
-http://96.62.224.113/sizza/pipsa_mpsl,url,Unknown malware,media,49,50,,ThreatFox,2026-12-27 11:03:34 UTC,1
-http://96.62.224.113/sizza/pipsa_arm6,url,Unknown malware,media,49,50,,ThreatFox,2026-12-27 11:03:33 UTC,1
-https://drive.google.com/uc?export=download&id=1CGkeZyH2aFvlc_s_1D4WWtgHLoHWyhQ7,url,CloudEyE,media,48,50,,ThreatFox,2026-12-28 10:35:56 UTC,0
-https://drive.google.com/uc?export=download&id=1ELoiNSVTziaBatbVNZQWxal_RsriCCrt,url,CloudEyE,media,48,50,,ThreatFox,2026-12-28 10:35:56 UTC,0
-https://drive.google.com/uc?export=download&id=1C-K3KpQoFCqeIvTziAaSxcN9rn5ZA4Bb,url,CloudEyE,media,48,50,,ThreatFox,2026-12-28 10:35:55 UTC,0
-http://144.172.92.216:8897/rubeus.exe,url,Rubeus,media,48,50,,ThreatFox,2026-12-28 10:08:46 UTC,0
-http://144.172.92.216:8897/rubeus.exe.gz,url,Unknown Loader,media,48,50,,ThreatFox,2026-12-28 10:08:46 UTC,0
-http://139.135.60.173:42849/Mozi.m,url,Mozi,media,48,50,,ThreatFox,2026-12-28 08:56:25 UTC,0
-http://c9mexo.nyu9.com/release/kkk/wincmd5.ps1,url,Unknown Loader,media,48,50,,ThreatFox,2026-12-28 08:24:09 UTC,0
-http://c9mexo.nyu9.com/cli/syswapd0.exe,url,Unknown Loader,media,48,50,,ThreatFox,2026-12-28 08:24:09 UTC,0
-http://123.190.161.33:50257/i,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 08:23:28 UTC,0
-http://16.5.7.221/zaturamips,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 08:23:11 UTC,0
-http://163.142.92.155:44839/Mozi.6,url,Mozi,media,48,50,,ThreatFox,2026-12-28 08:23:03 UTC,0
-http://123.129.135.152:48802/i,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 08:22:51 UTC,0
-http://59.103.119.212:36595/Mozi.m,url,Mozi,media,48,50,,ThreatFox,2026-12-28 08:22:49 UTC,0
-http://153.117.37.39:51138/Mozi.a,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 08:22:43 UTC,0
-http://43.229.72.34:80/huhu/titanjr.mips,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 08:22:24 UTC,0
-http://134.122.189.201:8787/,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 05:16:26 UTC,0
-https://jpgviewsgst.com/login,url,Unknown Stealer,media,48,50,,ThreatFox,2026-12-28 05:16:25 UTC,0
-http://129.225.9.24:3000/login,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 05:16:25 UTC,0
-http://116.74.157.149:6022/,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 05:16:25 UTC,0
-http://191.40.37.41:8888/supershell/login,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 05:12:33 UTC,0
-https://vishwas-b4849-default-rtdb.asia-southeast1.firebasedatabase.app,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 04:50:09 UTC,0
-https://pennal-by-in-default-rtdb.firebaseio.com,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 19:12:10 UTC,0
-http://87.229.95.202/telnet.sh,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 17:03:51 UTC,0
-http://87.229.95.202/cat.sh,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 17:03:46 UTC,0
-http://27.215.48.52:57195/Mozi.m,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 17:03:31 UTC,0
-https://pastebin.com/raw/wCYGVCBG,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 17:01:23 UTC,0
-http://217.15.162.38:27182/%24T/srl.sh,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 17:01:22 UTC,0
-https://webhook.site/c8370342-ef1b-4a38-a53d-9aa9ce5bf3f4,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 17:01:22 UTC,0
-https://webhook.site/c8370342-ef1b-4a38-a53d-9aa9ce5bf3f4/ips,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 17:01:21 UTC,0
-https://webhook.site/c8370342-ef1b-4a38-a53d-9aa9ce5bf3f4/ip,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 17:01:21 UTC,0
-https://webhook.site/c8370342-ef1b-4a38-a53d-9aa9ce5bf3f4/env,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 17:01:21 UTC,0
-https://webhook.site/c8370342-ef1b-4a38-a53d-9aa9ce5bf3f4/accounts,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 17:01:20 UTC,0
-https://webhook.site/c8370342-ef1b-4a38-a53d-9aa9ce5bf3f4/cmd,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 17:01:20 UTC,0
-https://webhook.site/0e7f04d6-7839-40d6-963e-a6d7744a4cd3,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 17:01:20 UTC,0
-http://176.65.139.153/wget.sh,url,Mirai,media,48,50,,ThreatFox,2026-12-27 17:01:18 UTC,0
-http://178.47.82.138:38812/Mozi.m,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 17:01:15 UTC,0
-http://153.117.24.102:44941/Mozi.m,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 17:01:05 UTC,0
-http://43.133.10.169:9211/linux,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 11:07:03 UTC,1
-http://78.25.123.5:33695/Mozi.m,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 11:06:57 UTC,1
-http://202.47.53.136:41609/Mozi.m,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 11:06:47 UTC,1
-http://35.171.203.90/.well-known/ssh_install.sh,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 11:06:46 UTC,1
-http://112.82.136.111:37719/i,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 11:06:44 UTC,1
-http://139.135.60.247:48800/Mozi.m,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 11:06:37 UTC,1
-http://72.255.3.211:52829/i,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 11:06:36 UTC,1
-http://78.25.123.5:33695/Mozi.6,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 11:04:47 UTC,1
-http://72.255.17.119:56617/i,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 11:03:49 UTC,1
-http://153.117.37.175:37875/i,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 11:03:49 UTC,1
-http://78.25.123.5:33695/i,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 11:03:48 UTC,1
-http://39.34.187.236:52434/Mozi.m,url,Unknown malware,media,48,50,,ThreatFox,2026-12-27 11:03:31 UTC,1
-https://raw.githubusercontent.com/Hasan36arnob/MERN_STACK_TASK_MANAGEMENT_APPLICATION/refs/heads/main/server/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:58 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/MERN-Stack-Ecommerce-App/refs/heads/master/backend/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:56 UTC,0
-https://raw.githubusercontent.com/reyn-nova/rn_redux_toolkit/refs/heads/master/android/service,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:56 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/go_travel/refs/heads/master/client/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:56 UTC,0
-https://raw.githubusercontent.com/devKitchen-codeJS/NotionTimer/refs/heads/main/metro.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:56 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/React_Hospital_Management_System/refs/heads/master/frontend/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:56 UTC,0
-https://raw.githubusercontent.com/reyn-nova/express-auth-app/refs/heads/develop/src/server.ts,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:56 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/MERN_E_Commerce_Frontend_YouTube/refs/heads/main/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:55 UTC,0
-https://raw.githubusercontent.com/devKitchen-codeJS/Fullstack-To-Do-App/refs/heads/main/mobile/babel.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:55 UTC,0
-https://raw.githubusercontent.com/reyn-nova/CrocoBoard/refs/heads/main/pages/_app.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:55 UTC,0
-https://raw.githubusercontent.com/gauravjain0761/property-app-react-native/refs/heads/main/android/service,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:55 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/leetcode-clone-youtube/refs/heads/master/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:55 UTC,0
-https://raw.githubusercontent.com/Saurabhchodvadiya/event/refs/heads/main/utils/session.py,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:55 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/Food-Delivery/refs/heads/main/admin/vite.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:55 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/coffee-cafe/refs/heads/main/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:55 UTC,0
-https://raw.githubusercontent.com/reyn-nova/EXPERIMENT_SmsRetriever/refs/heads/master/babel.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:55 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/Real-estate-website/refs/heads/master/src/App.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:55 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/react-blog-website/refs/heads/master/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:55 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/e-tutor/refs/heads/main/tailwind.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:55 UTC,0
-https://raw.githubusercontent.com/mhMahim/Boilerplate-React-ShadCn-Router7-Tailwind4-TS/refs/heads/main/eslint.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:55 UTC,0
-https://raw.githubusercontent.com/devKitchen-codeJS/mongodb_server/refs/heads/main/routes/index.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:55 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/dream_nest/refs/heads/main/server/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:54 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/MERN_STACK_RESTAURANT_RESERVATION/refs/heads/main/frontend/vite.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:54 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/MERN-Stack-Ecommerce-App/refs/heads/master/backend/routes/auth.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:53 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/Budget-Buddy-App/refs/heads/main/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:53 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/devcom/refs/heads/main/tailwind.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:53 UTC,0
-https://raw.githubusercontent.com/devKitchen-codeJS/Marketplace-Backend/refs/heads/main/src/index.ts,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:52 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/React_Hospital_Management_System/refs/heads/master/dashboard/vite.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:52 UTC,0
-https://raw.githubusercontent.com/reyn-nova/rn-get-gallery-images/refs/heads/master/android/service,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:52 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/Hospital-Management-System-MERN-Stack/refs/heads/master/client/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:51 UTC,0
-https://raw.githubusercontent.com/iamsaurabhc/iamsaurabhc/refs/heads/main/.vscode/ini,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:51 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/RecipeExplorer/refs/heads/main/tailwind.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:51 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/deploy-mern-app-1/refs/heads/main/frontend/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:51 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/MERN-Stack-Job-Seeking-Web-Application/refs/heads/main/frontend/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:51 UTC,0
-https://raw.githubusercontent.com/devKitchen-codeJS/react-exercise/refs/heads/main/src/App.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:51 UTC,0
-https://raw.githubusercontent.com/reyn-nova/CrocodicTrainingTiga/refs/heads/master/babel.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:51 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/MERN-Stack-Job-Seeking-Web-Application/refs/heads/main/frontend/vite.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:51 UTC,0
-https://raw.githubusercontent.com/reyn-nova/reimburse/refs/heads/master/next.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:51 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/go_travel/refs/heads/master/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:51 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/Evolution/refs/heads/main/vite.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:51 UTC,0
-https://raw.githubusercontent.com/gauravjain0761/RN-RTK-structure/refs/heads/main/babel.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:51 UTC,0
-https://raw.githubusercontent.com/reyn-nova/25-nov-react-native/refs/heads/master/android/service,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:50 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/mealdb-food-recipe-app-with-axios/refs/heads/master/src/App.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:50 UTC,0
-https://raw.githubusercontent.com/reyn-nova/react_web_dashboard_and_api_sample/refs/heads/main/api/src/query-functions.ts,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:50 UTC,0
-https://raw.githubusercontent.com/MuhammadUmar7831/fast-fit/refs/heads/master/app/src/androidTest/java/com/example/smd_a1/public/fonts/fa-solid-700.ttf,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:50 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/deploy-mern-app-1/refs/heads/main/backend/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:50 UTC,0
-https://raw.githubusercontent.com/gauravjain0761/Bunawat-Website/refs/heads/main/src/App.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:50 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/mern/refs/heads/main/client/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:50 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/go_travel/refs/heads/master/app.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:50 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/Real-Notes/refs/heads/main/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:50 UTC,0
-https://raw.githubusercontent.com/reyn-nova/react-native-white-label-research/refs/heads/master/babel.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:49 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/react-blog-website/refs/heads/master/src/App.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:49 UTC,0
-https://raw.githubusercontent.com/sakthivel-saran/chatbot-agentic/refs/heads/main/app/utils/http_session.py,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:49 UTC,0
-https://raw.githubusercontent.com/devKitchen-codeJS/mongodb_server/refs/heads/main/app.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:49 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/Mern-Stack-Crud-App/refs/heads/master/client/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:48 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/password-generator/refs/heads/main/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:48 UTC,0
-https://raw.githubusercontent.com/iamsaurabhc/google_news_scraper_and_sentiment_analyzer/refs/heads/master/public/fonts/fa-solid-500.woff2,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:47 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/Mern-Elearning/refs/heads/main/frontend/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:47 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/Dev-iQ1/refs/heads/main/server/database/conn.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:47 UTC,0
-https://raw.githubusercontent.com/Saurabhchodvadiya/ethicalhackinh/refs/heads/main/utils/session.py,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:46 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/Real-estate-website/refs/heads/master/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:45 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/EasyReservation/refs/heads/main/frontend/vite.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:45 UTC,0
-https://raw.githubusercontent.com/reyn-nova/learn-storybook-react-native/refs/heads/master/babel.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:45 UTC,0
-https://raw.githubusercontent.com/reyn-nova/react-chartjs-2-example/refs/heads/master/src/App.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:45 UTC,0
-https://raw.githubusercontent.com/reyn-nova/rn-analytics-test/refs/heads/master/babel.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:45 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/MERN_STACK_TASK_MANAGEMENT_APPLICATION/refs/heads/main/client/vite.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:45 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/diabetes-insight-now-predict/refs/heads/main/postcss.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:45 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/GhUserFinder/refs/heads/main/next.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:45 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/QuizApp/refs/heads/master/routes/test.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:44 UTC,0
-https://raw.githubusercontent.com/reyn-nova/cars-list/refs/heads/develop/src/index.ts,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:44 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/langchain-chat-nextjs/refs/heads/main/next.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:44 UTC,0
-https://raw.githubusercontent.com/iamsaurabhc/allennlp/refs/heads/master/public/fonts/fa-solid-500.woff2,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:44 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/Real-Notes/refs/heads/main/tailwind.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:44 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/Food-Delivery/refs/heads/main/frontend/vite.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:44 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/Mern-Portfolio-Project/refs/heads/main/client/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:44 UTC,0
-https://raw.githubusercontent.com/reyn-nova/crocodic_training_empat/refs/heads/master/babel.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:44 UTC,0
-https://raw.githubusercontent.com/gauravjain0761/challenge-app/refs/heads/main/babel.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:43 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/calclone/refs/heads/master/postcss.config.mjs,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:43 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/interior-web/refs/heads/main/tailwind.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:43 UTC,0
-https://raw.githubusercontent.com/reyn-nova/openpath-test/refs/heads/master/babel.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:43 UTC,0
-https://raw.githubusercontent.com/devKitchen-codeJS/Project_Management/refs/heads/main/Tracker_Front/src/Nav.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:42 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/mern-expense-tracker/refs/heads/second-edition/server/routes/auth.routes.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:42 UTC,0
-https://raw.githubusercontent.com/reyn-nova/nextjs-notes/refs/heads/main/next.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:41 UTC,0
-https://raw.githubusercontent.com/reyn-nova/novas-site/refs/heads/main/next.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:41 UTC,0
-https://raw.githubusercontent.com/shishir786/flexytache-dashboard/refs/heads/main/api.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:40 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/kanban-board/refs/heads/master/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:40 UTC,0
-https://raw.githubusercontent.com/mtaimourz/openapi_sdk_generator_gem/refs/heads/main/output/javascript/client.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:40 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/redux-shopping-cart/refs/heads/main/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:40 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/Mern-Elearning/refs/heads/main/server/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:40 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/mern/refs/heads/main/server/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:40 UTC,0
-https://raw.githubusercontent.com/Saurabhchodvadiya/Advanced-Keylogger/refs/heads/master/utils/session.py,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:40 UTC,0
-https://raw.githubusercontent.com/mtaimourz/Datastructure_implementations/refs/heads/main/LinkedList_implementation/LL-js/circular-linkedlist.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:40 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/Food-Delivery/refs/heads/main/frontend/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:40 UTC,0
-https://raw.githubusercontent.com/reyn-nova/observable-igniter-test/refs/heads/master/android/service,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:40 UTC,0
-https://raw.githubusercontent.com/mtaimourz/sass-rails-project/refs/heads/main/app/javascript/controllers/hello_controller.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:40 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/ethan-portfolio-starter/refs/heads/main/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:39 UTC,0
-https://raw.githubusercontent.com/shishir786/flexytache-website/refs/heads/main/postcss.config.mjs,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:39 UTC,0
-https://raw.githubusercontent.com/devKitchen-codeJS/Fullstack-To-Do-App/refs/heads/main/mobile/jest.config.js,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:39 UTC,0
-https://raw.githubusercontent.com/Saurabhchodvadiya/Liniear-regression/refs/heads/main/Assignment%201%20-%20Question/utils/session.py,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:39 UTC,0
-https://raw.githubusercontent.com/Hasan36arnob/MERN_STACK_RESTAURANT_RESERVATION/refs/heads/main/backend/init,url,malware_download,media,40,,,URLhaus,2026-12-28 10:39:39 UTC,0
+http://38.60.91.248:18099/dllite.ps1,url,Unknown Loader,media,58,94,,ThreatFox,2026-12-28 08:22:09 UTC,1
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798341518,url,Unknown malware,media,56,95,,ThreatFox,2026-12-29 04:43:19 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798310145,url,Unknown malware,media,56,95,,ThreatFox,2026-12-28 21:04:22 UTC,0
+http://188.244.117.159/mortem/mortem.armv6l,url,Mirai,media,56,91,,ThreatFox,2026-12-28 20:59:22 UTC,0
+http://94.249.172.164:18081/linux_install.sh,url,Unknown Loader,media,56,95,,ThreatFox,2026-12-28 08:22:10 UTC,1
+https://pleasephone.oss-ap-northeast-1.aliyuncs.com/AweSun_Setup_x64.zip,url,ValleyRAT,media,56,100,,ThreatFox,2026-12-28 08:15:09 UTC,1
+https://bloxstrap.club/api/should-reset,url,Unknown malware,media,55,100,,ThreatFox,2026-12-29 05:15:44 UTC,0
+https://bloxstrap.club/api/execute,url,Unknown malware,media,55,100,,ThreatFox,2026-12-29 05:15:44 UTC,0
+wss://loprb.pro/ws,url,Unknown malware,media,55,100,,ThreatFox,2026-12-29 04:53:56 UTC,0
+wss://rbxlop.pro/ws,url,Unknown malware,media,55,100,,ThreatFox,2026-12-29 04:05:13 UTC,0
+wss://rbxdom.top/ws,url,Unknown malware,media,55,100,,ThreatFox,2026-12-29 02:01:04 UTC,0
+wss://burmaldax.lol/ws,url,Unknown malware,media,55,100,,ThreatFox,2026-12-28 23:23:48 UTC,0
+https://api.mojanauthenticationserver.st/v1/mod/config,url,Unknown Stealer,media,55,100,,ThreatFox,2026-12-28 22:41:26 UTC,0
+http://205.166.28.194/bins/pm68k,url,Mirai,media,55,97,,ThreatFox,2026-12-28 18:55:37 UTC,0
+http://3.249.72.182:18080/system.sh,url,Unknown Loader,media,55,97,,ThreatFox,2026-12-28 18:55:36 UTC,0
+https://shopdiscounters.com/curl/ada6de16ff286b8cf8cffc5fdcd3a2a0417a3feb21185b0e703fb7d24a3b3510,url,MacSync,media,55,100,,ThreatFox,2026-12-28 17:27:06 UTC,0
+http://word.hostnac.com/slw,url,SNOWLIGHT,media,55,100,,ThreatFox,2026-12-28 17:12:25 UTC,0
+https://strattonoakmonttrading.com/,url,Unknown malware,media,55,90,,ThreatFox,2026-12-28 10:31:00 UTC,1
+https://138.197.187.227/gate,url,Vidar,media,55,100,,ThreatFox,2026-12-28 08:24:20 UTC,1
+https://164.92.238.75/gate,url,Vidar,media,55,100,,ThreatFox,2026-12-28 08:24:20 UTC,1
+https://165.22.83.247/gate,url,Vidar,media,55,100,,ThreatFox,2026-12-28 08:24:20 UTC,1
+https://t.me/m37xs,url,Vidar,media,55,100,,ThreatFox,2026-12-28 08:24:20 UTC,1
+https://steamcommunity.com/profiles/76561198580933218,url,Vidar,media,55,100,,ThreatFox,2026-12-28 08:24:20 UTC,1
+https://multirobx.cc/downloads/roblox-shaders.zip,url,Unknown malware,media,55,100,,ThreatFox,2026-12-28 08:23:42 UTC,1
+https://rbxmulti.ac/api/sync-state,url,Unknown malware,media,55,100,,ThreatFox,2026-12-28 08:23:42 UTC,1
+https://roblotools.lat/submit,url,Unknown malware,media,55,100,,ThreatFox,2026-12-28 08:23:25 UTC,1
+http://45.194.92.101:48280/worker.sparc64,url,XMRIG,media,55,92,,ThreatFox,2026-12-28 08:22:13 UTC,1
+http://185.226.93.147:1001/bins.sh,url,Mirai,media,55,96,,ThreatFox,2026-12-28 08:22:13 UTC,1
+http://117.55.225.125:18080/scripts/deploy.sh?tok=s2t816511,url,XMRIG,media,55,96,,ThreatFox,2026-12-28 08:22:13 UTC,1
+http://205.166.28.194/bins/pi586,url,Mirai,media,55,95,,ThreatFox,2026-12-28 08:22:12 UTC,1
+http://205.166.28.194/bins/qv3-bot.x86_64,url,Mirai,media,55,95,,ThreatFox,2026-12-28 08:22:11 UTC,1
+http://167.104.162.167:8000/defoff3.cmd,url,Unknown Loader,media,54,93,,ThreatFox,2026-12-29 05:12:54 UTC,0
+http://167.104.162.167:8000/defoff2.ps1,url,Unknown Loader,media,54,95,,ThreatFox,2026-12-29 05:12:53 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798340878,url,Unknown malware,media,54,95,,ThreatFox,2026-12-29 04:43:14 UTC,0
+http://79.124.40.86:8123/n/sysmon.sh,url,Unknown malware,media,54,90,,ThreatFox,2026-12-29 03:09:11 UTC,0
+http://79.124.40.86:8123/n/boot.sh,url,Unknown malware,media,54,90,,ThreatFox,2026-12-29 03:09:11 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798335115,url,Unknown malware,media,54,95,,ThreatFox,2026-12-29 03:02:49 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798329993,url,Unknown malware,media,54,95,,ThreatFox,2026-12-29 02:35:52 UTC,0
+https://ba4l3cgmle52.chunhuawuduhtd.com/UCJTG3t8P?v=1798330633,url,Unknown malware,media,54,95,,ThreatFox,2026-12-29 02:35:50 UTC,0
+https://ba4l3cgmle52.chunhuawuduhtd.com/UCJTG3t8P?v=1798329353,url,Unknown malware,media,54,95,,ThreatFox,2026-12-29 01:45:41 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798321029,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 23:45:01 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798450525,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 23:44:58 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798445403,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 23:44:55 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798446044,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 23:34:41 UTC,0
+https://idfcfirstbank.vercel.app/image/IDFC.apk,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 20:24:12 UTC,0
+https://idfcfirstbank.vercel.app/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 20:24:10 UTC,0
+http://103.47.145.116:9412/launchb.sh,url,Unknown Loader,media,54,91,,ThreatFox,2026-12-28 19:58:43 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798438999,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 19:22:27 UTC,0
+https://starlinkecadastro.com/downloads/Starlink.apk,url,BTMOB RAT,media,54,90,,ThreatFox,2026-12-28 19:12:13 UTC,0
+https://starlinkecadastro.com/,url,BTMOB RAT,media,54,90,,ThreatFox,2026-12-28 19:12:10 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798413388,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 19:02:02 UTC,0
+http://205.166.28.194/bins/qv3-bot.armv5l,url,Mirai,media,54,96,,ThreatFox,2026-12-28 18:55:38 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798303742,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 18:31:50 UTC,0
+https://apkgelora.pages.dev/gelora.apk,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 17:44:10 UTC,0
+https://apkgelora.pages.dev/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 17:44:08 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798469113,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 17:44:06 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798468473,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 17:44:04 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798462071,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 17:44:02 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798461431,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 17:44:00 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798456950,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 17:43:58 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798456309,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 17:32:53 UTC,0
+https://u6yx2l9p3sy8.wucunhtgeng.com/UCJTG3t8P?v=1798449885,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 17:32:51 UTC,0
+http://160.119.71.127:8081/bins/arm7,url,Mirai,media,54,96,,ThreatFox,2026-12-28 15:54:00 UTC,0
+http://188.244.117.159/bins.sh,url,Unknown Loader,media,54,96,,ThreatFox,2026-12-28 15:53:59 UTC,0
+http://188.244.117.159/mortem/mortem.mips64,url,Mirai,media,54,92,,ThreatFox,2026-12-28 15:53:50 UTC,0
+http://188.244.117.159/mortem/mortem.powerpc,url,Unknown Loader,media,54,92,,ThreatFox,2026-12-28 15:53:49 UTC,0
+http://38.133.142.167/ohshit.sh,url,Mirai,media,54,96,,ThreatFox,2026-12-28 15:53:49 UTC,0
+https://hdfcbankapp.netlify.app/Hdfc%20credit%20card.apk,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 15:44:36 UTC,0
+https://hdfcbankapp.netlify.app/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 15:44:32 UTC,0
+https://www.electrum-hub.org/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 15:31:01 UTC,0
+https://mparivahan-support.netlify.app/static/mParivahan.apk,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 15:24:16 UTC,0
+https://mparivahan-support.netlify.app/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 15:24:13 UTC,0
+https://ba4l3cgmle52.chunhuawuduhtd.com/UCJTG3t8P?v=1798292858,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 15:13:57 UTC,0
+https://telcel-vip.top/,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 15:13:54 UTC,0
+http://160.119.71.127:8081/bins/spc,url,Unknown Loader,media,54,93,,ThreatFox,2026-12-28 13:53:50 UTC,1
+http://160.119.71.127:8081/bins/arc,url,Mirai,media,54,95,,ThreatFox,2026-12-28 13:53:49 UTC,1
+http://160.119.71.127:8081/bins/arm,url,Unknown Loader,media,54,95,,ThreatFox,2026-12-28 13:53:49 UTC,1
+https://in.challan.trade/,url,Unknown malware,media,54,95,,ThreatFox,2026-12-28 10:28:01 UTC,1
+http://160.119.71.127:8081/bins/ppc,url,Unknown Loader,media,54,95,,ThreatFox,2026-12-28 08:48:10 UTC,1
+http://160.119.71.127:8081/bins/arm5,url,Mirai,media,54,94,,ThreatFox,2026-12-28 08:48:09 UTC,1
+http://2.26.125.60/dlr.mips,url,Mirai,media,54,92,,ThreatFox,2026-12-28 08:24:25 UTC,1
+http://2.26.125.60/dlr.x86,url,Mirai,media,54,93,,ThreatFox,2026-12-28 08:24:25 UTC,1
+http://160.119.71.127:8081/bins/i686,url,Mirai,media,54,92,,ThreatFox,2026-12-28 08:24:23 UTC,1
+http://2.26.125.60/mirai.arm7,url,XMRIG,media,54,96,,ThreatFox,2026-12-28 08:24:22 UTC,1
+http://160.119.71.127:8081/bins/arm6,url,Mirai,media,54,94,,ThreatFox,2026-12-28 08:24:22 UTC,1
+http://2.26.125.60/dlr.arm7,url,Mirai,media,54,90,,ThreatFox,2026-12-28 08:24:21 UTC,1
+http://160.119.71.127:8081/bins/mips,url,Mirai,media,54,92,,ThreatFox,2026-12-28 08:24:19 UTC,1
+http://160.119.71.127:8081/bins/m68k,url,Mirai,media,54,92,,ThreatFox,2026-12-28 08:24:18 UTC,1
+http://2.26.125.60/dlr.mpsl,url,Mirai,media,54,92,,ThreatFox,2026-12-28 08:24:17 UTC,1
+http://2.26.125.60/mirai.mips,url,XMRIG,media,54,96,,ThreatFox,2026-12-28 08:24:16 UTC,1
+http://160.119.71.127:8081/loader,url,Mirai,media,54,93,,ThreatFox,2026-12-28 08:24:11 UTC,1
+http://160.119.71.127:8081/bins/i486,url,Mirai,media,54,92,,ThreatFox,2026-12-28 08:24:10 UTC,1
+http://46.19.140.50:9080/setup.ps1,url,Unknown Loader,media,54,93,,ThreatFox,2026-12-28 08:23:39 UTC,1
+http://216.203.20.219:18080/artifacts/evil.dll,url,Unknown Loader,media,54,91,,ThreatFox,2026-12-28 08:23:39 UTC,1
+https://pastebin.com/raw/JJ15jvXK,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 08:22:41 UTC,1
+http://20.48.57.106:18082/qz_pack.sh,url,Unknown Stealer,media,54,92,,ThreatFox,2026-12-28 08:22:34 UTC,1
+http://89.169.111.62:18080/v50a/Agent.class,url,Unknown RAT,media,54,92,,ThreatFox,2026-12-28 08:22:34 UTC,1
+http://94.249.172.164:18081/j2,url,Unknown Loader,media,54,93,,ThreatFox,2026-12-28 08:22:34 UTC,1
+http://2.26.125.60/mirai.arm6,url,XMRIG,media,54,95,,ThreatFox,2026-12-28 08:22:33 UTC,1
+http://38.60.91.248:18099/p.ps1,url,Unknown RAT,media,54,94,,ThreatFox,2026-12-28 08:22:17 UTC,1
+http://20.48.57.106:18082/t4/_root_bd_81.sh,url,Unknown RAT,media,54,92,,ThreatFox,2026-12-28 08:22:17 UTC,1
+http://104.233.233.97/install_vcsa.sh,url,Unknown RAT,media,54,96,,ThreatFox,2026-12-28 08:22:17 UTC,1
+http://38.60.91.248:18099/dlcurl.ps1,url,Unknown Loader,media,54,96,,ThreatFox,2026-12-28 08:22:16 UTC,1
+http://46.151.182.234:8899/a.ps1,url,Unknown RAT,media,54,94,,ThreatFox,2026-12-28 08:22:15 UTC,1
+http://43.165.5.65:9111/wfkeep.bat,url,Unknown Loader,media,54,92,,ThreatFox,2026-12-28 08:22:15 UTC,1
+http://94.249.172.164:18081/n-mipsel,url,Unknown Loader,media,54,94,,ThreatFox,2026-12-28 08:22:09 UTC,1
+http://94.249.172.164:18081/m,url,Unknown Loader,media,54,90,,ThreatFox,2026-12-28 08:22:08 UTC,1
+http://20.48.57.106:18082/www/qz_aarch64.so,url,Unknown Loader,media,54,95,,ThreatFox,2026-12-28 08:22:07 UTC,1
+http://43.228.125.140:8888/RuntimeBroker.exe,url,Unknown RAT,media,54,92,,ThreatFox,2026-12-28 08:22:07 UTC,1
+http://38.60.91.248:18099/dl443.ps1,url,Unknown Loader,media,54,93,,ThreatFox,2026-12-28 08:22:06 UTC,1
+http://43.165.5.65:9100/inject.sh,url,Unknown Loader,media,54,92,,ThreatFox,2026-12-28 08:22:05 UTC,1
+https://neveldigital.com.br/captcha.html,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 07:31:00 UTC,1
+https://sulishibank.xyz/,url,Unknown malware,media,54,90,,ThreatFox,2026-12-28 06:01:00 UTC,1
+http://115.50.71.168:52328/Mozi.m,url,Mozi,media,53,75,,ThreatFox,2026-12-28 10:28:14 UTC,1
+http://60.24.123.116:38452/Mozi.m,url,Mozi,media,53,75,,ThreatFox,2026-12-28 08:15:13 UTC,1
+http://91.9.209.83:45631/Mozi.m,url,Mozi,media,52,75,,ThreatFox,2026-12-28 20:57:30 UTC,0
+http://hsn3.eu/arch/x86_64,url,Mirai,media,52,75,,ThreatFox,2026-12-28 08:23:32 UTC,1
+http://hsn3.eu/arch/i586,url,Mirai,media,52,75,,ThreatFox,2026-12-28 08:23:31 UTC,1
+http://hsn3.eu/arch/sparc,url,Mirai,media,52,75,,ThreatFox,2026-12-28 08:23:31 UTC,1
+http://hsn3.eu/arch/powerpc,url,Mirai,media,52,75,,ThreatFox,2026-12-28 08:23:30 UTC,1
+http://hsn3.eu/arch/armv4l,url,Mirai,media,52,75,,ThreatFox,2026-12-28 08:23:30 UTC,1
+http://hsn3.eu/arch/mipsel,url,Mirai,media,52,75,,ThreatFox,2026-12-28 08:23:29 UTC,1
+https://push.shortad.net/download/update2?it=push&ts=1797483489,url,Unknown malware,media,51,75,,ThreatFox,2026-12-29 04:41:33 UTC,0
+https://github.com/levianderson715-ui/xw/releases/download/Anything/xword.exe,url,ATOMSILO,media,51,75,,ThreatFox,2026-12-29 01:08:45 UTC,0
+http://190.111.112.94:50433/bin.sh,url,Mozi,media,51,75,,ThreatFox,2026-12-29 00:18:15 UTC,0
+http://117.102.208.80:36500/i,url,Mozi,media,51,75,,ThreatFox,2026-12-29 00:18:14 UTC,0
+http://103.68.95.197:33057/i,url,Mirai,media,51,75,,ThreatFox,2026-12-29 00:18:14 UTC,0
+http://114.228.0.37:57100/i,url,Mirai,media,51,75,,ThreatFox,2026-12-29 00:18:13 UTC,0
+http://182.121.112.37:56428/i,url,Mozi,media,51,75,,ThreatFox,2026-12-29 00:18:12 UTC,0
+http://185.226.93.147:1001/arm7,url,Mirai,media,51,75,,ThreatFox,2026-12-28 22:21:18 UTC,0
+http://185.226.93.147:1001/armv7l,url,Mirai,media,51,75,,ThreatFox,2026-12-28 22:20:35 UTC,0
+http://182.116.93.187:52807/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 22:20:08 UTC,0
+http://182.116.93.187:52807/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 22:19:54 UTC,0
+http://149.245.192.209:8090/wmvault.ps1,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 19:11:46 UTC,0
+http://149.245.192.209:8090/run.bat,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 19:11:46 UTC,0
+http://61.162.203.117:56358/i,url,Mozi,media,51,75,,ThreatFox,2026-12-28 18:53:19 UTC,0
+http://82.89.231.92:56197/i,url,Mozi,media,51,75,,ThreatFox,2026-12-28 18:53:18 UTC,0
+http://79.124.40.86/boot.sh,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 18:50:03 UTC,0
+http://222.137.144.228:55331/i,url,Mozi,media,51,75,,ThreatFox,2026-12-28 18:40:18 UTC,0
+http://222.137.144.228:55331/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 18:34:18 UTC,0
+http://27.10.42.66:54585/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 18:27:18 UTC,0
+http://103.213.112.219:38184/Mozi.a,url,Mozi,media,51,75,,ThreatFox,2026-12-28 18:18:11 UTC,0
+http://143.246.211.95:8080/agent/Windows_serviceag.exe,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 18:04:06 UTC,0
+http://143.246.211.95:8080/a.ps1,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 18:04:05 UTC,0
+http://61.162.203.117:56358/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 17:37:18 UTC,0
+http://1.70.76.114:54209/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 17:12:19 UTC,0
+http://104.8.80.138:58121/Mozi.a,url,Mozi,media,51,75,,ThreatFox,2026-12-28 17:11:52 UTC,0
+http://82.89.231.92:56197/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 16:57:22 UTC,0
+http://27.10.42.66:54585/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 16:57:20 UTC,0
+http://123.129.57.114:33213/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 16:43:20 UTC,0
+http://1.70.76.114:54209/i,url,Mozi,media,51,75,,ThreatFox,2026-12-28 16:29:21 UTC,0
+http://1.70.76.114:54209/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 16:20:22 UTC,0
+http://82.89.231.92:56197/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 15:29:13 UTC,0
+http://42.225.203.65:57182/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 15:18:12 UTC,0
+http://42.225.203.65:57182/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 15:14:13 UTC,0
+http://42.58.213.136:49771/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 15:14:12 UTC,0
+http://42.58.213.136:49771/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 15:12:15 UTC,0
+http://42.7.168.195:51952/i,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 15:04:16 UTC,0
+http://123.129.57.114:33213/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 14:29:23 UTC,0
+http://182.122.237.230:54055/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 14:11:24 UTC,1
+http://115.197.203.98:58475/i,url,Mozi,media,51,75,,ThreatFox,2026-12-28 13:54:10 UTC,1
+http://113.236.116.44:43802/i,url,Mozi,media,51,75,,ThreatFox,2026-12-28 13:54:10 UTC,1
+http://112.248.163.35:60928/i,url,Mozi,media,51,75,,ThreatFox,2026-12-28 13:54:10 UTC,1
+http://5.175.221.19:9982/wajio291/deathstararmv5l,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:09 UTC,1
+http://222.141.141.137:47800/i,url,Mozi,media,51,75,,ThreatFox,2026-12-28 13:54:09 UTC,1
+http://196.190.0.118:58891/i,url,Mozi,media,51,75,,ThreatFox,2026-12-28 13:54:09 UTC,1
+http://5.175.221.19:9982/wajio291/deathstarm68k,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:08 UTC,1
+http://5.175.221.19:9982/wajio291/deathstararmv7l,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:08 UTC,1
+http://5.175.221.19:9982/wajio291/deathstararmv6l,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:08 UTC,1
+http://5.175.221.19:9982/wajio291/deathstarsparc,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:07 UTC,1
+http://5.175.221.19:9982/wajio291/deathstarpowerpc,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:07 UTC,1
+http://85.121.148.131/bins/net.arc,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:06 UTC,1
+http://160.191.243.95/most-x86,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:06 UTC,1
+http://160.191.243.95/most-spc,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:06 UTC,1
+http://160.191.243.95/most-arm,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:06 UTC,1
+http://85.121.148.131/bins/net.arm5,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:05 UTC,1
+http://85.121.148.131/bins/net.arm,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:04 UTC,1
+http://85.121.148.131/bins/net.i486,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:03 UTC,1
+http://85.121.148.131/bins/net.arm7,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:03 UTC,1
+http://85.121.148.131/bins/net.arm6,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:03 UTC,1
+http://60.214.22.181:57109/i,url,Mozi,media,51,75,,ThreatFox,2026-12-28 13:54:02 UTC,1
+http://85.121.148.131/bins/net.mips,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:02 UTC,1
+http://85.121.148.131/bins/net.m68k,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:02 UTC,1
+http://85.121.148.131/bins/net.i686,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:02 UTC,1
+http://85.121.148.131/bins/net.mpsl,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:01 UTC,1
+http://85.121.148.131/bins/net.spc,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:00 UTC,1
+http://85.121.148.131/bins/net.sh4,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:00 UTC,1
+http://85.121.148.131/bins/net.ppc,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:54:00 UTC,1
+http://85.121.148.131/bins/kla.sh,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:59 UTC,1
+http://85.121.148.131/bins/net.x86_64,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:59 UTC,1
+http://85.121.148.131/bins/net.x86,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:59 UTC,1
+http://204.10.161.68/bot.arm7,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:58 UTC,1
+http://45.207.157.28/qkuys.sh,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:57 UTC,1
+http://45.207.157.28/install.sh,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:57 UTC,1
+http://77.239.124.166:8080/bins/arm7,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:57 UTC,1
+http://180.93.63.2/arm7,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:56 UTC,1
+http://93.152.220.44:8123/xmrig,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:56 UTC,1
+http://64.89.163.224/juan.apk,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:55 UTC,1
+http://45.198.224.34:48180/spider,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:54 UTC,1
+http://k.vietnam852.com:88/look/xmrig.bin,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:54 UTC,1
+http://154.219.116.232/a7,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:54 UTC,1
+http://176.97.212.100:24381/bins,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:53 UTC,1
+http://45.146.91.110/m02,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:53 UTC,1
+http://54.86.87.30:8899/microsocks,url,Unknown Loader,media,51,75,,ThreatFox,2026-12-28 13:53:53 UTC,1
+http://120.28.219.218:39333/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 13:32:40 UTC,1
+http://185.226.93.242:1001/android_arm,url,Mirai,media,51,75,,ThreatFox,2026-12-28 13:31:41 UTC,1
+http://185.226.93.242:1001/android_arm64,url,Mirai,media,51,75,,ThreatFox,2026-12-28 13:31:34 UTC,1
+http://185.226.93.242:1001/x86,url,Mirai,media,51,75,,ThreatFox,2026-12-28 13:31:33 UTC,1
+http://185.226.93.242:1001/bins.sh,url,Mirai,media,51,75,,ThreatFox,2026-12-28 13:31:31 UTC,1
+http://185.226.93.242:1001/arm,url,Mirai,media,51,75,,ThreatFox,2026-12-28 13:31:30 UTC,1
+http://185.226.93.242:1001/arm6,url,Mirai,media,51,75,,ThreatFox,2026-12-28 13:31:29 UTC,1
+http://185.226.93.242:1001/mips,url,Mirai,media,51,75,,ThreatFox,2026-12-28 13:31:27 UTC,1
+http://185.226.93.242:1001/i386,url,Mirai,media,51,75,,ThreatFox,2026-12-28 13:31:26 UTC,1
+http://185.226.93.242:1001/amd64,url,Mirai,media,51,75,,ThreatFox,2026-12-28 13:31:24 UTC,1
+http://185.226.93.242:1001/mipsle,url,Mirai,media,51,75,,ThreatFox,2026-12-28 13:31:23 UTC,1
+http://185.226.93.242:1001/arm5,url,Mirai,media,51,75,,ThreatFox,2026-12-28 13:31:22 UTC,1
+http://185.226.93.242:1001/arm64,url,Mirai,media,51,75,,ThreatFox,2026-12-28 13:31:20 UTC,1
+http://185.226.93.242:1001/armv7l,url,Mirai,media,51,75,,ThreatFox,2026-12-28 13:31:19 UTC,1
+http://185.226.93.242:1001/arm7,url,Mirai,media,51,75,,ThreatFox,2026-12-28 13:31:17 UTC,1
+http://120.28.219.218:39333/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 13:28:53 UTC,1
+http://120.28.217.230:36756/i,url,Mozi,media,51,75,,ThreatFox,2026-12-28 12:26:26 UTC,1
+http://202.163.102.182:50092/Mozi.a,url,Mozi,media,51,75,,ThreatFox,2026-12-28 12:18:24 UTC,1
+http://124.6.169.54:50837/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 11:38:14 UTC,1
+http://87.229.95.202/bins/.5r3fqt67ew531has4231.arm,url,Mirai,media,51,75,,ThreatFox,2026-12-28 10:58:17 UTC,1
+http://87.229.95.202/bins/.5r3fqt67ew531has4231.i686,url,Mirai,media,51,75,,ThreatFox,2026-12-28 10:46:18 UTC,1
+http://87.229.95.202/bins/.5r3fqt67ew531has4231.mpsl,url,Mirai,media,51,75,,ThreatFox,2026-12-28 10:45:45 UTC,1
+http://87.229.95.202/bins/.5r3fqt67ew531has4231.sh4,url,Mirai,media,51,75,,ThreatFox,2026-12-28 10:45:44 UTC,1
+http://87.229.95.202/bins/.5r3fqt67ew531has4231.x86,url,Mirai,media,51,75,,ThreatFox,2026-12-28 10:45:42 UTC,1
+http://87.229.95.202/bins/.5r3fqt67ew531has4231.mips,url,Mirai,media,51,75,,ThreatFox,2026-12-28 10:45:41 UTC,1
+http://87.229.95.202/bins/.5r3fqt67ew531has4231.arm7,url,Mirai,media,51,75,,ThreatFox,2026-12-28 10:45:40 UTC,1
+http://87.229.95.202/bins/.5r3fqt67ew531has4231.m68k,url,Mirai,media,51,75,,ThreatFox,2026-12-28 10:45:39 UTC,1
+http://87.229.95.202/bins/.5r3fqt67ew531has4231.arm6,url,Mirai,media,51,75,,ThreatFox,2026-12-28 10:45:37 UTC,1
+http://87.229.95.202/bins/.5r3fqt67ew531has4231.ppc,url,Mirai,media,51,75,,ThreatFox,2026-12-28 10:45:31 UTC,1
+http://120.28.217.230:36756/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:25:51 UTC,1
+http://120.28.217.230:36756/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:23:52 UTC,1
+https://pastefy.app/nKUUe5dO/raw,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 08:23:43 UTC,1
+https://pastebin.com/raw/1BaB8nSp,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 08:23:43 UTC,1
+http://104.105.204.49:8000/shota_x86_64,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:37 UTC,1
+http://hsn3.eu/arch/i686,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:34 UTC,1
+http://hsn3.eu/arch/armv5l,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:34 UTC,1
+http://hsn3.eu/arch/armv6l,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:33 UTC,1
+http://hsn3.eu/arch/armv7l,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:33 UTC,1
+http://hsn3.eu/arch/mips,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:32 UTC,1
+http://14.20.204.132:38187/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:23:25 UTC,1
+http://42.234.245.191:38046/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:23:24 UTC,1
+http://42.234.245.191:38046/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:23:21 UTC,1
+http://61.52.151.218:59011/i,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:23:19 UTC,1
+http://16.5.7.221/ok,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:16 UTC,1
+http://16.5.7.221/zaturaarm5,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:16 UTC,1
+http://16.5.7.221/zaturaarm7,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:15 UTC,1
+http://16.5.7.221/zaturam68k,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:15 UTC,1
+http://16.5.7.221/zaturappc,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:14 UTC,1
+http://16.5.7.221/zaturaarm,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:14 UTC,1
+http://16.5.7.221/zaturash4,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:13 UTC,1
+http://16.5.7.221/zaturax86,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:13 UTC,1
+http://16.5.7.221/zaturaarm6,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:13 UTC,1
+http://16.5.7.221/zaturampsl,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:12 UTC,1
+http://16.5.7.221/zaturax64,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:12 UTC,1
+http://16.5.7.221/zaturaspc,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:23:12 UTC,1
+http://14.20.204.132:38187/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:23:03 UTC,1
+http://182.116.116.164:40257/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:23:00 UTC,1
+http://182.116.116.164:40257/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:59 UTC,1
+http://120.28.219.129:44703/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:58 UTC,1
+http://124.6.167.16:41026/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:57 UTC,1
+http://124.6.167.16:41026/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:57 UTC,1
+http://60.214.22.181:57109/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:56 UTC,1
+http://182.121.112.37:56428/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:55 UTC,1
+http://182.121.112.37:56428/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:53 UTC,1
+http://60.214.22.181:57109/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:52 UTC,1
+http://45.83.123.29/cleanfda/init.sh,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 08:22:50 UTC,1
+http://en2an.top/cleanfda/init.sh,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 08:22:49 UTC,1
+http://222.139.100.35:46534/i,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:48 UTC,1
+http://61.52.151.218:59011/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:45 UTC,1
+http://61.52.151.218:59011/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:43 UTC,1
+http://123.130.130.14:34284/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:43 UTC,1
+https://pastebin.com/raw/xM0v1wps,url,Unknown malware,media,51,75,,ThreatFox,2026-12-28 08:22:41 UTC,1
+http://120.28.219.129:44703/Mozi.m,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:39 UTC,1
+http://61.246.21.162:55745/.i,url,Hajime,media,51,75,,ThreatFox,2026-12-28 08:22:30 UTC,1
+http://43.229.72.34/windyloveyou/windy.spc,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:29 UTC,1
+http://43.229.72.34/windyloveyou/windy.x86_64,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:29 UTC,1
+http://43.229.72.34/windyloveyou/windy.mpsl,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:26 UTC,1
+http://43.229.72.34/windyloveyou/windy.sh4,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:25 UTC,1
+http://43.229.72.34/windyloveyou/windy.ppc,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:24 UTC,1
+http://43.229.72.34/windyloveyou/windy.arm,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:23 UTC,1
+http://43.229.72.34/windyloveyou/windy.arm7,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:22 UTC,1
+http://43.229.72.34/windyloveyou/windy.x86,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:21 UTC,1
+http://43.229.72.34/windyloveyou/windy.mips,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:21 UTC,1
+http://43.229.72.34/windyloveyou/windy.m68k,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:20 UTC,1
+http://43.229.72.34/windyloveyou/windy.arm6,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:20 UTC,1
+http://43.229.72.34/windyloveyou/windy.arm5,url,Mirai,media,51,75,,ThreatFox,2026-12-28 08:22:20 UTC,1
+http://27.11.216.207:52225/Mozi.6,url,Mozi,media,51,75,,ThreatFox,2026-12-28 08:22:19 UTC,1
+http://27.37.102.159:51674/Mozi.m,url,Mozi,media,49,50,,ThreatFox,2026-12-28 20:55:31 UTC,0
+http://27.37.102.159:51674/Mozi.6,url,Mozi,media,49,50,,ThreatFox,2026-12-28 20:49:30 UTC,0
+https://drive.google.com/uc?export=download&id=11NAZslAWBWkK1b4dFviELvvgWl48QHr6,url,CloudEyE,media,49,50,,ThreatFox,2026-12-28 10:35:56 UTC,1
+https://2.26.200.155:18443/api/w/v1/bastion/connectors/install.sh,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 23:07:40 UTC,0
+http://185.226.93.147:1001/arm5,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 23:04:39 UTC,0
+http://185.226.93.147:1001/mipsle,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 23:04:23 UTC,0
+http://185.226.93.147:1001/mips,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 23:04:07 UTC,0
+http://185.226.93.242:1001/bot.exe,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 23:02:38 UTC,0
+http://185.226.93.147:1001/i386,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 23:02:23 UTC,0
+http://185.226.93.147:1001/x86,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 23:02:09 UTC,0
+http://185.226.93.147:1001/arm6,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 23:01:40 UTC,0
+http://185.226.93.147:1001/arm,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 23:01:13 UTC,0
+http://115.230.115.160:44121/i,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 19:03:21 UTC,0
+http://122.156.143.62:54338/Mozi.6,url,Mozi,media,48,50,,ThreatFox,2026-12-28 18:00:23 UTC,0
+http://2.26.252.218/bins/upgrade.sh,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 16:23:20 UTC,0
+http://122.156.143.62:54338/Mozi.m,url,Mozi,media,48,50,,ThreatFox,2026-12-28 16:14:18 UTC,0
+http://125.117.192.181:43519/i,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 14:21:27 UTC,0
+http://c9mexo.nyu9.com/release/kkk/wincmd6.ps1,url,Unknown Loader,media,48,50,,ThreatFox,2026-12-28 13:53:52 UTC,1
+http://163.142.87.46:60936/Mozi.m,url,Mozi,media,48,50,,ThreatFox,2026-12-28 13:45:40 UTC,1
+http://123.190.28.3:45089/i,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 13:20:33 UTC,1
+http://144.172.92.216:8897/rubeus.exe.gz,url,Unknown Loader,media,48,50,,ThreatFox,2026-12-28 11:49:00 UTC,1
+http://144.172.92.216:8897/rubeus.exe,url,Rubeus,media,48,50,,ThreatFox,2026-12-28 11:48:59 UTC,1
+http://163.142.78.92:38197/Mozi.m,url,Mozi,media,48,50,,ThreatFox,2026-12-28 11:31:14 UTC,1
+http://87.229.95.202/bins/.5r3fqt67ew531has4231.arm5,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 10:45:36 UTC,1
+http://87.229.95.202/bins/.5r3fqt67ew531has4231.i586,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 10:45:35 UTC,1
+http://87.229.95.202/snoopy.sh,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 10:45:32 UTC,1
+https://drive.google.com/uc?export=download&id=1ELoiNSVTziaBatbVNZQWxal_RsriCCrt,url,CloudEyE,media,48,50,,ThreatFox,2026-12-28 10:35:56 UTC,1
+https://drive.google.com/uc?export=download&id=1CGkeZyH2aFvlc_s_1D4WWtgHLoHWyhQ7,url,CloudEyE,media,48,50,,ThreatFox,2026-12-28 10:35:56 UTC,1
+https://drive.google.com/uc?export=download&id=1C-K3KpQoFCqeIvTziAaSxcN9rn5ZA4Bb,url,CloudEyE,media,48,50,,ThreatFox,2026-12-28 10:35:55 UTC,1
+http://139.135.60.173:42849/Mozi.m,url,Mozi,media,48,50,,ThreatFox,2026-12-28 08:56:25 UTC,1
+http://c9mexo.nyu9.com/cli/syswapd0.exe,url,Unknown Loader,media,48,50,,ThreatFox,2026-12-28 08:24:09 UTC,1
+http://c9mexo.nyu9.com/release/kkk/wincmd5.ps1,url,Unknown Loader,media,48,50,,ThreatFox,2026-12-28 08:24:09 UTC,1
+http://123.190.161.33:50257/i,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 08:23:28 UTC,1
+http://16.5.7.221/zaturamips,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 08:23:11 UTC,1
+http://163.142.92.155:44839/Mozi.6,url,Mozi,media,48,50,,ThreatFox,2026-12-28 08:23:03 UTC,1
+http://123.129.135.152:48802/i,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 08:22:51 UTC,1
+http://59.103.119.212:36595/Mozi.m,url,Mozi,media,48,50,,ThreatFox,2026-12-28 08:22:49 UTC,1
+http://153.117.37.39:51138/Mozi.a,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 08:22:43 UTC,1
+http://43.229.72.34:80/huhu/titanjr.mips,url,Unknown malware,media,48,50,,ThreatFox,2026-12-28 08:22:24 UTC,1
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/packages/hls/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:13 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/packages/kvs-client/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:13 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/survey-resources/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:13 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/server-plugins/request-resources/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:13 UTC,0
+https://raw.githubusercontent.com/infotechbrains-dev/idurar-erp-crm/refs/heads/master/backend/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:13 UTC,0
+https://raw.githubusercontent.com/Vrajcoding/joplin/refs/heads/dev/packages/turndown/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:13 UTC,0
+https://raw.githubusercontent.com/hammad-waseem/metaplex-nextjs-tailwind-template/refs/heads/main/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:13 UTC,0
+https://raw.githubusercontent.com/sesentayseis/AppGallery/refs/heads/master/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:13 UTC,0
+https://raw.githubusercontent.com/infotechbrains-dev/typebot.io/refs/heads/main/apps/landing-page/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:13 UTC,0
+https://raw.githubusercontent.com/infotechbrains-dev/typebot.io/refs/heads/main/packages/embeds/js/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:13 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/tags-resources/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:13 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/analytics-collector-resources/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:13 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/server-plugins/task-resources/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:13 UTC,0
+https://raw.githubusercontent.com/francisnaga/Coram/refs/heads/main/frontend/postcss.config.mjs,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:13 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/diffview-resources/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:13 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/models/inventory/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:12 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/server/server-storage/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:12 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/calendar/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:12 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/chunter/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:12 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/models/process/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:12 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/test-management/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:12 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/server-plugins/contact-resources/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:12 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/models/setting/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:12 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/server/account/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:12 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/models/drive/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:12 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/packages/panel/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:12 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/emoji-resources/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:11 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/recruit/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:11 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/server/core/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:11 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/contact/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:11 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/server-plugins/gmail-resources/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:11 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/print-resources/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:11 UTC,0
+https://raw.githubusercontent.com/mehedishishir0/seoul_mirage_dashboard-mern/refs/heads/main/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:10 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/packages/platform/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:10 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/models/hr/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:08 UTC,0
+https://raw.githubusercontent.com/mehedishishir0/business_consultation-frontend/refs/heads/main/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:08 UTC,0
+https://raw.githubusercontent.com/infotechbrains-dev/plane-clone/refs/heads/preview/packages/utils/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:08 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/notification/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:08 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/server-plugins/hr-resources/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:08 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/desktop-downloads-resources/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:08 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/services/github/github/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:08 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/models/notification/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:07 UTC,0
+https://raw.githubusercontent.com/maimu-nah/Suitlease-Frontend/refs/heads/main/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:07 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/questions-resources/init,url,malware_download,media,40,,,URLhaus,2026-12-29 05:21:07 UTC,0
+http://179.49.213.85:18498/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:18:13 UTC,0
+http://197.232.169.41:8901/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:18:12 UTC,0
+http://2.193.49.37:16768/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:18:12 UTC,0
+http://178.245.163.224:56021/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:18:11 UTC,0
+http://191.183.212.150:36812/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:18:10 UTC,0
+http://213.45.181.60:31258/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:18:08 UTC,0
+http://175.212.228.95:59628/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:18:08 UTC,0
+http://109.63.118.197:24209/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:18:08 UTC,0
+http://221.150.212.219:52135/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:18:08 UTC,0
+http://46.184.163.21:9037/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:18:07 UTC,0
+http://46.42.119.52:62171/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:18:07 UTC,0
+http://46.184.155.69:49609/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:18:06 UTC,0
+http://188.56.245.185:28333/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:18:06 UTC,0
+http://41.74.122.153:16856/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:18:06 UTC,0
+http://46.184.160.134:5764/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:18:05 UTC,0
+http://42.238.121.191:37770/i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:17:07 UTC,0
+http://171.213.225.248:59141/i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:17:07 UTC,0
+http://171.213.225.248:59141/bin.sh,url,malware_download,media,40,,,URLhaus,2026-12-29 05:17:07 UTC,0
+http://123.9.220.222:35641/i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:17:06 UTC,0
+http://222.140.183.85:53436/bin.sh,url,malware_download,media,40,,,URLhaus,2026-12-29 05:11:06 UTC,0
+http://222.127.76.238:40801/bin.sh,url,malware_download,media,40,,,URLhaus,2026-12-29 05:08:15 UTC,0
+http://80.137.225.182:40913/bin.sh,url,malware_download,media,40,,,URLhaus,2026-12-29 05:06:11 UTC,0
+http://154.23.26.24:21697/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:04:12 UTC,0
+http://66.212.187.209:61731/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:04:08 UTC,0
+http://188.56.34.181:23721/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:04:08 UTC,0
+http://188.56.6.175:38047/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:04:08 UTC,0
+http://109.63.118.190:4710/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:04:07 UTC,0
+http://46.184.162.45:61134/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:04:07 UTC,0
+http://5.25.108.63:62612/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:04:07 UTC,0
+http://109.63.118.194:30490/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:04:07 UTC,0
+http://46.184.161.17:26374/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:04:07 UTC,0
+http://41.74.122.153:45573/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:03:13 UTC,0
+http://154.126.222.2:21064/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:03:13 UTC,0
+http://89.232.74.126:2060/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:03:12 UTC,0
+http://42.53.234.92:51084/bin.sh,url,malware_download,media,40,,,URLhaus,2026-12-29 05:03:12 UTC,0
+http://188.56.195.150:32178/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 05:03:12 UTC,0
+https://github.com/ki1bytee/wemod-enhancer/releases/download/2.1.1.0/WandEnhancer.exe,url,malware_download,media,40,,,URLhaus,2026-12-29 04:54:08 UTC,0
+http://190.183.216.138:42821/i,url,malware_download,media,40,,,URLhaus,2026-12-29 04:51:13 UTC,0
+http://154.126.222.153:48546/.i,url,malware_download,media,40,,,URLhaus,2026-12-29 04:51:10 UTC,0
+http://123.9.220.222:35641/bin.sh,url,malware_download,media,40,,,URLhaus,2026-12-29 04:51:07 UTC,0
+http://115.55.7.37:48327/bin.sh,url,malware_download,media,40,,,URLhaus,2026-12-29 04:51:07 UTC,0
+http://124.131.128.172:50894/i,url,malware_download,media,40,,,URLhaus,2026-12-29 04:51:06 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/server-plugins/setting-resources/init,url,malware_download,media,40,,,URLhaus,2026-12-29 04:51:06 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/achievement/init,url,malware_download,media,40,,,URLhaus,2026-12-29 04:51:06 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/server-plugins/gmail/init,url,malware_download,media,40,,,URLhaus,2026-12-29 04:35:31 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/models/view/init,url,malware_download,media,40,,,URLhaus,2026-12-29 04:35:31 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/communication/init,url,malware_download,media,40,,,URLhaus,2026-12-29 04:35:31 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/models/server-calendar/init,url,malware_download,media,40,,,URLhaus,2026-12-29 04:35:31 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/support/init,url,malware_download,media,40,,,URLhaus,2026-12-29 04:35:31 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/preference/init,url,malware_download,media,40,,,URLhaus,2026-12-29 04:35:31 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/print/init,url,malware_download,media,40,,,URLhaus,2026-12-29 04:35:31 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/request/init,url,malware_download,media,40,,,URLhaus,2026-12-29 04:35:30 UTC,0
+https://raw.githubusercontent.com/creative-software-frontend/ecom_frontend/refs/heads/main/New%20folder/backend/init,url,malware_download,media,40,,,URLhaus,2026-12-29 04:35:30 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/plugins/card/init,url,malware_download,media,40,,,URLhaus,2026-12-29 04:35:30 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/models/recorder/init,url,malware_download,media,40,,,URLhaus,2026-12-29 04:35:30 UTC,0
+https://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/server-plugins/view/init,url,malware_download,media,40,,,URLhaus,2026-12-29 04:35:30 UTC,0
