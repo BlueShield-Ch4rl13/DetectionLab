@@ -1,4 +1,8 @@
 cve,vendor,product,name,date_added,ransomware
+CVE-2026-161211,Validator,Nu.Validator,Validator Nu.Validator Improper Control of Generation of Code Vulnerability,2026-12-29,Unknown
+CVE-2026-52728,pluginsGLPI,GenericObject,pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability,2026-12-29,Unknown
+CVE-2020-15175,GLPI Project / Teclib,GLPI,Teclib GLPI Files or Directories Accessible to External Parties Vulnerability,2026-12-29,Unknown
+CVE-2026-149358,CAREL,boss Supervisors,CAREL boss Supervisors Use of Weak Credentials Vulnerability,2026-12-29,Unknown
 CVE-2026-152654,SonicWall,SMA1000 Appliances,SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability,2026-12-28,Unknown
 CVE-2026-139968,Six Apart,Movable Type,Six Apart Movable Type Code Injection Vulnerability,2026-12-28,Unknown
 CVE-2026-155261,Rocket Software,Rocket Terminal Emulator,Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability,2026-12-28,Unknown
@@ -43,5 +47,3 @@ CVE-2022-0342,Zyxel,Multiple Firewalls,Zyxel Multiple Firewalls Improper Authent
 CVE-2026-142383,Fortinet,FortiWeb,Fortinet FortiWeb Path Traversal Vulnerability,2026-12-16,Unknown
 CVE-2026-131524,Cisco,Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software,Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability,2026-12-16,Unknown
 CVE-2026-145705,Microsoft,Windows,Microsoft Windows Out-of-bounds Read Vulnerability,2026-12-16,Unknown
-CVE-2026-142119,ONLYOFFICE,Workspace,ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability,2026-12-15,Unknown
-CVE-2026-123903,Broadcom,VMware vCenter Server,Broadcom VMware vCenter Server Improper Authentication Vulnerability,2026-12-15,Unknown
