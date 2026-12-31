@@ -3,19 +3,19 @@
 <!-- Generado por tools/sync_cti.py desde ScriptNewsCTI - no editar a mano -->
 
 **Origen:** [ScriptNewsCTI](https://github.com/BlueShield-Ch4rl13/ScriptNewsCTI)  
-**Feed generado:** 2026-12-30 04:45 UTC  
-**Listas generadas:** 2026-12-30T13:29:19Z  
+**Feed generado:** 2026-12-31 10:15 UTC  
+**Listas generadas:** 2026-12-31T13:44:07Z  
 **Filtro aplicado:** nivel minimo `media`, maximo `30` dias de antiguedad
 
 ## Que hay en cada lista
 
 | Indicador | Entradas | Uso previsto |
 |---|---:|---|
-| IP | 569 | Caza programada, no alerta directa |
-| Dominio | 589 | Caza programada, no alerta directa |
-| URL | 385 | Caza programada, no alerta directa |
-| Hash | 507 | **Alerta directa**: un hash coincide o no |
-| CVE en KEV | 48 | Priorizacion de parcheo y caza de explotacion |
+| IP | 684 | Caza programada, no alerta directa |
+| Dominio | 210 | Caza programada, no alerta directa |
+| URL | 359 | Caza programada, no alerta directa |
+| Hash | 609 | **Alerta directa**: un hash coincide o no |
+| CVE en KEV | 34 | Priorizacion de parcheo y caza de explotacion |
 
 ## Por que las IP y los dominios no alertan
 
@@ -29,51 +29,51 @@ mirar. Se despliegan como **consultas de caza programadas con umbral**, en
 El hash es distinto: no comparte infraestructura con nada legitimo, asi que
 va como alerta y ademas sin caducidad.
 
-## Que se descarto del feed (117 de 2167)
+## Que se descarto del feed (83 de 1945)
 
 | Motivo | Descartados |
 |---|---:|
-| nivel bajo | 117 |
+| nivel bajo | 83 |
 
 ## Familias mas presentes
 
 | Amenaza | Indicadores |
 |---|---:|
-| Unknown malware | 950 |
-| Mozi | 129 |
-| malware_download | 100 |
-| Unknown Stealer | 91 |
-| Vidar | 55 |
+| Unknown malware | 990 |
+| Mozi | 118 |
+| malware_download | 99 |
+| SoWaT | 78 |
+| ClearFake | 54 |
 | Mirai | 53 |
-| ClearFake | 53 |
-| Unknown Loader | 50 |
-| SNOWLIGHT | 49 |
-| Cobalt Strike | 34 |
-| SoWaT | 33 |
-| AMOS | 29 |
+| Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm & Proxyjacking Empire | 45 |
+| Vidar | 42 |
+| Unknown Stealer | 23 |
+| ClearFake Ninety Minutes of Silence  Then a Hidden Browser | 23 |
+| AMOS | 22 |
+| iPhone Stealer Hides Its Server List in Nike and Facebook Logos | 21 |
 
 ## Ficheros generados
 
 | Fichero | Entradas |
 |---|---:|
-| `wazuh/cti_ip` | 569 |
-| `wazuh/cti_dominio` | 589 |
-| `wazuh/cti_url` | 385 |
-| `wazuh/cti_hash` | 507 |
-| `wazuh/cti_cve_kev` | 48 |
-| `splunk/cti_ip.csv` | 569 |
-| `splunk/cti_dominio.csv` | 589 |
-| `splunk/cti_url.csv` | 385 |
-| `splunk/cti_hash.csv` | 507 |
-| `splunk/cti_cve_kev.csv` | 48 |
-| `sentinel/CTI_Ip.csv` | 569 |
-| `sentinel/CTI_Dominio.csv` | 589 |
-| `sentinel/CTI_Url.csv` | 385 |
-| `sentinel/CTI_Hash.csv` | 507 |
-| `elastic/cti_ip.ndjson` | 569 |
-| `elastic/cti_dominio.ndjson` | 589 |
-| `elastic/cti_url.ndjson` | 385 |
-| `elastic/cti_hash.ndjson` | 507 |
+| `wazuh/cti_ip` | 684 |
+| `wazuh/cti_dominio` | 210 |
+| `wazuh/cti_url` | 359 |
+| `wazuh/cti_hash` | 609 |
+| `wazuh/cti_cve_kev` | 34 |
+| `splunk/cti_ip.csv` | 684 |
+| `splunk/cti_dominio.csv` | 210 |
+| `splunk/cti_url.csv` | 359 |
+| `splunk/cti_hash.csv` | 609 |
+| `splunk/cti_cve_kev.csv` | 34 |
+| `sentinel/CTI_Ip.csv` | 684 |
+| `sentinel/CTI_Dominio.csv` | 210 |
+| `sentinel/CTI_Url.csv` | 359 |
+| `sentinel/CTI_Hash.csv` | 609 |
+| `elastic/cti_ip.ndjson` | 684 |
+| `elastic/cti_dominio.ndjson` | 210 |
+| `elastic/cti_url.ndjson` | 359 |
+| `elastic/cti_hash.ndjson` | 609 |
 
 ## Como se instala cada una
 
