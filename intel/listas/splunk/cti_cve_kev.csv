@@ -1,4 +1,5 @@
 cve,vendor,product,name,date_added,ransomware
+CVE-2026-160777,Halo Service Solutions,HaloPSA,Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability,2026-12-31,Unknown
 CVE-2026-107105,Trellix,Trellix HX Console,Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability,2026-12-30,Unknown
 CVE-2026-149566,Broadcom,VMware vCenter,Broadcom VMware vCenter OS Command Injection Vulnerability,2026-12-30,Unknown
 CVE-2026-13403,Trellix,Trellix HX Console,Trellix HX Console Server-Side Request Forgery Vulnerability,2026-12-30,Unknown
@@ -30,6 +31,3 @@ CVE-2026-146857,Mitel,MiCollab,Mitel MiCollab SQL Injection Vulnerability,2026-1
 CVE-2026-155117,Mitel,MiCollab,Mitel MiCollab Untrusted Search Path Vulnerability,2026-12-18,Unknown
 CVE-2026-155111,Mitel,MiCollab,Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability,2026-12-18,Unknown
 CVE-2026-155112,Mitel,MiCollab,Mitel MiCollab OS Command Injection Vulnerability,2026-12-18,Unknown
-CVE-2026-151754,Barracuda Networks,Email Security Gateway (ESG),Barracuda Email Security Gateway OS Command Injection Vulnerability,2026-12-17,Unknown
-CVE-2026-154269,Drupal,Core,Drupal Core Missing Authorization Vulnerability,2026-12-17,Unknown
-CVE-2026-133146,Ping Identity,PingAM,Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability,2026-12-17,Unknown
